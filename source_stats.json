@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-02T14:53:32Z",
+  "updated_at": "2026-12-03T19:09:15Z",
   "total_sources": 64,
-  "success_count": 39,
+  "success_count": 38,
   "empty_count": 10,
-  "error_count": 15,
+  "error_count": 16,
   "filtered_count": 0,
   "items": [
     {
@@ -88,8 +88,8 @@
     },
     {
       "url": "https://drive.google.com/uc?export=download&id=1l23I55CbEai4bCWpipqQ3L2oAEYNoKZ1",
-      "status": "ok",
-      "count": 183
+      "status": "error",
+      "count": 0
     },
     {
       "url": "https://www.yudou89.shop/202610/20261026mx6eta.yaml",
@@ -269,12 +269,12 @@
     {
       "url": "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml",
       "status": "ok",
-      "count": 426
+      "count": 353
     },
     {
       "url": "https://raw.githubusercontent.com/anaer/Sub/main/clash.yaml",
       "status": "ok",
-      "count": 2052
+      "count": 2013
     },
     {
       "url": "https://raw.githubusercontent.com/peasoft/No_FDroid/master/subscribe/clash.yml",
