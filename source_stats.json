@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-03T19:09:15Z",
-  "total_sources": 64,
-  "success_count": 38,
+  "updated_at": "2026-12-04T10:48:04Z",
+  "total_sources": 66,
+  "success_count": 40,
   "empty_count": 10,
   "error_count": 16,
   "filtered_count": 0,
@@ -262,6 +262,16 @@
       "count": 85
     },
     {
+      "url": "https://drive.google.com/uc?export=download&id=1ZZ0camZ8qImO9wik-xF2Dh1sUnjlae0r",
+      "status": "ok",
+      "count": 195
+    },
+    {
+      "url": "https://gist.githubusercontent.com/guidongone/8ef934474492b5a8d54a8e8005240a3a/raw/f5e44f776befb97336640303435c81d4ad164816/1204.yaml",
+      "status": "ok",
+      "count": 77
+    },
+    {
       "url": "https://paste.to/?14372a45d5d8fbb7#771Xe1zSng91Tx3prCuwVyDeT3hBy9gmsiCBaPDUszb",
       "status": "empty",
       "count": 0
@@ -269,7 +279,7 @@
     {
       "url": "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml",
       "status": "ok",
-      "count": 353
+      "count": 368
     },
     {
       "url": "https://raw.githubusercontent.com/anaer/Sub/main/clash.yaml",
