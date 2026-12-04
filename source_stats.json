@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-04T10:48:04Z",
+  "updated_at": "2026-12-04T21:44:51Z",
   "total_sources": 66,
-  "success_count": 40,
+  "success_count": 39,
   "empty_count": 10,
-  "error_count": 16,
+  "error_count": 17,
   "filtered_count": 0,
   "items": [
     {
@@ -138,8 +138,8 @@
     },
     {
       "url": "https://drive.google.com/uc?export=download&id=1XHdNXpu9QmPKVd0qI3fSS351O9CCzFul",
-      "status": "ok",
-      "count": 189
+      "status": "error",
+      "count": 0
     },
     {
       "url": "https://gist.githubusercontent.com/guidongone/e04885b36955a61f22a13d0e0160ceb3/raw/d220286f09dd74712d6977295f47ab1492c3fa19/Clash261029.yaml",
@@ -279,12 +279,12 @@
     {
       "url": "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml",
       "status": "ok",
-      "count": 368
+      "count": 317
     },
     {
       "url": "https://raw.githubusercontent.com/anaer/Sub/main/clash.yaml",
       "status": "ok",
-      "count": 2013
+      "count": 2009
     },
     {
       "url": "https://raw.githubusercontent.com/peasoft/No_FDroid/master/subscribe/clash.yml",
