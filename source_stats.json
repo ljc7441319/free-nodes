@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T23:52:41Z",
+  "updated_at": "2026-12-07T08:45:44Z",
   "total_sources": 66,
   "success_count": 39,
   "empty_count": 10,
@@ -279,7 +279,7 @@
     {
       "url": "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml",
       "status": "ok",
-      "count": 374
+      "count": 399
     },
     {
       "url": "https://raw.githubusercontent.com/anaer/Sub/main/clash.yaml",
