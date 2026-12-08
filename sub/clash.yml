@@ -1514,17 +1514,6 @@ proxies:
     headers:
       Host: openapi.next-ai.us.ci
   uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
-- name: 德国(独立思维)_10
-  type: vless
-  server: 78.17.178.125
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  servername: cdn.tbank.ru
-  client-fingerprint: chrome
-  uuid: 6c713691-3ca2-4446-ad25-113d1bed6b03
-  flow: xtls-rprx-vision
 - name: 俄罗斯(独立思维)_29
   type: vless
   server: 94.242.55.122
@@ -4353,6 +4342,21 @@ proxies:
       Host: 20664.pages.dev
   client-fingerprint: random
   uuid: 9784bb19-3833-43ad-83b0-27ef8fc04ef2
+- name: 新加坡(yudou99.com 玉豆分享)_6
+  type: vless
+  server: 54.179.212.2
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  servername: snip.edgeoneai.cc.cd
+  network: ws
+  ws-opts:
+    path: /fdip=sstp://vpn:vpn@public-vpn-200.opengw.net:443
+    headers:
+      Host: snip.edgeoneai.cc.cd
+  client-fingerprint: chrome
+  uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
 - name: 美国(yudou99.com 玉豆分享)_24
   type: vless
   server: saas.sin.fan
@@ -6376,20 +6380,6 @@ proxies:
       Host: snip.edgeoneai.cc.cd
   client-fingerprint: chrome
   uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
-- name: 未知  YouTube@小青科学网_29
-  type: vless
-  server: 88.218.92.157
-  port: 8443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  servername: snip.edgeoneai.cc.cd
-  network: ws
-  ws-opts:
-    path: /fp=chrome
-    headers:
-      Host: snip.edgeoneai.cc.cd
-  uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
 - name: 新加坡  YouTube@小青科学网_5
   type: vless
   server: 43.174.195.1
@@ -7075,21 +7065,6 @@ proxies:
     headers:
       Host: snip.edgeoneai.cc.cd
   uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
-- name: 新加坡  YouTube@小青科学网_12
-  type: vless
-  server: 172.104.180.121
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  servername: snip.edgeoneai.cc.cd
-  network: ws
-  ws-opts:
-    path: /fdip=sstp://vpn:vpn@public-vpn-200.opengw.net:443
-    headers:
-      Host: snip.edgeoneai.cc.cd
-  client-fingerprint: chrome
-  uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
 - name: 新加坡  YouTube@小青科学网_13
   type: vless
   server: 194.127.192.138
@@ -7742,21 +7717,6 @@ proxies:
       Host: snip.edgeoneai.cc.cd
   client-fingerprint: chrome
   uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
-- name: 未知  YouTube@小青科学网_71
-  type: vless
-  server: 165.227.161.20
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  servername: snip.edgeoneai.cc.cd
-  network: ws
-  ws-opts:
-    path: /fp=unsafe
-    headers:
-      Host: snip.edgeoneai.cc.cd
-  client-fingerprint: chrome
-  uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
 - name: 未知  YouTube@小青科学网_73
   type: vless
   server: 88.218.92.205
@@ -7843,21 +7803,6 @@ proxies:
   network: ws
   ws-opts:
     path: /
-    headers:
-      Host: snip.edgeoneai.cc.cd
-  client-fingerprint: chrome
-  uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
-- name: 未知  YouTube@小青科学网_81
-  type: vless
-  server: 206.189.56.164
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  servername: snip.edgeoneai.cc.cd
-  network: ws
-  ws-opts:
-    path: /fdip=sstp://vpn:vpn@public-vpn-200.opengw.net:443
     headers:
       Host: snip.edgeoneai.cc.cd
   client-fingerprint: chrome
@@ -10336,20 +10281,6 @@ proxies:
       Host: snip.edgeoneai.cc.cd
   client-fingerprint: chrome
   uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
-- name: 亚美尼亚_xiaozhou168.top_279
-  type: vless
-  server: 88.218.92.157
-  port: 8443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  servername: snip.edgeoneai.cc.cd
-  network: ws
-  ws-opts:
-    path: /fp=chrome
-    headers:
-      Host: snip.edgeoneai.cc.cd
-  uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
 - name: 新加坡_xiaozhou168.top_280
   type: vless
   server: 43.174.195.1
@@ -11035,21 +10966,6 @@ proxies:
     headers:
       Host: snip.edgeoneai.cc.cd
   uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
-- name: 新加坡_xiaozhou168.top_362
-  type: vless
-  server: 172.104.180.121
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  servername: snip.edgeoneai.cc.cd
-  network: ws
-  ws-opts:
-    path: /fdip=sstp://vpn:vpn@public-vpn-200.opengw.net:443
-    headers:
-      Host: snip.edgeoneai.cc.cd
-  client-fingerprint: chrome
-  uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
 - name: 新加坡_xiaozhou168.top_363
   type: vless
   server: 194.127.192.138
@@ -11582,6 +11498,21 @@ proxies:
     headers:
       Host: snip.edgeoneai.cc.cd
   uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
+- name: 韩国_xiaozhou168.top_430
+  type: vless
+  server: 123.111.169.70
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  servername: snip.edgeoneai.cc.cd
+  network: ws
+  ws-opts:
+    path: /fp=chrome
+    headers:
+      Host: snip.edgeoneai.cc.cd
+  client-fingerprint: chrome
+  uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
 - name: 未知_xiaozhou168.top_434
   type: vless
   server: 104.19.45.195
@@ -11687,21 +11618,6 @@ proxies:
       Host: snip.edgeoneai.cc.cd
   client-fingerprint: chrome
   uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
-- name: 德国_xiaozhou168.top_452
-  type: vless
-  server: 165.227.161.20
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  servername: snip.edgeoneai.cc.cd
-  network: ws
-  ws-opts:
-    path: /fp=unsafe
-    headers:
-      Host: snip.edgeoneai.cc.cd
-  client-fingerprint: chrome
-  uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
 - name: 亚美尼亚_xiaozhou168.top_454
   type: vless
   server: 88.218.92.205
@@ -11788,21 +11704,6 @@ proxies:
   network: ws
   ws-opts:
     path: /
-    headers:
-      Host: snip.edgeoneai.cc.cd
-  client-fingerprint: chrome
-  uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
-- name: 德国_xiaozhou168.top_462
-  type: vless
-  server: 206.189.56.164
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  servername: snip.edgeoneai.cc.cd
-  network: ws
-  ws-opts:
-    path: /fdip=sstp://vpn:vpn@public-vpn-200.opengw.net:443
     headers:
       Host: snip.edgeoneai.cc.cd
   client-fingerprint: chrome
@@ -12131,6 +12032,21 @@ proxies:
   network: ws
   ws-opts:
     path: /fdip=sstp://vpn:vpn@public-vpn-200.opengw.net:443
+    headers:
+      Host: snip.edgeoneai.cc.cd
+  client-fingerprint: chrome
+  uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
+- name: 韩国(独立思维)
+  type: vless
+  server: 123.111.169.70
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  servername: snip.edgeoneai.cc.cd
+  network: ws
+  ws-opts:
+    path: /
     headers:
       Host: snip.edgeoneai.cc.cd
   client-fingerprint: chrome
@@ -16508,18 +16424,6 @@ proxies:
       Host: snip.edgeoneai.cc.cd
   client-fingerprint: chrome
   uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
-- name: 未知  YouTube@小青科学网_20
-  type: vless
-  server: 167.172.183.195
-  port: 2096
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  servername: edge.yzkvm.top
-  network: ws
-  ws-opts:
-    path: /
-  uuid: bba95b1f-f48c-454b-897b-a6c6bc307df1
 - name: 美国  YouTube@小青科学网_93
   type: vless
   server: 141.98.41.20
@@ -18762,17 +18666,6 @@ proxies:
     headers:
       Host: snip.edgeoneai.cc.cd
   uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
-- name: xiaozhou168.top_115
-  type: vless
-  server: 116.203.19.169
-  port: 2060
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 2086vless
-  uuid: 9f5f0438-0d05-44a0-b9bd-a2b91780b2a0
 - name: xiaozhou168.top_116
   type: vless
   server: 104.17.143.128
@@ -20077,18 +19970,6 @@ proxies:
   servername: www.apple.com
   client-fingerprint: chrome
   uuid: ce17d29c-3587-4d8c-b09d-e03437df8bbd
-  flow: xtls-rprx-vision
-- name: 未知  YouTube@小青科学网
-  type: vless
-  server: 195.123.213.28
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: www.cloudflare.com
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-  uuid: 02fcc1a4-ee90-4970-8bbb-4ffaa8109d24
   flow: xtls-rprx-vision
 - name: 荷兰  YouTube@小青科学网_2
   type: vless
@@ -21718,14 +21599,6 @@ proxies:
   skip-cert-verify: false
   udp: true
   sni: www.calmlunch.com
-  password: humanity
-- name: YouTube顺丰资源 德国_71
-  type: trojan
-  server: 165.22.89.207
-  port: 443
-  skip-cert-verify: false
-  udp: true
-  sni: www.cordweave.com
   password: humanity
 - name: YouTube顺丰资源 美国_74
   type: trojan
@@ -25188,18 +25061,6 @@ proxies:
   client-fingerprint: chrome
   uuid: 90157e25-cee1-4217-921e-91f300bc1a24
   flow: xtls-rprx-vision
-- name: 荷兰  YouTube@小青科学网_2
-  type: vless
-  server: 213.165.39.134
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: platform-api.max.ru
-  servername: platform-api.max.ru
-  client-fingerprint: chrome
-  uuid: 6a251a93-8eee-43b5-92ed-ecadedcfd0a8
-  flow: xtls-rprx-vision
 - name: 美国  YouTube@小青科学网_51
   type: vless
   server: 131.143.180.53
@@ -25945,15 +25806,6 @@ proxies:
   servername: ru-mow.probe.geomyip.com
   network: tcp
   uuid: c5f59ef3-9540-49fa-bd1e-c6c2f79df49a
-- name: YouTube顺丰资源 黎巴嫩_14
-  type: vless
-  server: 213.165.39.134
-  port: 443
-  tls: false
-  skip-cert-verify: false
-  servername: platform-api.max.ru
-  network: tcp
-  uuid: 6a251a93-8eee-43b5-92ed-ecadedcfd0a8
 - name: YouTube顺丰资源 Nofound_15
   type: vmess
   server: 162.159.128.17
@@ -27286,17 +27138,6 @@ proxies:
       Host: v5-4b5.pages.dev
   client-fingerprint: chrome
   uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
-- name: 美国(独立思维) (35)
-  type: vless
-  server: 196.196.148.63
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: fc82dfx.nl8.h1clayd.click
-  servername: fc82dfx.nl8.h1clayd.click
-  network: xhttp
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
 - name: 美国(独立思维) (36)
   type: vless
   server: 196.199.122.2
@@ -27594,22 +27435,18 @@ proxies:
   - h3
   client-fingerprint: chrome
   uuid: 67cd3349-f789-4cbb-8b91-4b6b1654ce7c
-- name: 日本(独立思维) (4)
+- name: 美国(独立思维) (54)
   type: vless
-  server: 103.201.131.202
-  port: 2053
+  server: 196.196.148.63
+  port: 443
   tls: true
   skip-cert-verify: false
   udp: true
-  sni: jp3.yohototo.top
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-  client-fingerprint: unsafe
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  sni: fc82dfx.nl8.h1clayd.click
+  servername: fc82dfx.nl8.h1clayd.click
+  network: xhttp
+  client-fingerprint: chrome
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
 - name: 俄罗斯(独立思维) (4)
   type: vless
   server: cdn.oldertown.ru
@@ -27737,22 +27574,6 @@ proxies:
   client-fingerprint: chrome
   uuid: 7ad63b26-bf70-4872-8fab-ebaf73a1e19d
   flow: xtls-rprx-vision
-- name: 日本  YouTube@小青科学网
-  type: vless
-  server: 103.201.131.202
-  port: 2053
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: jp3.yohototo.top
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-  client-fingerprint: unsafe
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
 - name: 未知  YouTube@小青科学网_10
   type: trojan
   server: sclass-c1.catcat321.com
@@ -35788,20 +35609,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 美国(独立思维) (14)
-  type: vless
-  server: 38.47.116.125
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: xzf.wzs.cs.do
-  servername: xzf.wzs.cs.do
-  network: ws
-  ws-opts:
-    path: /
-  client-fingerprint: chrome
-  uuid: 8fcbb453-717d-4b29-8645-7e195c8daa26
 - name: 意大利(独立思维) (14)
   type: ss
   server: 202.50.253.45
@@ -36855,17 +36662,6 @@ proxies:
     grpc-service-name: 5b79e8a94241
   client-fingerprint: firefox
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-- name: 俄罗斯(独立思维) (30)
-  type: vless
-  server: 136.148.83.70
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: aszbk-ru-78dc.my-fade.cloud
-  servername: aszbk-ru-78dc.my-fade.cloud
-  client-fingerprint: chrome
-  uuid: 00000000-0000-0001-0000-000000000000
 - name: 美国(独立思维) (51)
   type: vless
   server: 104.18.153.10
@@ -38025,6 +37821,15 @@ proxies:
     headers:
       host: mintleaf.moltex.click
   uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+- name: YouTube顺丰资源 巴西_146
+  type: vless
+  server: 186.246.8.13
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: wnl.bootless.ru
+  network: xhttp
+  uuid: 00799b08-1090-4ed3-bec0-0fa26816a703
 - name: YouTube顺丰资源 美国_148
   type: vless
   server: cdn.8211992.xyz
@@ -38164,6 +37969,42 @@ proxies:
   servername: dddd.044444444.xyz
   network: xhttp
   uuid: ec7b8366-7003-4363-802a-9a08494ffc40
+- name: YouTube顺丰资源 美国_164
+  type: vless
+  server: f.02o.ccwu.cc
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: f.02o.ccwu.cc
+  network: xhttp
+  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
+- name: YouTube顺丰资源 美国_165
+  type: vless
+  server: d.044444444.xyz
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: d.044444444.xyz
+  network: xhttp
+  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
+- name: YouTube顺丰资源 美国_166
+  type: vless
+  server: 2.02o.ccwu.cc
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: 2.02o.ccwu.cc
+  network: xhttp
+  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
+- name: YouTube顺丰资源 美国_167
+  type: vless
+  server: 5.02o.ccwu.cc
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: 5.02o.ccwu.cc
+  network: xhttp
+  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
 proxy-groups:
 - name: Auto
   type: select
@@ -38261,7 +38102,6 @@ proxy-groups:
   - 美国(独立思维)_69
   - 俄罗斯(独立思维)_28
   - 美国(独立思维)_70
-  - 德国(独立思维)_10
   - 俄罗斯(独立思维)_29
   - 俄罗斯(独立思维)_30
   - 德国(独立思维)_12
@@ -38449,6 +38289,7 @@ proxy-groups:
   - 美国(yudou99.com 玉豆分享)_21
   - 美国(yudou99.com 玉豆分享)_22
   - 美国(yudou99.com 玉豆分享)_23
+  - 新加坡(yudou99.com 玉豆分享)_6
   - 美国(yudou99.com 玉豆分享)_24
   - 美国(yudou99.com 玉豆分享)_27
   - 美国(yudou99.com 玉豆分享)_28
@@ -38589,7 +38430,6 @@ proxy-groups:
   - 新加坡  YouTube@小青科学网_4
   - 瑞士  YouTube@小青科学网
   - 印度  YouTube@小青科学网
-  - 未知  YouTube@小青科学网_29
   - 新加坡  YouTube@小青科学网_5
   - 未知  YouTube@小青科学网_30
   - 俄罗斯  YouTube@小青科学网_1
@@ -38637,7 +38477,6 @@ proxy-groups:
   - 新加坡  YouTube@小青科学网_9
   - 新加坡  YouTube@小青科学网_10
   - 新加坡  YouTube@小青科学网_11
-  - 新加坡  YouTube@小青科学网_12
   - 新加坡  YouTube@小青科学网_13
   - 新加坡  YouTube@小青科学网_14
   - 新加坡  YouTube@小青科学网_16
@@ -38683,14 +38522,12 @@ proxy-groups:
   - 未知  YouTube@小青科学网_66
   - 未知  YouTube@小青科学网_67
   - 未知  YouTube@小青科学网_69
-  - 未知  YouTube@小青科学网_71
   - 未知  YouTube@小青科学网_73
   - 未知  YouTube@小青科学网_74
   - 未知  YouTube@小青科学网_76
   - 未知  YouTube@小青科学网_77
   - 未知  YouTube@小青科学网_78
   - 未知  YouTube@小青科学网_79
-  - 未知  YouTube@小青科学网_81
   - 未知  YouTube@小青科学网_82
   - 未知  YouTube@小青科学网_83
   - 未知  YouTube@小青科学网_84
@@ -38860,7 +38697,6 @@ proxy-groups:
   - 新加坡_xiaozhou168.top_271
   - 瑞士_xiaozhou168.top_272
   - 印度_xiaozhou168.top_277
-  - 亚美尼亚_xiaozhou168.top_279
   - 新加坡_xiaozhou168.top_280
   - 保加利亚_xiaozhou168.top_281
   - 白俄罗斯_xiaozhou168.top_282
@@ -38908,7 +38744,6 @@ proxy-groups:
   - 新加坡_xiaozhou168.top_359
   - 新加坡_xiaozhou168.top_360
   - 新加坡_xiaozhou168.top_361
-  - 新加坡_xiaozhou168.top_362
   - 新加坡_xiaozhou168.top_363
   - 新加坡_xiaozhou168.top_364
   - 新加坡_xiaozhou168.top_366
@@ -38946,6 +38781,7 @@ proxy-groups:
   - 美国_xiaozhou168.top_421
   - 新加坡_xiaozhou168.top_422
   - 美国_xiaozhou168.top_426
+  - 韩国_xiaozhou168.top_430
   - 未知_xiaozhou168.top_434
   - 亚美尼亚_xiaozhou168.top_437
   - 新加坡_xiaozhou168.top_438
@@ -38953,14 +38789,12 @@ proxy-groups:
   - 德国_xiaozhou168.top_447
   - 日本_xiaozhou168.top_448
   - 新西兰_xiaozhou168.top_450
-  - 德国_xiaozhou168.top_452
   - 亚美尼亚_xiaozhou168.top_454
   - 吉尔吉斯斯坦_xiaozhou168.top_455
   - 西班牙_xiaozhou168.top_457
   - 新加坡_xiaozhou168.top_458
   - 新加坡_xiaozhou168.top_459
   - 韩国_xiaozhou168.top_460
-  - 德国_xiaozhou168.top_462
   - 新加坡_xiaozhou168.top_463
   - 韩国_xiaozhou168.top_464
   - 意大利_xiaozhou168.top_465
@@ -38983,6 +38817,7 @@ proxy-groups:
   - 新加坡(独立思维)_1
   - 新加坡(独立思维)_2
   - 新加坡(独立思维)_3
+  - 韩国(独立思维)
   - 美国(独立思维)_14
   - 日本(独立思维)_7
   - 新加坡(独立思维)_4
@@ -39280,7 +39115,6 @@ proxy-groups:
   - 德国  YouTube@小青科学网_11
   - 英国  YouTube@小青科学网_2
   - 德国  YouTube@小青科学网_17
-  - 未知  YouTube@小青科学网_20
   - 美国  YouTube@小青科学网_93
   - 未知  YouTube@小青科学网_71
   - 未知  YouTube@小青科学网_37
@@ -39472,7 +39306,6 @@ proxy-groups:
   - xiaozhou168.top_110
   - xiaozhou168.top_111
   - xiaozhou168.top_113
-  - xiaozhou168.top_115
   - xiaozhou168.top_116
   - xiaozhou168.top_117
   - xiaozhou168.top_118
@@ -39571,7 +39404,6 @@ proxy-groups:
   - 法国  YouTube@小青科学网_1
   - 荷兰  YouTube@小青科学网_8
   - 荷兰  YouTube@小青科学网_15
-  - 未知  YouTube@小青科学网
   - 荷兰  YouTube@小青科学网_2
   - 荷兰  YouTube@小青科学网_3
   - 法国  YouTube@小青科学网
@@ -39702,7 +39534,6 @@ proxy-groups:
   - YouTube顺丰资源 瑞典_60
   - YouTube顺丰资源 新西兰_63
   - YouTube顺丰资源 美国_65
-  - YouTube顺丰资源 德国_71
   - YouTube顺丰资源 美国_74
   - YouTube顺丰资源 美国_82
   - YouTube顺丰资源 美国_83
@@ -39978,7 +39809,6 @@ proxy-groups:
   - 美国  YouTube@小青科学网_33
   - 美国  YouTube@小青科学网_4
   - 瑞士  YouTube@小青科学网_1
-  - 荷兰  YouTube@小青科学网_2
   - 美国  YouTube@小青科学网_51
   - 英国  YouTube@小青科学网_10
   - 韩国  YouTube@小青科学网_1
@@ -40041,7 +39871,6 @@ proxy-groups:
   - YouTube顺丰资源 新西兰_10
   - YouTube顺丰资源 瑞士_12
   - YouTube顺丰资源 俄罗斯_13
-  - YouTube顺丰资源 黎巴嫩_14
   - YouTube顺丰资源 Nofound_15
   - YouTube顺丰资源 新西兰_16
   - YouTube顺丰资源 瑞士_17
@@ -40151,7 +39980,6 @@ proxy-groups:
   - 美国(独立思维) (26)
   - 美国(独立思维) (32)
   - 美国(独立思维) (34)
-  - 美国(独立思维) (35)
   - 美国(独立思维) (36)
   - 美国(独立思维) (37)
   - 荷兰(独立思维) (5)
@@ -40174,7 +40002,7 @@ proxy-groups:
   - 美国(独立思维) (51)
   - 美国(独立思维) (52)
   - 美国(独立思维) (53)
-  - 日本(独立思维) (4)
+  - 美国(独立思维) (54)
   - 俄罗斯(独立思维) (4)
   - 俄罗斯  YouTube@小青科学网_4
   - 香港  YouTube@小青科学网_2
@@ -40185,7 +40013,6 @@ proxy-groups:
   - 香港  YouTube@小青科学网_1
   - 荷兰  YouTube@小青科学网_24
   - 俄罗斯  YouTube@小青科学网
-  - 日本  YouTube@小青科学网
   - 未知  YouTube@小青科学网_10
   - 美国  YouTube@小青科学网_34
   - 未知  YouTube@小青科学网_12
@@ -40928,7 +40755,6 @@ proxy-groups:
   - 美国(独立思维) (10)
   - 美国(独立思维) (11)
   - 新西兰(独立思维) (2)
-  - 美国(独立思维) (14)
   - 意大利(独立思维) (14)
   - 美国(独立思维) (15)
   - 俄罗斯(独立思维)
@@ -41007,7 +40833,6 @@ proxy-groups:
   - 美国(独立思维) (49)
   - 俄罗斯(独立思维) (29)
   - 美国(独立思维) (50)
-  - 俄罗斯(独立思维) (30)
   - 美国(独立思维) (51)
   - 美国(独立思维) (52)
   - 美国(独立思维) (53)
@@ -41131,6 +40956,7 @@ proxy-groups:
   - YouTube顺丰资源 美国_136
   - YouTube顺丰资源 英国_137
   - YouTube顺丰资源 美国_145
+  - YouTube顺丰资源 巴西_146
   - YouTube顺丰资源 美国_148
   - YouTube顺丰资源 美国_149
   - YouTube顺丰资源 美国_150
@@ -41146,5 +40972,9 @@ proxy-groups:
   - YouTube顺丰资源 美国_161
   - YouTube顺丰资源 美国_162
   - YouTube顺丰资源 美国_163
+  - YouTube顺丰资源 美国_164
+  - YouTube顺丰资源 美国_165
+  - YouTube顺丰资源 美国_166
+  - YouTube顺丰资源 美国_167
 rules:
 - MATCH,Auto
