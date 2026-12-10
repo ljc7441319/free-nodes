@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T11:58:25Z",
+  "updated_at": "2026-12-10T03:58:34Z",
   "total_sources": 66,
   "success_count": 39,
   "empty_count": 10,
@@ -279,12 +279,12 @@
     {
       "url": "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml",
       "status": "ok",
-      "count": 376
+      "count": 326
     },
     {
       "url": "https://raw.githubusercontent.com/anaer/Sub/main/clash.yaml",
       "status": "ok",
-      "count": 1723
+      "count": 2256
     },
     {
       "url": "https://raw.githubusercontent.com/peasoft/No_FDroid/master/subscribe/clash.yml",
