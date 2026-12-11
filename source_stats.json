@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-10T20:39:00Z",
-  "total_sources": 66,
-  "success_count": 39,
+  "updated_at": "2026-12-11T11:12:09Z",
+  "total_sources": 70,
+  "success_count": 41,
   "empty_count": 10,
-  "error_count": 17,
+  "error_count": 19,
   "filtered_count": 0,
   "items": [
     {
@@ -53,8 +53,8 @@
     },
     {
       "url": "https://tt.vg/OGheE5h",
-      "status": "ok",
-      "count": 473
+      "status": "error",
+      "count": 0
     },
     {
       "url": "https://gist.githubusercontent.com/meitan16/49dd8d3c14b0371c71afe486ad17fba6/raw/ceba5fea4b953a1737065f0628d0a7015d9325db/nodes.yaml",
@@ -133,8 +133,8 @@
     },
     {
       "url": "https://nodebuf.com/s/bLpULbo0ZlK7mdV7dTjd4fD_",
-      "status": "ok",
-      "count": 231
+      "status": "error",
+      "count": 0
     },
     {
       "url": "https://drive.google.com/uc?export=download&id=1XHdNXpu9QmPKVd0qI3fSS351O9CCzFul",
@@ -272,6 +272,26 @@
       "count": 77
     },
     {
+      "url": "https://uu.yudou226.top/202612/20261211mb5eta.yaml",
+      "status": "ok",
+      "count": 196
+    },
+    {
+      "url": "https://drive.google.com/uc?export=download&id=1Q9pLsQdDXVMDk7kYh8fl_i5oNCpumE0g",
+      "status": "ok",
+      "count": 207
+    },
+    {
+      "url": "https://gist.githubusercontent.com/guidongone/37117721704a7bce48e8155908427da6/raw/1211.yaml",
+      "status": "ok",
+      "count": 260
+    },
+    {
+      "url": "https://shz.al/SMad",
+      "status": "ok",
+      "count": 192
+    },
+    {
       "url": "https://paste.to/?14372a45d5d8fbb7#771Xe1zSng91Tx3prCuwVyDeT3hBy9gmsiCBaPDUszb",
       "status": "empty",
       "count": 0
@@ -279,12 +299,12 @@
     {
       "url": "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml",
       "status": "ok",
-      "count": 365
+      "count": 338
     },
     {
       "url": "https://raw.githubusercontent.com/anaer/Sub/main/clash.yaml",
       "status": "ok",
-      "count": 2256
+      "count": 2252
     },
     {
       "url": "https://raw.githubusercontent.com/peasoft/No_FDroid/master/subscribe/clash.yml",
