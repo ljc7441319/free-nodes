@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-13T00:59:42Z",
-  "total_sources": 70,
-  "success_count": 37,
+  "updated_at": "2026-12-14T07:25:23Z",
+  "total_sources": 73,
+  "success_count": 40,
   "empty_count": 10,
   "error_count": 23,
   "filtered_count": 0,
@@ -292,6 +292,21 @@
       "count": 192
     },
     {
+      "url": "https://drive.google.com/uc?export=download&id=1QKuXA01lwf_7aHxJO6uXoHovvxZjJSTN",
+      "status": "ok",
+      "count": 219
+    },
+    {
+      "url": "https://sfc.twpp.ccwu.cc/YouTube/aB7k12/c.yaml",
+      "status": "ok",
+      "count": 87
+    },
+    {
+      "url": "https://shz.al/xPzm",
+      "status": "ok",
+      "count": 320
+    },
+    {
       "url": "https://paste.to/?14372a45d5d8fbb7#771Xe1zSng91Tx3prCuwVyDeT3hBy9gmsiCBaPDUszb",
       "status": "empty",
       "count": 0
@@ -299,12 +314,12 @@
     {
       "url": "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml",
       "status": "ok",
-      "count": 342
+      "count": 335
     },
     {
       "url": "https://raw.githubusercontent.com/anaer/Sub/main/clash.yaml",
       "status": "ok",
-      "count": 1723
+      "count": 1725
     },
     {
       "url": "https://raw.githubusercontent.com/peasoft/No_FDroid/master/subscribe/clash.yml",
