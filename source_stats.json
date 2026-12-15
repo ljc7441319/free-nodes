@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-14T07:25:23Z",
+  "updated_at": "2026-12-15T05:56:23Z",
   "total_sources": 73,
-  "success_count": 40,
+  "success_count": 38,
   "empty_count": 10,
-  "error_count": 23,
+  "error_count": 25,
   "filtered_count": 0,
   "items": [
     {
@@ -258,8 +258,8 @@
     },
     {
       "url": "https://sfc.twpp.ccwu.cc/YouTube/aB7kL/c.yaml",
-      "status": "ok",
-      "count": 85
+      "status": "error",
+      "count": 0
     },
     {
       "url": "https://drive.google.com/uc?export=download&id=1ZZ0camZ8qImO9wik-xF2Dh1sUnjlae0r",
@@ -298,8 +298,8 @@
     },
     {
       "url": "https://sfc.twpp.ccwu.cc/YouTube/aB7k12/c.yaml",
-      "status": "ok",
-      "count": 87
+      "status": "error",
+      "count": 0
     },
     {
       "url": "https://shz.al/xPzm",
@@ -314,7 +314,7 @@
     {
       "url": "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml",
       "status": "ok",
-      "count": 335
+      "count": 333
     },
     {
       "url": "https://raw.githubusercontent.com/anaer/Sub/main/clash.yaml",
