@@ -3515,6 +3515,17 @@ proxies:
     headers:
       Host: 17921932718483.206352.xyz
   password: 8a82b2c9-663c-47de-8be3-91e0d58aaa0d
+- name: 德国  YouTube@小青科学网
+  type: vless
+  server: 78.17.178.125
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  servername: cdn.tbank.ru
+  client-fingerprint: chrome
+  uuid: 6c713691-3ca2-4446-ad25-113d1bed6b03
+  flow: xtls-rprx-vision
 - name: 美国  YouTube@小青科学网_8
   type: vless
   server: 162.159.135.234
@@ -19313,18 +19324,6 @@ proxies:
   servername: 5d0319t.nl7.h1clayd.click
   client-fingerprint: firefox
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-- name: 未知  YouTube@小青科学网_28
-  type: vless
-  server: ee.subv.ru
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: dvizhok.su
-  servername: dvizhok.su
-  client-fingerprint: chrome
-  uuid: 90157e25-cee1-4217-921e-91f300bc1a24
-  flow: xtls-rprx-vision
 - name: 荷兰(独立思维)
   type: vless
   server: 94.241.172.107
@@ -22948,6 +22947,15 @@ proxies:
   servername: 5d0319t.nl7.h1clayd.click
   network: tcp
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+- name: YouTube顺丰资源 巴西_78
+  type: vless
+  server: 5d0319t.nl7.h1clayd.click
+  port: 443
+  tls: false
+  skip-cert-verify: false
+  servername: 5d0319t.nl7.h1clayd.click
+  network: tcp
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
 - name: YouTube顺丰资源 西班牙_79
   type: vless
   server: 196.196.148.85
@@ -24196,6 +24204,15 @@ proxies:
 - name: YouTube顺丰资源 西班牙_43
   type: vless
   server: 196.196.148.85
+  port: 443
+  tls: false
+  skip-cert-verify: false
+  servername: 5d0319t.nl7.h1clayd.click
+  network: tcp
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+- name: YouTube顺丰资源 以色列_44
+  type: vless
+  server: 5d0319t.nl7.h1clayd.click
   port: 443
   tls: false
   skip-cert-verify: false
@@ -29461,6 +29478,18 @@ proxies:
   servername: charts.larchstatic.com
   client-fingerprint: firefox
   uuid: d6f86ea2-e932-1b61-aa54-e5203d42c173
+  flow: xtls-rprx-vision
+- name: 香港  YouTube@小青科学网_7
+  type: vless
+  server: 191.223.39.92
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: www.17173.com
+  servername: www.17173.com
+  client-fingerprint: chrome
+  uuid: 99cb1fd5-00ab-4dec-8d86-930b9a243268
   flow: xtls-rprx-vision
 - name: 俄罗斯  YouTube@小青科学网_6
   type: vless
@@ -37250,33 +37279,6 @@ proxies:
   servername: y2.00000063.kdns.fr
   network: xhttp
   uuid: 1be81e37-1c56-443f-a4b1-74fa9e9eea6c
-- name: YouTube顺丰资源 美国_91
-  type: vless
-  server: ch2-0.00000065.kdns.fr
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  servername: ch2-0.00000065.kdns.fr
-  network: xhttp
-  uuid: 08e0fcf7-5509-4bc8-8dce-d491bf1739f2
-- name: YouTube顺丰资源 美国_92
-  type: vless
-  server: u3.00000060.kdns.fr
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  servername: u3.00000060.kdns.fr
-  network: xhttp
-  uuid: 1be81e37-1c56-443f-a4b1-74fa9e9eea6c
-- name: YouTube顺丰资源 美国_93
-  type: vless
-  server: f4.w-2.de5.net
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  servername: f4.w-2.de5.net
-  network: xhttp
-  uuid: 2150219e-b4fa-461e-8d78-ff1db3f05184
 proxy-groups:
 - name: Auto
   type: select
@@ -37502,6 +37504,7 @@ proxy-groups:
   - 加拿大  YouTube@小青科学网_38
   - 加拿大  YouTube@小青科学网_2
   - 加拿大  YouTube@小青科学网_3
+  - 德国  YouTube@小青科学网
   - 美国  YouTube@小青科学网_8
   - 美国  YouTube@小青科学网_10
   - 美国  YouTube@小青科学网_11
@@ -38641,7 +38644,6 @@ proxy-groups:
   - 荷兰  YouTube@小青科学网_21
   - 德国  YouTube@小青科学网_6
   - 未知  YouTube@小青科学网_25
-  - 未知  YouTube@小青科学网_28
   - 荷兰(独立思维)
   - 美国(独立思维)
   - 美国(独立思维) (7)
@@ -38956,6 +38958,7 @@ proxy-groups:
   - YouTube顺丰资源 德国_74
   - YouTube顺丰资源 西班牙_76
   - YouTube顺丰资源 以色列_77
+  - YouTube顺丰资源 巴西_78
   - YouTube顺丰资源 西班牙_79
   - YouTube顺丰资源 西班牙_80
   - YouTube顺丰资源 西班牙_82
@@ -39071,6 +39074,7 @@ proxy-groups:
   - YouTube顺丰资源 西班牙_41
   - YouTube顺丰资源 巴西_42
   - YouTube顺丰资源 西班牙_43
+  - YouTube顺丰资源 以色列_44
   - YouTube顺丰资源 新西兰_46
   - YouTube顺丰资源 新西兰_47
   - YouTube顺丰资源 美国_49
@@ -39554,6 +39558,7 @@ proxy-groups:
   - 美国  YouTube@小青科学网_19
   - 爱尔兰  YouTube@小青科学网_2
   - 俄罗斯  YouTube@小青科学网_4
+  - 香港  YouTube@小青科学网_7
   - 俄罗斯  YouTube@小青科学网_6
   - 美国(yudou99.com 玉豆分享)
   - 美国(yudou99.com 玉豆分享) (2)
@@ -40255,8 +40260,5 @@ proxy-groups:
   - YouTube顺丰资源 美国_88
   - YouTube顺丰资源 美国_89
   - YouTube顺丰资源 美国_90
-  - YouTube顺丰资源 美国_91
-  - YouTube顺丰资源 美国_92
-  - YouTube顺丰资源 美国_93
 rules:
 - MATCH,Auto
