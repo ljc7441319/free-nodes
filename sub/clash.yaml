@@ -831,6 +831,17 @@ proxies:
   - http/1.1
   client-fingerprint: chrome
   uuid: dadb0935-c238-4171-aa65-b8a54fc492b5
+- name: 白俄(独立思维)
+  type: vless
+  server: 46.243.183.2
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  servername: stream.indigo.ru
+  client-fingerprint: chrome
+  uuid: 6c713691-3ca2-4446-ad25-113d1bed6b03
+  flow: xtls-rprx-vision
 - name: 美国(独立思维)_49
   type: vless
   server: 188.114.98.0
@@ -1935,6 +1946,17 @@ proxies:
       Host: snip.edgeoneai.cc.cd
   client-fingerprint: chrome
   uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
+- name: 俄罗斯  YouTube@小青科学网
+  type: vless
+  server: 46.243.183.2
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  servername: stream.indigo.ru
+  client-fingerprint: chrome
+  uuid: 6c713691-3ca2-4446-ad25-113d1bed6b03
+  flow: xtls-rprx-vision
 - name: 美国  YouTube@小青科学网_29
   type: vless
   server: 162.159.135.234
@@ -3214,17 +3236,6 @@ proxies:
       Host: cdn.topingr.ir
   client-fingerprint: firefox
   uuid: 497f5381-3533-4c6a-939c-66eb3a7de108
-- name: 德国  YouTube@小青科学网_10
-  type: vless
-  server: 78.17.178.125
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  servername: cdn.tbank.ru
-  client-fingerprint: chrome
-  uuid: 6c713691-3ca2-4446-ad25-113d1bed6b03
-  flow: xtls-rprx-vision
 - name: 荷兰  YouTube@小青科学网_18
   type: vless
   server: cdn.topingr.ir
@@ -3846,18 +3857,6 @@ proxies:
     path: /agrbniuh
     headers:
       Host: 17922408595662.206353.xyz
-  password: 25aeb778-0973-4d82-9f23-1b4084e27da8
-- name: 英国  YouTube@小青科学网_9
-  type: trojan
-  server: bestcdn3.868863.xyz
-  port: 2053
-  skip-cert-verify: true
-  udp: true
-  sni: 17922408593835.206355.xyz
-  ws-opts:
-    path: /videomuaawe
-    headers:
-      Host: 17922408591353.206355.xyz
   password: 25aeb778-0973-4d82-9f23-1b4084e27da8
 - name: 英国  YouTube@小青科学网_11
   type: trojan
@@ -4877,6 +4876,20 @@ proxies:
       Host: snip.edgeoneai.cc.cd
   client-fingerprint: chrome
   uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
+- name: 未知  YouTube@小青科学网_29
+  type: vless
+  server: 88.218.92.157
+  port: 8443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  servername: snip.edgeoneai.cc.cd
+  network: ws
+  ws-opts:
+    path: /fp=chrome
+    headers:
+      Host: snip.edgeoneai.cc.cd
+  uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
 - name: 新加坡  YouTube@小青科学网_5
   type: vless
   server: 43.174.195.1
@@ -5345,6 +5358,21 @@ proxies:
       Host: snip.edgeoneai.cc.cd
   client-fingerprint: chrome
   uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
+- name: 美国  YouTube@小青科学网_62
+  type: vless
+  server: 154.21.197.32
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  servername: snip.edgeoneai.cc.cd
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: snip.edgeoneai.cc.cd
+  client-fingerprint: chrome
+  uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
 - name: 美国  YouTube@小青科学网_63
   type: vless
   server: 179.253.247.47
@@ -5448,21 +5476,6 @@ proxies:
       Host: snip.edgeoneai.cc.cd
   client-fingerprint: chrome
   uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
-- name: 香港  YouTube@小青科学网_8
-  type: vless
-  server: 5.188.33.40
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  servername: snip.edgeoneai.cc.cd
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: snip.edgeoneai.cc.cd
-  client-fingerprint: chrome
-  uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
 - name: 新加坡  YouTube@小青科学网_9
   type: vless
   server: 116.251.217.65
@@ -5553,21 +5566,6 @@ proxies:
   type: vless
   server: 5.223.70.20
   port: 8443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  servername: snip.edgeoneai.cc.cd
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: snip.edgeoneai.cc.cd
-  client-fingerprint: chrome
-  uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
-- name: 新加坡  YouTube@小青科学网_18
-  type: vless
-  server: 69.8.133.6
-  port: 443
   tls: true
   skip-cert-verify: true
   udp: true
@@ -6318,21 +6316,6 @@ proxies:
   network: ws
   ws-opts:
     path: /
-    headers:
-      Host: snip.edgeoneai.cc.cd
-  client-fingerprint: chrome
-  uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
-- name: 未知  YouTube@小青科学网_87
-  type: vless
-  server: 165.232.173.161
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  servername: snip.edgeoneai.cc.cd
-  network: ws
-  ws-opts:
-    path: /fdip=sstp://vpn:vpn@public-vpn-200.opengw.net:443
     headers:
       Host: snip.edgeoneai.cc.cd
   client-fingerprint: chrome
@@ -7128,6 +7111,21 @@ proxies:
 - name: 荷兰_xiaozhou168.top_93
   type: vless
   server: 103.102.228.113
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  servername: snip.edgeoneai.cc.cd
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: snip.edgeoneai.cc.cd
+  client-fingerprint: chrome
+  uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
+- name: 美国_xiaozhou168.top_94
+  type: vless
+  server: 154.21.197.32
   port: 443
   tls: true
   skip-cert-verify: true
@@ -8662,20 +8660,6 @@ proxies:
       Host: snip.edgeoneai.cc.cd
   client-fingerprint: chrome
   uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
-- name: 亚美尼亚_xiaozhou168.top_279
-  type: vless
-  server: 88.218.92.157
-  port: 8443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  servername: snip.edgeoneai.cc.cd
-  network: ws
-  ws-opts:
-    path: /fp=chrome
-    headers:
-      Host: snip.edgeoneai.cc.cd
-  uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
 - name: 新加坡_xiaozhou168.top_280
   type: vless
   server: 43.174.195.1
@@ -9144,6 +9128,21 @@ proxies:
       Host: snip.edgeoneai.cc.cd
   client-fingerprint: chrome
   uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
+- name: 美国_xiaozhou168.top_333
+  type: vless
+  server: 154.21.197.32
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  servername: snip.edgeoneai.cc.cd
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: snip.edgeoneai.cc.cd
+  client-fingerprint: chrome
+  uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
 - name: 美国_xiaozhou168.top_334
   type: vless
   server: 179.253.247.47
@@ -9247,21 +9246,6 @@ proxies:
       Host: snip.edgeoneai.cc.cd
   client-fingerprint: chrome
   uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
-- name: 香港_xiaozhou168.top_356
-  type: vless
-  server: 5.188.33.40
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  servername: snip.edgeoneai.cc.cd
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: snip.edgeoneai.cc.cd
-  client-fingerprint: chrome
-  uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
 - name: 新加坡_xiaozhou168.top_359
   type: vless
   server: 116.251.217.65
@@ -9352,21 +9336,6 @@ proxies:
   type: vless
   server: 5.223.70.20
   port: 8443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  servername: snip.edgeoneai.cc.cd
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: snip.edgeoneai.cc.cd
-  client-fingerprint: chrome
-  uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
-- name: 新加坡_xiaozhou168.top_368
-  type: vless
-  server: 69.8.133.6
-  port: 443
   tls: true
   skip-cert-verify: true
   udp: true
@@ -9896,6 +9865,21 @@ proxies:
       Host: snip.edgeoneai.cc.cd
   client-fingerprint: chrome
   uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
+- name: 亚美尼亚_xiaozhou168.top_437
+  type: vless
+  server: 88.218.92.157
+  port: 8443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  servername: snip.edgeoneai.cc.cd
+  network: ws
+  ws-opts:
+    path: /fp=chrome
+    headers:
+      Host: snip.edgeoneai.cc.cd
+  client-fingerprint: chrome
+  uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
 - name: 新加坡_xiaozhou168.top_438
   type: vless
   server: 138.2.66.236
@@ -10106,21 +10090,6 @@ proxies:
       Host: snip.edgeoneai.cc.cd
   client-fingerprint: chrome
   uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
-- name: 新加坡_xiaozhou168.top_468
-  type: vless
-  server: 165.232.173.161
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  servername: snip.edgeoneai.cc.cd
-  network: ws
-  ws-opts:
-    path: /fdip=sstp://vpn:vpn@public-vpn-200.opengw.net:443
-    headers:
-      Host: snip.edgeoneai.cc.cd
-  client-fingerprint: chrome
-  uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
 - name: 智利_xiaozhou168.top_469
   type: vless
   server: 129.151.124.127
@@ -10325,6 +10294,21 @@ proxies:
   network: ws
   ws-opts:
     path: /fdip=sstp://vpn:vpn@public-vpn-200.opengw.net:443
+    headers:
+      Host: snip.edgeoneai.cc.cd
+  client-fingerprint: chrome
+  uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
+- name: 韩国(独立思维)
+  type: vless
+  server: 123.111.169.70
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  servername: snip.edgeoneai.cc.cd
+  network: ws
+  ws-opts:
+    path: /
     headers:
       Host: snip.edgeoneai.cc.cd
   client-fingerprint: chrome
@@ -11617,6 +11601,21 @@ proxies:
       Host: snip.edgeoneai.cc.cd
   client-fingerprint: chrome
   uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
+- name: 美国(独立思维)_99
+  type: vless
+  server: 154.21.197.32
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  servername: snip.edgeoneai.cc.cd
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: snip.edgeoneai.cc.cd
+  client-fingerprint: chrome
+  uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
 - name: 美国(独立思维)_100
   type: vless
   server: 194.55.166.65
@@ -11988,17 +11987,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 美国  YouTube@小青科学网_29
-  type: vless
-  server: 208.84.100.209
-  port: 8080
-  tls: false
-  skip-cert-verify: true
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-  uuid: 36c3dcc2-17b6-4478-b8a7-3978e6d5afe9
 - name: 德国  YouTube@小青科学网_9
   type: vless
   server: 78.17.178.125
@@ -18565,18 +18553,6 @@ proxies:
   client-fingerprint: firefox
   uuid: 90157e25-cee1-4217-921e-91f300bc1a24
   flow: xtls-rprx-vision
-- name: 美国  YouTube@小青科学网
-  type: vless
-  server: 212.69.135.27
-  port: 8443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: uk-room05.filesnap.tech
-  servername: uk-room05.filesnap.tech
-  client-fingerprint: firefox
-  uuid: 1b8a6692-d057-41f8-a108-7a02daefcfd6
-  flow: xtls-rprx-vision
 - name: 俄罗斯  YouTube@小青科学网
   type: vless
   server: 92.243.66.79
@@ -18606,30 +18582,6 @@ proxies:
   uuid: c8b455ad-fff1-43e9-9af9-d97585c4534a
   alterId: 0
   cipher: auto
-- name: 美国  YouTube@小青科学网_33
-  type: vless
-  server: 212.69.135.27
-  port: 8443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: uk-room05.filesnap.tech
-  servername: uk-room05.filesnap.tech
-  client-fingerprint: firefox
-  uuid: a941243b-4b25-465f-ba2c-1dc4e1d16217
-  flow: xtls-rprx-vision
-- name: 美国  YouTube@小青科学网_4
-  type: vless
-  server: 212.69.135.27
-  port: 8443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: uk-room05.filesnap.tech
-  servername: uk-room05.filesnap.tech
-  client-fingerprint: firefox
-  uuid: 857e5668-88b9-45cd-a600-79e55c04d8a8
-  flow: xtls-rprx-vision
 - name: 瑞士  YouTube@小青科学网_1
   type: vless
   server: prvtch.titun.su
@@ -18658,18 +18610,6 @@ proxies:
       Host: jp3.yohototo.top
   client-fingerprint: unsafe
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-- name: 英国  YouTube@小青科学网_10
-  type: vless
-  server: 212.69.135.27
-  port: 8443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: uk-room05.filesnap.tech
-  servername: uk-room05.filesnap.tech
-  client-fingerprint: firefox
-  uuid: b3ac565c-fe3a-4279-868c-43c41c05e358
-  flow: xtls-rprx-vision
 - name: 韩国  YouTube@小青科学网_1
   type: vless
   server: 168.107.36.135
@@ -18686,66 +18626,6 @@ proxies:
       Host: jp3.yohototo.top
   client-fingerprint: unsafe
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-- name: 美国  YouTube@小青科学网_32
-  type: vless
-  server: 212.69.135.26
-  port: 8443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: uk-room05.filesnap.tech
-  servername: uk-room05.filesnap.tech
-  client-fingerprint: firefox
-  uuid: e1b32562-91ba-404f-946e-d4c41293a67b
-  flow: xtls-rprx-vision
-- name: 美国  YouTube@小青科学网_35
-  type: vless
-  server: 212.69.135.26
-  port: 8443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: uk-room05.filesnap.tech
-  servername: uk-room05.filesnap.tech
-  client-fingerprint: firefox
-  uuid: c1b25259-727d-438a-bc7b-bc74f7b9917d
-  flow: xtls-rprx-vision
-- name: 美国  YouTube@小青科学网_49
-  type: vless
-  server: 212.69.135.27
-  port: 8443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: uk-room05.filesnap.tech
-  servername: uk-room05.filesnap.tech
-  client-fingerprint: chrome
-  uuid: 688ece4d-84ee-4db7-bc61-85776df0a3b4
-  flow: xtls-rprx-vision
-- name: 美国  YouTube@小青科学网_58
-  type: vless
-  server: 212.69.135.27
-  port: 8443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: uk-room05.filesnap.tech
-  servername: uk-room05.filesnap.tech
-  client-fingerprint: chrome
-  uuid: b3ac565c-fe3a-4279-868c-43c41c05e358
-  flow: xtls-rprx-vision
-- name: 英国  YouTube@小青科学网_11
-  type: vless
-  server: 212.69.135.27
-  port: 8443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: uk-room05.filesnap.tech
-  servername: uk-room05.filesnap.tech
-  client-fingerprint: firefox
-  uuid: 688ece4d-84ee-4db7-bc61-85776df0a3b4
-  flow: xtls-rprx-vision
 - name: 荷兰  YouTube@小青科学网_1
   type: vless
   server: 76574ct.nl7.h1clayd.click
@@ -18774,18 +18654,6 @@ proxies:
   uuid: c8b455ad-fff1-43e9-9af9-d97585c4534a
   alterId: 0
   cipher: auto
-- name: 土耳其  YouTube@小青科学网_7
-  type: vless
-  server: 5.104.74.117
-  port: 8443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: uk-room05.filesnap.tech
-  servername: uk-room05.filesnap.tech
-  client-fingerprint: firefox
-  uuid: 6d477a1e-40ec-4e27-940a-d398092e63af
-  flow: xtls-rprx-vision
 - name: 荷兰  YouTube@小青科学网_7
   type: vless
   server: 15b171g.nl7.h1clayd.click
@@ -19218,6 +19086,17 @@ proxies:
     headers:
       Host: soli-gghosin4-cell.dormhost.app
   uuid: bc4a4b66-c3fc-4f91-938e-4d93698c0d43
+- name: 荷兰  YouTube@小青科学网_14
+  type: vless
+  server: 5d0319t.nl7.h1clayd.click
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: 5d0319t.nl7.h1clayd.click
+  servername: 5d0319t.nl7.h1clayd.click
+  client-fingerprint: firefox
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
 - name: 荷兰  YouTube@小青科学网_21
   type: vless
   server: novonl.subv.ru
@@ -19246,6 +19125,17 @@ proxies:
       Host: jp3.yohototo.top
   client-fingerprint: chrome
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+- name: 未知  YouTube@小青科学网_25
+  type: vless
+  server: 5d0319t.nl7.h1clayd.click
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: 5d0319t.nl7.h1clayd.click
+  servername: 5d0319t.nl7.h1clayd.click
+  client-fingerprint: firefox
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
 - name: 未知  YouTube@小青科学网_28
   type: vless
   server: ee.subv.ru
@@ -20211,6 +20101,17 @@ proxies:
   servername: 5d0319t.nl7.h1clayd.click
   client-fingerprint: firefox
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+- name: 荷兰  YouTube@小青科学网_18
+  type: vless
+  server: 5d0319t.nl7.h1clayd.click
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: 5d0319t.nl7.h1clayd.click
+  servername: 5d0319t.nl7.h1clayd.click
+  client-fingerprint: chrome
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
 - name: 荷兰  YouTube@小青科学网_23
   type: vless
   server: 5d0319t.nl7.h1clayd.click
@@ -20698,6 +20599,18 @@ proxies:
       Host: jp3.yohototo.top
   client-fingerprint: unsafe
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+- name: 爱尔兰  YouTube@小青科学网
+  type: vless
+  server: 83.141.92.168
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: sladovna.russianpiwo.fun
+  servername: sladovna.russianpiwo.fun
+  client-fingerprint: chrome
+  uuid: a7595994-695d-484e-bfcb-e9fbb73cfa39
+  flow: xtls-rprx-vision
 - name: 美国  YouTube@小青科学网_19
   type: vless
   server: 162.35.101.177
@@ -20799,6 +20712,15 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: YouTube顺丰资源 爱尔兰_28
+  type: vless
+  server: 83.141.92.168
+  port: 443
+  tls: false
+  skip-cert-verify: false
+  servername: sladovna.russianpiwo.fun
+  network: tcp
+  uuid: a7595994-695d-484e-bfcb-e9fbb73cfa39
 - name: YouTube顺丰资源 新西兰_30
   type: ss
   server: 202.50.253.45
@@ -22332,6 +22254,18 @@ proxies:
     headers:
       Host: cffq.pages.dev
   uuid: 97514cec-cf70-42b1-9743-3f89122adc8e
+- name: 美国(独立思维) (29)
+  type: vless
+  server: 83.141.92.168
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: sladovna.russianpiwo.fun
+  servername: sladovna.russianpiwo.fun
+  client-fingerprint: chrome
+  uuid: a7595994-695d-484e-bfcb-e9fbb73cfa39
+  flow: xtls-rprx-vision
 - name: 美国(独立思维) (30)
   type: vless
   server: 196.196.148.85
@@ -22658,6 +22592,15 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: YouTube顺丰资源 爱尔兰_30
+  type: vless
+  server: 83.141.92.168
+  port: 443
+  tls: false
+  skip-cert-verify: false
+  servername: sladovna.russianpiwo.fun
+  network: tcp
+  uuid: a7595994-695d-484e-bfcb-e9fbb73cfa39
 - name: YouTube顺丰资源 新西兰_31
   type: ss
   server: 202.50.253.18
@@ -23988,6 +23931,15 @@ proxies:
   servername: 7aa271t.es1.h1clayd.click
   network: tcp
   uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+- name: YouTube顺丰资源 爱尔兰_22
+  type: vless
+  server: 83.141.92.168
+  port: 443
+  tls: false
+  skip-cert-verify: false
+  servername: sladovna.russianpiwo.fun
+  network: tcp
+  uuid: a7595994-695d-484e-bfcb-e9fbb73cfa39
 - name: YouTube顺丰资源 美国_23
   type: vless
   server: api.ferrin.uk
@@ -25093,6 +25045,19 @@ proxies:
   uuid: f23bb427c1f94373876c2f43e9f790f3
   alterId: 0
   cipher: auto
+- name: 香港(独立思维)
+  type: vmess
+  server: 38.55.96.246
+  port: 2082
+  tls: false
+  skip-cert-verify: false
+  udp: true
+  network: ws
+  ws-opts:
+    path: /vmess
+  uuid: e8d0f1ad-1b9c-4d92-a334-449dc4c38ff8
+  alterId: 0
+  cipher: auto
 - name: 德国(独立思维) (2)
   type: vless
   server: 31.76.127.59
@@ -25999,6 +25964,18 @@ proxies:
       Host: vlso5.1d.mom
   client-fingerprint: chrome
   uuid: a1de0630-5786-48a0-84f6-dc6f2de10d6d
+- name: 美国(独立思维) (45)
+  type: vless
+  server: 83.141.92.168
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: sladovna.russianpiwo.fun
+  servername: sladovna.russianpiwo.fun
+  client-fingerprint: chrome
+  uuid: a7595994-695d-484e-bfcb-e9fbb73cfa39
+  flow: xtls-rprx-vision
 - name: 荷兰(独立思维) (4)
   type: vless
   server: 13.141.36.63
@@ -26115,6 +26092,18 @@ proxies:
     grpc-service-name: 5b79e8a94241
   client-fingerprint: firefox
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+- name: 美国(独立思维) (48)
+  type: vless
+  server: 83.141.92.168
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: sladovna.russianpiwo.fun
+  servername: sladovna.russianpiwo.fun
+  client-fingerprint: chrome
+  uuid: a7595994-695d-484e-bfcb-e9fbb73cfa39
+  flow: xtls-rprx-vision
 - name: 美国(独立思维) (49)
   type: vless
   server: 83.141.73.90
@@ -26454,6 +26443,15 @@ proxies:
   servername: v3.bebepf.globalinetforallalwaysandneverbanyoubelieveme.com
   network: grpc
   uuid: 3710fcb0-c186-48dc-a75f-08b39a50579a
+- name: YouTube顺丰资源 爱尔兰_37
+  type: vless
+  server: 83.141.92.168
+  port: 443
+  tls: false
+  skip-cert-verify: false
+  servername: sladovna.russianpiwo.fun
+  network: tcp
+  uuid: a7595994-695d-484e-bfcb-e9fbb73cfa39
 - name: YouTube顺丰资源 西班牙_40
   type: vless
   server: 196.196.148.76
@@ -27088,19 +27086,6 @@ proxies:
   servername: eeeeeeee.oooo-2.ccwu.cc
   network: xhttp
   uuid: ec7b8366-7003-4363-802a-9a08494ffc40
-- name: YouTube顺丰资源 美国_129
-  type: vmess
-  server: 38.55.96.246
-  port: 2082
-  tls: false
-  network: ws
-  ws-opts:
-    path: /vmess
-    headers:
-      host: 38.55.96.246
-  uuid: e8d0f1ad-1b9c-4d92-a334-449dc4c38ff8
-  alterId: 0
-  cipher: auto
 - name: YouTube顺丰资源 西班牙_130
   type: vless
   server: 196.196.149.81
@@ -29439,2626 +29424,6 @@ proxies:
   client-fingerprint: safari
   uuid: d6f86ea2-e932-1b5b-aa54-e5203d42c173
   flow: xtls-rprx-vision
-- name: 美国(yudou99.com 玉豆分享)
-  type: vless
-  server: 172.66.214.122
-  port: 2087
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: dfdgxdf.pages.dev
-  servername: dfdgxdf.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: dfdgxdf.pages.dev
-  client-fingerprint: chrome
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-- name: 美国(yudou99.com 玉豆分享) (2)
-  type: vless
-  server: 172.66.214.124
-  port: 2053
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: dfdgxdf.pages.dev
-  servername: dfdgxdf.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: dfdgxdf.pages.dev
-  client-fingerprint: chrome
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-- name: 美国(yudou99.com 玉豆分享) (3)
-  type: vless
-  server: 172.66.214.107
-  port: 2053
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: dfdgxdf.pages.dev
-  servername: dfdgxdf.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: dfdgxdf.pages.dev
-  client-fingerprint: chrome
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-- name: 美国(yudou99.com 玉豆分享) (4)
-  type: vless
-  server: 172.66.129.144
-  port: 2053
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: hhh-73a.pages.dev
-  servername: hhh-73a.pages.dev
-  network: ws
-  ws-opts:
-    path: /items/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
-    headers:
-      Host: hhh-73a.pages.dev
-  client-fingerprint: chrome
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-- name: 美国(yudou99.com 玉豆分享) (5)
-  type: vless
-  server: 172.66.214.90
-  port: 2087
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: hhh-73a.pages.dev
-  servername: hhh-73a.pages.dev
-  network: ws
-  ws-opts:
-    path: /retrieve/community/help/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
-    headers:
-      Host: hhh-73a.pages.dev
-  client-fingerprint: chrome
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-- name: 美国(yudou99.com 玉豆分享) (6)
-  type: vless
-  server: 172.66.214.95
-  port: 2096
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: 1-5l3.pages.dev
-  servername: 1-5l3.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 1-5l3.pages.dev
-  client-fingerprint: chrome
-  uuid: ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d
-- name: 日本(yudou99.com 玉豆分享)
-  type: vless
-  server: 161.118.227.139
-  port: 8443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: senflarelink-node-m3bfbn.pages.dev
-  servername: senflarelink-node-m3bfbn.pages.dev
-  network: ws
-  ws-opts:
-    path: /flow=
-    headers:
-      Host: senflarelink-node-m3bfbn.pages.dev
-  client-fingerprint: chrome
-  uuid: b69cf773-da16-486e-afce-a45b94f998b3
-- name: 日本(yudou99.com 玉豆分享) (2)
-  type: vless
-  server: 167.179.77.74
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: v1n3.11676767.xyz
-  servername: v1n3.11676767.xyz
-  network: ws
-  ws-opts:
-    path: /go.php/products
-    headers:
-      Host: v1n3.11676767.xyz
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-- name: 美国(yudou99.com 玉豆分享) (7)
-  type: vless
-  server: 172.66.216.123
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: senflarelink-node-z6sdco.pages.dev
-  servername: senflarelink-node-z6sdco.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: senflarelink-node-z6sdco.pages.dev
-  client-fingerprint: chrome
-  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
-- name: 日本(yudou99.com 玉豆分享) (3)
-  type: vless
-  server: 161.118.227.139
-  port: 8443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: senflarelink-node-m3bfbn.pages.dev
-  servername: senflarelink-node-m3bfbn.pages.dev
-  network: ws
-  ws-opts:
-    path: /flow=
-    headers:
-      Host: senflarelink-node-m3bfbn.pages.dev
-  uuid: b69cf773-da16-486e-afce-a45b94f998b3
-- name: 美国(yudou99.com 玉豆分享) (8)
-  type: vless
-  server: 43.174.195.1
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: v1n3.11676767.xyz
-  servername: v1n3.11676767.xyz
-  network: ws
-  ws-opts:
-    path: /go.php/products
-    headers:
-      Host: v1n3.11676767.xyz
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-- name: 美国(yudou99.com 玉豆分享) (9)
-  type: vless
-  server: 104.17.52.88
-  port: 2053
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: 1-5l3.pages.dev
-  servername: 1-5l3.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 1-5l3.pages.dev
-  client-fingerprint: chrome
-  uuid: ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d
-- name: 印度(yudou99.com 玉豆分享)
-  type: vless
-  server: 103.107.53.42
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: iok.yunn.me
-  servername: iok.yunn.me
-  network: ws
-  ws-opts:
-    path: /info/document/proxyip=ProxyIP.US.CMLiussss.net?ed=2560
-    headers:
-      Host: iok.yunn.me
-  client-fingerprint: chrome
-  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
-- name: 美国(yudou99.com 玉豆分享) (10)
-  type: vless
-  server: 104.19.57.221
-  port: 2083
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: 1-5l3.pages.dev
-  servername: 1-5l3.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 1-5l3.pages.dev
-  client-fingerprint: chrome
-  uuid: ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d
-- name: 美国(yudou99.com 玉豆分享) (11)
-  type: vless
-  server: 104.16.240.229
-  port: 2096
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: dfdgxdf.pages.dev
-  servername: dfdgxdf.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: dfdgxdf.pages.dev
-  client-fingerprint: chrome
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-- name: 美国(yudou99.com 玉豆分享) (12)
-  type: vless
-  server: 104.17.100.41
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: dfdgxdf.pages.dev
-  servername: dfdgxdf.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: dfdgxdf.pages.dev
-  client-fingerprint: chrome
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-- name: 美国(yudou99.com 玉豆分享) (13)
-  type: vless
-  server: 212.17.225.65
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: ger10.starmy.store
-  servername: ger10.starmy.store
-  client-fingerprint: chrome
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-  flow: xtls-rprx-vision
-- name: 德国(yudou99.com 玉豆分享) (2)
-  type: vless
-  server: ger10.starmy.store
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: ger10.starmy.store
-  servername: ger10.starmy.store
-  client-fingerprint: chrome
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-  flow: xtls-rprx-vision
-- name: 美国(yudou99.com 玉豆分享) (14)
-  type: vless
-  server: 104.18.35.32
-  port: 8443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: hhh-73a.pages.dev
-  servername: hhh-73a.pages.dev
-  network: ws
-  ws-opts:
-    path: /detail/player/series/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
-    headers:
-      Host: hhh-73a.pages.dev
-  client-fingerprint: chrome
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-- name: 美国(yudou99.com 玉豆分享) (15)
-  type: vless
-  server: 104.18.39.50
-  port: 2096
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: hhh-73a.pages.dev
-  servername: hhh-73a.pages.dev
-  network: ws
-  ws-opts:
-    path: /channel/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
-    headers:
-      Host: hhh-73a.pages.dev
-  client-fingerprint: chrome
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-- name: 美国(yudou99.com 玉豆分享) (16)
-  type: vless
-  server: 104.17.51.55
-  port: 8443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: 1-5l3.pages.dev
-  servername: 1-5l3.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 1-5l3.pages.dev
-  client-fingerprint: chrome
-  uuid: ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d
-- name: 美国(yudou99.com 玉豆分享) (17)
-  type: vless
-  server: 104.17.149.242
-  port: 2053
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: 1-5l3.pages.dev
-  servername: 1-5l3.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 1-5l3.pages.dev
-  client-fingerprint: chrome
-  uuid: ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d
-- name: 美国(yudou99.com 玉豆分享) (18)
-  type: vless
-  server: 104.19.57.221
-  port: 2083
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: 1-5l3.pages.dev
-  servername: 1-5l3.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-  client-fingerprint: chrome
-  uuid: ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d
-- name: 美国(yudou99.com 玉豆分享) (19)
-  type: vless
-  server: 104.17.149.242
-  port: 2053
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: 1-5l3.pages.dev
-  servername: 1-5l3.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-  client-fingerprint: chrome
-  uuid: ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d
-- name: 美国(yudou99.com 玉豆分享) (20)
-  type: vless
-  server: 172.66.0.118
-  port: 8443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: senflarelink-node-m3bfbn.pages.dev
-  servername: senflarelink-node-m3bfbn.pages.dev
-  network: ws
-  ws-opts:
-    path: /flow=
-    headers:
-      Host: senflarelink-node-m3bfbn.pages.dev
-  client-fingerprint: chrome
-  uuid: b69cf773-da16-486e-afce-a45b94f998b3
-- name: 美国(yudou99.com 玉豆分享) (21)
-  type: vless
-  server: 172.66.0.118
-  port: 8443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: senflarelink-node-m3bfbn.pages.dev
-  servername: senflarelink-node-m3bfbn.pages.dev
-  network: ws
-  ws-opts:
-    path: /flow=
-    headers:
-      Host: senflarelink-node-m3bfbn.pages.dev
-  uuid: b69cf773-da16-486e-afce-a45b94f998b3
-- name: 美国(yudou99.com 玉豆分享) (22)
-  type: vless
-  server: 172.64.229.245
-  port: 2053
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: 1-5l3.pages.dev
-  servername: 1-5l3.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 1-5l3.pages.dev
-  client-fingerprint: chrome
-  uuid: ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d
-- name: 美国(yudou99.com 玉豆分享) (23)
-  type: vless
-  server: 104.17.155.244
-  port: 2053
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: 1-5l3.pages.dev
-  servername: 1-5l3.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 1-5l3.pages.dev
-  client-fingerprint: chrome
-  uuid: ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d
-- name: 美国(yudou99.com 玉豆分享) (24)
-  type: vless
-  server: 104.17.22.231
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: v1n3.11676767.xyz
-  servername: v1n3.11676767.xyz
-  network: ws
-  ws-opts:
-    path: /go.php/products
-    headers:
-      Host: v1n3.11676767.xyz
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-- name: 美国(yudou99.com 玉豆分享) (25)
-  type: vless
-  server: 104.16.255.187
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: dfdgxdf.pages.dev
-  servername: dfdgxdf.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: dfdgxdf.pages.dev
-  client-fingerprint: chrome
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-- name: 美国(yudou99.com 玉豆分享) (26)
-  type: vless
-  server: 172.64.229.156
-  port: 2053
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: dfdgxdf.pages.dev
-  servername: dfdgxdf.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: dfdgxdf.pages.dev
-  client-fingerprint: chrome
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-- name: 美国(yudou99.com 玉豆分享) (27)
-  type: vless
-  server: 104.19.42.239
-  port: 2087
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: iok.yunn.me
-  servername: iok.yunn.me
-  network: ws
-  ws-opts:
-    path: /info/document/proxyip=ProxyIP.US.CMLiussss.net?ed=2560
-    headers:
-      Host: iok.yunn.me
-  client-fingerprint: chrome
-  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
-- name: 美国(yudou99.com 玉豆分享) (28)
-  type: vless
-  server: 172.66.0.118
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: v1n3.11676767.xyz
-  servername: v1n3.11676767.xyz
-  network: ws
-  ws-opts:
-    path: /picture/lessons
-    headers:
-      Host: v1n3.11676767.xyz
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-- name: 美国(yudou99.com 玉豆分享) (29)
-  type: vless
-  server: 104.17.152.35
-  port: 8443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: dfdgxdf.pages.dev
-  servername: dfdgxdf.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: dfdgxdf.pages.dev
-  client-fingerprint: chrome
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-- name: 美国(yudou99.com 玉豆分享) (30)
-  type: vless
-  server: 104.18.35.158
-  port: 2096
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: hhh-73a.pages.dev
-  servername: hhh-73a.pages.dev
-  network: ws
-  ws-opts:
-    path: /user/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
-    headers:
-      Host: hhh-73a.pages.dev
-  client-fingerprint: chrome
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-- name: 美国(yudou99.com 玉豆分享) (31)
-  type: vless
-  server: 104.19.151.232
-  port: 2083
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: 1-5l3.pages.dev
-  servername: 1-5l3.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 1-5l3.pages.dev
-  client-fingerprint: chrome
-  uuid: ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d
-- name: 美国(yudou99.com 玉豆分享) (32)
-  type: ss
-  server: 202.50.253.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国(yudou99.com 玉豆分享) (33)
-  type: ss
-  server: 202.50.253.72
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 意大利(yudou99.com 玉豆分享)
-  type: ss
-  server: 202.50.253.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国(yudou99.com 玉豆分享) (34)
-  type: ss
-  server: 202.50.253.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 俄罗斯(yudou99.com 玉豆分享)
-  type: vless
-  server: 91.201.115.156
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: iok.yunn.me
-  servername: iok.yunn.me
-  network: ws
-  ws-opts:
-    path: /info/document/proxyip=ProxyIP.US.CMLiussss.net?ed=2560
-    headers:
-      Host: iok.yunn.me
-  client-fingerprint: chrome
-  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
-- name: 意大利(yudou99.com 玉豆分享) (2)
-  type: ss
-  server: 202.50.253.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 意大利(yudou99.com 玉豆分享) (3)
-  type: ss
-  server: 202.50.253.99
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国(yudou99.com 玉豆分享) (35)
-  type: vless
-  server: 185.34.52.197
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: iok.yunn.me
-  servername: iok.yunn.me
-  network: ws
-  ws-opts:
-    path: /info/document/proxyip=ProxyIP.US.CMLiussss.net?ed=2560
-    headers:
-      Host: iok.yunn.me
-  client-fingerprint: chrome
-  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
-- name: 美国(yudou99.com 玉豆分享) (36)
-  type: trojan
-  server: 104.19.9.47
-  port: 2096
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: N0Q4xprJ2d4X4pRCQ29l8JkcZd0.paGES.DeV
-  servername: N0Q4xprJ2d4X4pRCQ29l8JkcZd0.paGES.DeV
-  network: ws
-  ws-opts:
-    path: /tr/lqCTAonDgcErIZylZuNyy?ed=2560
-  alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  password: vP!XvZBNdw.e*ddSgmH!
-- name: 荷兰(yudou99.com 玉豆分享)
-  type: vless
-  server: 132.226.199.170
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: v1n3.11676767.xyz
-  servername: v1n3.11676767.xyz
-  network: ws
-  ws-opts:
-    path: /picture/lessons
-    headers:
-      Host: v1n3.11676767.xyz
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-- name: 西班牙(yudou99.com 玉豆分享)
-  type: vless
-  server: 185.18.250.252
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: edu.ruangguru.com.r3xxe.eu.cc
-  servername: edu.ruangguru.com.r3xxe.eu.cc
-  network: ws
-  ws-opts:
-    path: /nl-tw
-    headers:
-      Host: edu.ruangguru.com.r3xxe.eu.cc
-  client-fingerprint: chrome
-  uuid: f77299ea-e13d-417d-8cdc-ce5566dfc94b
-- name: 意大利(yudou99.com 玉豆分享) (4)
-  type: ss
-  server: 202.50.253.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 意大利(yudou99.com 玉豆分享) (5)
-  type: ss
-  server: 202.50.253.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 意大利(yudou99.com 玉豆分享) (6)
-  type: ss
-  server: 202.50.253.90
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 西班牙(yudou99.com 玉豆分享) (2)
-  type: vless
-  server: 185.18.250.252
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: edu.ruangguru.com.r3xxe.eu.cc
-  servername: edu.ruangguru.com.r3xxe.eu.cc
-  network: ws
-  ws-opts:
-    path: /nl-tw
-    headers:
-      Host: edu.ruangguru.com.r3xxe.eu.cc
-  uuid: f77299ea-e13d-417d-8cdc-ce5566dfc94b
-- name: 美国(yudou99.com 玉豆分享) (37)
-  type: vless
-  server: 104.19.168.19
-  port: 2096
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: 1-5l3.pages.dev
-  servername: 1-5l3.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-  client-fingerprint: chrome
-  uuid: ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d
-- name: 美国(yudou99.com 玉豆分享) (38)
-  type: ss
-  server: 202.50.253.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 意大利(yudou99.com 玉豆分享) (7)
-  type: ss
-  server: 202.50.253.99
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 意大利(yudou99.com 玉豆分享) (8)
-  type: ss
-  server: 202.50.253.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 新西兰(yudou99.com 玉豆分享)
-  type: ss
-  server: 202.50.253.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 新西兰(yudou99.com 玉豆分享) (2)
-  type: ss
-  server: 202.50.253.72
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 意大利(yudou99.com 玉豆分享) (9)
-  type: ss
-  server: 202.50.253.81
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国(yudou99.com 玉豆分享) (39)
-  type: trojan
-  server: 31.77.138.59
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: fl.global-cdn.org
-  servername: fl.global-cdn.org
-  network: grpc
-  grpc-opts:
-    grpc-service-name: ajv
-  alpn:
-  - h2
-  client-fingerprint: firefox
-  password: wmE07TDrSE4z1-c6weJurQP827HLp6wQ
-- name: 美国(yudou99.com 玉豆分享) (40)
-  type: vless
-  server: 104.17.139.12
-  port: 8443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: senflarelink-node-m3bfbn.pages.dev
-  servername: senflarelink-node-m3bfbn.pages.dev
-  network: ws
-  ws-opts:
-    path: /flow=
-    headers:
-      Host: senflarelink-node-m3bfbn.pages.dev
-  client-fingerprint: chrome
-  uuid: b69cf773-da16-486e-afce-a45b94f998b3
-- name: 美国(yudou99.com 玉豆分享) (41)
-  type: vless
-  server: 172.67.68.197
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: hhh-73a.pages.dev
-  servername: hhh-73a.pages.dev
-  network: ws
-  ws-opts:
-    path: /about/discuss/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
-    headers:
-      Host: hhh-73a.pages.dev
-  client-fingerprint: chrome
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-- name: 美国(yudou99.com 玉豆分享) (42)
-  type: vless
-  server: 172.67.67.89
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: 1.proxy2.us.ci.
-  servername: 1.proxy2.us.ci.
-  network: ws
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: 1.proxy2.us.ci.
-  alpn:
-  - h3
-  - h2
-  - http/1.1
-  client-fingerprint: ios
-  uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
-- name: 美国(yudou99.com 玉豆分享) (43)
-  type: trojan
-  server: 188.114.96.3
-  port: 2096
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: n0q4XPrJ2D4X4PRCQ29L8JKCZd0.pAGES.dev
-  servername: n0q4XPrJ2D4X4PRCQ29L8JKCZd0.pAGES.dev
-  network: ws
-  ws-opts:
-    path: /tr/ZFttmjSqvda5ohOQ?ed=2560
-  alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  password: vP!XvZBNdw.e*ddSgmH!
-- name: 美国(yudou99.com 玉豆分享) (44)
-  type: vless
-  server: 104.16.100.249
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: senflarelink-node-lyrx02.pages.dev
-  servername: senflarelink-node-lyrx02.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: senflarelink-node-lyrx02.pages.dev
-  client-fingerprint: chrome
-  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
-- name: 德国(yudou99.com 玉豆分享) (3)
-  type: vless
-  server: 212.17.225.65
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: ger10.starmy.store
-  servername: ger10.starmy.store
-  client-fingerprint: firefox
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-  flow: xtls-rprx-vision
-- name: 美国(yudou99.com 玉豆分享) (45)
-  type: vless
-  server: 172.64.151.3
-  port: 2087
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: dfdgxdf.pages.dev
-  servername: dfdgxdf.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: dfdgxdf.pages.dev
-  client-fingerprint: chrome
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-- name: 德国(yudou99.com 玉豆分享) (4)
-  type: vless
-  server: 212.17.225.65
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: ger10.starmy.store
-  servername: ger10.starmy.store
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-  flow: xtls-rprx-vision
-- name: 美国(yudou99.com 玉豆分享) (46)
-  type: vless
-  server: 8.35.211.73
-  port: 2087
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: d39333476.pages.dev
-  servername: d39333476.pages.dev
-  network: ws
-  ws-opts:
-    path: /resource
-    headers:
-      Host: d39333476.pages.dev
-  client-fingerprint: chrome
-  uuid: 9f534ac4-3c58-4a16-8b74-13dff09a0cf1
-- name: 德国(yudou99.com 玉豆分享) (5)
-  type: vless
-  server: ger10.starmy.store
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: ger10.starmy.store
-  servername: ger10.starmy.store
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-  flow: xtls-rprx-vision
-- name: 美国(yudou99.com 玉豆分享) (47)
-  type: vless
-  server: 172.64.229.177
-  port: 2083
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: 1-5l3.pages.dev
-  servername: 1-5l3.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 1-5l3.pages.dev
-  client-fingerprint: chrome
-  uuid: ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d
-- name: 美国(yudou99.com 玉豆分享) (48)
-  type: vless
-  server: 188.114.97.6
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: quiz.int.vidio.com.ex33r.eu.cc
-  servername: quiz.int.vidio.com.ex33r.eu.cc
-  network: ws
-  ws-opts:
-    path: /id-pusat
-  uuid: 63ec2a82-e47c-4782-a89e-9aca2baf17ef
-- name: 美国(yudou99.com 玉豆分享) (49)
-  type: vless
-  server: 104.17.136.185
-  port: 2083
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: hhh-73a.pages.dev
-  servername: hhh-73a.pages.dev
-  network: ws
-  ws-opts:
-    path: /playlist/blog/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
-    headers:
-      Host: hhh-73a.pages.dev
-  client-fingerprint: chrome
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-- name: 美国(yudou99.com 玉豆分享) (50)
-  type: vless
-  server: 104.18.35.46
-  port: 2096
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: 1-5l3.pages.dev
-  servername: 1-5l3.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 1-5l3.pages.dev
-  client-fingerprint: chrome
-  uuid: ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d
-- name: 美国(yudou99.com 玉豆分享) (51)
-  type: vless
-  server: 104.20.30.241
-  port: 2083
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: hhh-73a.pages.dev
-  servername: hhh-73a.pages.dev
-  network: ws
-  ws-opts:
-    path: /ad/collect/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
-    headers:
-      Host: hhh-73a.pages.dev
-  client-fingerprint: chrome
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-- name: 美国(yudou99.com 玉豆分享) (52)
-  type: vless
-  server: 172.64.149.88
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: top-e4s.pages.dev
-  servername: top-e4s.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: top-e4s.pages.dev
-  client-fingerprint: unsafe
-  uuid: d37a75db-76b6-4db8-b213-0d5b044d138d
-- name: 美国(yudou99.com 玉豆分享) (53)
-  type: vless
-  server: 188.114.97.6
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: dfsuporte.garena.com.ex33r.eu.cc
-  servername: dfsuporte.garena.com.ex33r.eu.cc
-  network: ws
-  ws-opts:
-    path: /id-amz
-  uuid: 1043634e-8d9d-4736-83fa-f14ddc9d464c
-- name: 美国(yudou99.com 玉豆分享) (54)
-  type: vless
-  server: 104.18.45.240
-  port: 2083
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: 1-5l3.pages.dev
-  servername: 1-5l3.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 1-5l3.pages.dev
-  client-fingerprint: chrome
-  uuid: ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d
-- name: 美国(yudou99.com 玉豆分享) (55)
-  type: vless
-  server: 172.67.251.133
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: 1-5l3.pages.dev
-  servername: 1-5l3.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 1-5l3.pages.dev
-  client-fingerprint: chrome
-  uuid: ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d
-- name: 美国(yudou99.com 玉豆分享) (56)
-  type: vless
-  server: 188.114.97.6
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: zaintest.vuclip.com.r3xxe.eu.cc
-  servername: zaintest.vuclip.com.r3xxe.eu.cc
-  network: ws
-  ws-opts:
-    path: /us-gllc
-    headers:
-      Host: zaintest.vuclip.com.r3xxe.eu.cc
-  uuid: c148c68d-aba0-44b8-8f93-ded816246e2c
-- name: 美国(yudou99.com 玉豆分享) (57)
-  type: vless
-  server: 8.39.125.101
-  port: 2087
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: hhh-73a.pages.dev
-  servername: hhh-73a.pages.dev
-  network: ws
-  ws-opts:
-    path: /topic/comics/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
-    headers:
-      Host: hhh-73a.pages.dev
-  client-fingerprint: chrome
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-- name: 美国(yudou99.com 玉豆分享) (58)
-  type: vless
-  server: 104.19.17.248
-  port: 8443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: 1-5l3.pages.dev
-  servername: 1-5l3.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 1-5l3.pages.dev
-  client-fingerprint: chrome
-  uuid: ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d
-- name: 德国(yudou99.com 玉豆分享) (6)
-  type: vless
-  server: 62.169.28.4
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: v1n3.11676767.xyz
-  servername: v1n3.11676767.xyz
-  network: ws
-  ws-opts:
-    path: /picture/lessons
-    headers:
-      Host: v1n3.11676767.xyz
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-- name: 美国(yudou99.com 玉豆分享) (59)
-  type: vless
-  server: 172.64.229.177
-  port: 2083
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: 1-5l3.pages.dev
-  servername: 1-5l3.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-  client-fingerprint: chrome
-  uuid: ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d
-- name: 西班牙(yudou99.com 玉豆分享) (3)
-  type: vless
-  server: 196.196.148.227
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: 6d0d3ct.se5.h1clayd.shop
-  servername: 6d0d3ct.se5.h1clayd.shop
-  client-fingerprint: chrome
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-- name: 法国(yudou99.com 玉豆分享)
-  type: vless
-  server: 92.222.230.117
-  port: 8443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: iok.yunn.me
-  servername: iok.yunn.me
-  network: ws
-  ws-opts:
-    path: /info/document/proxyip=ProxyIP.US.CMLiussss.net?ed=2560
-    headers:
-      Host: iok.yunn.me
-  client-fingerprint: chrome
-  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
-- name: 美国(yudou99.com 玉豆分享) (60)
-  type: vless
-  server: 104.19.144.163
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: dfdgxdf.pages.dev
-  servername: dfdgxdf.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: dfdgxdf.pages.dev
-  client-fingerprint: chrome
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-- name: 美国(yudou99.com 玉豆分享) (61)
-  type: vless
-  server: 172.67.251.27
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: 1-5l3.pages.dev
-  servername: 1-5l3.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 1-5l3.pages.dev
-  client-fingerprint: chrome
-  uuid: ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d
-- name: 加拿大(yudou99.com 玉豆分享)
-  type: vless
-  server: 172.64.149.88
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: top-e4s.pages.dev
-  servername: top-e4s.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: top-e4s.pages.dev
-  client-fingerprint: unsafe
-  uuid: d37a75db-76b6-4db8-b213-0d5b044d138d
-- name: 美国(yudou99.com 玉豆分享) (62)
-  type: vless
-  server: 172.67.251.219
-  port: 2083
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: hhh-73a.pages.dev
-  servername: hhh-73a.pages.dev
-  network: ws
-  ws-opts:
-    path: /movies/live/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
-    headers:
-      Host: hhh-73a.pages.dev
-  client-fingerprint: chrome
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-- name: 美国(yudou99.com 玉豆分享) (63)
-  type: vless
-  server: 172.67.251.141
-  port: 2083
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: hhh-73a.pages.dev
-  servername: hhh-73a.pages.dev
-  network: ws
-  ws-opts:
-    path: /downloads/seasons/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
-    headers:
-      Host: hhh-73a.pages.dev
-  client-fingerprint: chrome
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-- name: 美国(yudou99.com 玉豆分享) (64)
-  type: vless
-  server: hhh-73a.pages.dev
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: hhh-73a.pages.dev
-  servername: hhh-73a.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: hhh-73a.pages.dev
-  client-fingerprint: chrome
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-- name: 美国(yudou99.com 玉豆分享) (65)
-  type: vless
-  server: 172.64.153.105
-  port: 2087
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: hhh-73a.pages.dev
-  servername: hhh-73a.pages.dev
-  network: ws
-  ws-opts:
-    path: /live/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
-    headers:
-      Host: hhh-73a.pages.dev
-  client-fingerprint: chrome
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-- name: 美国(yudou99.com 玉豆分享) (66)
-  type: vless
-  server: 172.67.251.78
-  port: 2096
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: 1-5l3.pages.dev
-  servername: 1-5l3.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 1-5l3.pages.dev
-  client-fingerprint: chrome
-  uuid: ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d
-- name: 荷兰(yudou99.com 玉豆分享) (2)
-  type: vless
-  server: 188.164.248.110
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: imanvipreserved.pages.dev
-  servername: imanvipreserved.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: imanvipreserved.pages.dev
-  uuid: 13134515-adc7-404b-8d2a-f9ad99e8dcbd
-- name: 美国(yudou99.com 玉豆分享) (67)
-  type: vless
-  server: 141.98.41.20
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: v1n3.11676767.xyz
-  servername: v1n3.11676767.xyz
-  network: ws
-  ws-opts:
-    path: /picture/lessons
-    headers:
-      Host: v1n3.11676767.xyz
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-- name: 美国(yudou99.com 玉豆分享) (68)
-  type: vless
-  server: 212.2.36.103
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: e9cc2et.se-p1.hopnode.icu
-  servername: e9cc2et.se-p1.hopnode.icu
-  client-fingerprint: firefox
-  uuid: 6b15d456-3843-411d-9812-da7a57df4e0a
-  flow: xtls-rprx-vision
-- name: 美国(yudou99.com 玉豆分享) (69)
-  type: vless
-  server: 8.39.125.162
-  port: 2053
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: 1-5l3.pages.dev
-  servername: 1-5l3.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 1-5l3.pages.dev
-  client-fingerprint: chrome
-  uuid: ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d
-- name: 美国(yudou99.com 玉豆分享) (70)
-  type: vless
-  server: 162.159.236.176
-  port: 2053
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: dfdgxdf.pages.dev
-  servername: dfdgxdf.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: dfdgxdf.pages.dev
-  client-fingerprint: chrome
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-- name: 美国(yudou99.com 玉豆分享) (71)
-  type: vless
-  server: 188.114.97.6
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: dfsuporte.garena.com.ex33r.eu.cc
-  servername: dfsuporte.garena.com.ex33r.eu.cc
-  network: ws
-  ws-opts:
-    path: id-amz
-    headers:
-      Host: dfsuporte.garena.com.ex33r.eu.cc
-  uuid: 1043634e-8d9d-4736-83fa-f14ddc9d464c
-- name: 美国(yudou99.com 玉豆分享) (72)
-  type: vless
-  server: 104.17.132.89
-  port: 2096
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: 1-5l3.pages.dev
-  servername: 1-5l3.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 1-5l3.pages.dev
-  client-fingerprint: chrome
-  uuid: ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d
-- name: 俄罗斯(yudou99.com 玉豆分享) (2)
-  type: vless
-  server: 95.140.154.46
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: app-base-njw3ky.pages.dev
-  servername: app-base-njw3ky.pages.dev
-  network: ws
-  ws-opts:
-    path: /ws?ip=95.140.154.46:443fp=chrome
-    headers:
-      Host: app-base-njw3ky.pages.dev
-  alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  uuid: 92e8d9dc-8e3b-4f81-a278-d18c6bf1b962
-- name: 西班牙(yudou99.com 玉豆分享) (4)
-  type: vless
-  server: 217.217.235.15
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: v1n3.11676767.xyz
-  servername: v1n3.11676767.xyz
-  network: ws
-  ws-opts:
-    path: /picture/lessons
-    headers:
-      Host: v1n3.11676767.xyz
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-- name: 新加坡(yudou99.com 玉豆分享)
-  type: vless
-  server: 66.90.116.135
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: www.apple.com
-  servername: www.apple.com
-  client-fingerprint: safari
-  uuid: 6b9aec02-7ea9-4760-bbfa-738341571e01
-  flow: xtls-rprx-vision
-- name: 美国(yudou99.com 玉豆分享) (73)
-  type: vless
-  server: 8.35.211.42
-  port: 2096
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: dfdgxdf.pages.dev
-  servername: dfdgxdf.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: dfdgxdf.pages.dev
-  client-fingerprint: chrome
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-- name: 美国(yudou99.com 玉豆分享) (74)
-  type: vless
-  server: 162.159.158.100
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: 1-5l3.pages.dev
-  servername: 1-5l3.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 1-5l3.pages.dev
-  client-fingerprint: chrome
-  uuid: ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d
-- name: 美国(yudou99.com 玉豆分享) (75)
-  type: vless
-  server: 217.60.60.38
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: iok.yunn.me
-  servername: iok.yunn.me
-  network: ws
-  ws-opts:
-    path: /info/document/proxyip=ProxyIP.US.CMLiussss.net?ed=2560
-    headers:
-      Host: iok.yunn.me
-  client-fingerprint: chrome
-  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
-- name: 美国(yudou99.com 玉豆分享) (76)
-  type: vless
-  server: 104.17.139.12
-  port: 8443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: senflarelink-node-m3bfbn.pages.dev
-  servername: senflarelink-node-m3bfbn.pages.dev
-  network: ws
-  ws-opts:
-    path: /flow=
-    headers:
-      Host: senflarelink-node-m3bfbn.pages.dev
-  uuid: b69cf773-da16-486e-afce-a45b94f998b3
-- name: 美国(yudou99.com 玉豆分享) (77)
-  type: vless
-  server: 162.159.148.107
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: dfdgxdf.pages.dev
-  servername: dfdgxdf.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: dfdgxdf.pages.dev
-  client-fingerprint: chrome
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-- name: 美国(yudou99.com 玉豆分享) (78)
-  type: vless
-  server: 8.35.211.214
-  port: 8443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: dfdgxdf.pages.dev
-  servername: dfdgxdf.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: dfdgxdf.pages.dev
-  client-fingerprint: chrome
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-- name: 美国(yudou99.com 玉豆分享) (79)
-  type: vless
-  server: 172.64.146.39
-  port: 2096
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: dfdgxdf.pages.dev
-  servername: dfdgxdf.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: dfdgxdf.pages.dev
-  client-fingerprint: chrome
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-- name: 美国(yudou99.com 玉豆分享) (80)
-  type: vless
-  server: 107.189.22.25
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: app-base-njw3ky.pages.dev
-  servername: app-base-njw3ky.pages.dev
-  network: ws
-  ws-opts:
-    path: /ws?ip=107.189.22.25:443fp=chrome
-    headers:
-      Host: app-base-njw3ky.pages.dev
-  alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  uuid: 92e8d9dc-8e3b-4f81-a278-d18c6bf1b962
-- name: 法国(yudou99.com 玉豆分享) (3)
-  type: vless
-  server: 147.90.14.132
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: app-base-njw3ky.pages.dev
-  servername: app-base-njw3ky.pages.dev
-  network: ws
-  ws-opts:
-    path: /ws?ip=147.90.14.132:443
-    headers:
-      Host: app-base-njw3ky.pages.dev
-  alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  uuid: 92e8d9dc-8e3b-4f81-a278-d18c6bf1b962
-- name: 新加坡(yudou99.com 玉豆分享) (2)
-  type: vless
-  server: 209.97.163.209
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: v1n3.11676767.xyz
-  servername: v1n3.11676767.xyz
-  network: ws
-  ws-opts:
-    path: /picture/lessons
-    headers:
-      Host: v1n3.11676767.xyz
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-- name: 美国(yudou99.com 玉豆分享) (81)
-  type: vless
-  server: 104.19.17.55
-  port: 2096
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: 1-5l3.pages.dev
-  servername: 1-5l3.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 1-5l3.pages.dev
-  client-fingerprint: chrome
-  uuid: ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d
-- name: 美国(yudou99.com 玉豆分享) (82)
-  type: vless
-  server: 196.196.148.187
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: 33999at.de22.hopnode.icu
-  servername: 33999at.de22.hopnode.icu
-  client-fingerprint: chrome
-  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
-  flow: xtls-rprx-vision
-- name: 英国(yudou99.com 玉豆分享)
-  type: vless
-  server: 31.76.127.59
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: v9-eim.pages.dev
-  servername: v9-eim.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
-- name: 意大利(yudou99.com 玉豆分享) (10)
-  type: ss
-  server: 202.50.253.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国(yudou99.com 玉豆分享) (83)
-  type: vless
-  server: 137.131.4.105
-  port: 8443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: v1n3.11676767.xyz
-  servername: v1n3.11676767.xyz
-  network: ws
-  ws-opts:
-    path: /go.php/products
-    headers:
-      Host: v1n3.11676767.xyz
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-- name: 意大利(yudou99.com 玉豆分享) (11)
-  type: ss
-  server: 202.50.253.90
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 意大利(yudou99.com 玉豆分享) (12)
-  type: ss
-  server: 202.50.253.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国(yudou99.com 玉豆分享) (84)
-  type: vless
-  server: 172.64.150.197
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: senflarelink-node-6b9.pages.dev
-  servername: senflarelink-node-6b9.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: senflarelink-node-6b9.pages.dev
-  client-fingerprint: chrome
-  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
-- name: 美国(yudou99.com 玉豆分享) (85)
-  type: vless
-  server: 216.238.78.167
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: v1n3.11676767.xyz
-  servername: v1n3.11676767.xyz
-  network: ws
-  ws-opts:
-    path: /picture/lessons
-    headers:
-      Host: v1n3.11676767.xyz
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-- name: 美国(yudou99.com 玉豆分享) (86)
-  type: vless
-  server: 196.196.148.227
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: 6d0d3ct.se5.h1clayd.shop
-  servername: 6d0d3ct.se5.h1clayd.shop
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-- name: 荷兰(yudou99.com 玉豆分享) (3)
-  type: vless
-  server: 199.19.77.29
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: 6afe6ft.ee1.hopnode.icu
-  servername: 6afe6ft.ee1.hopnode.icu
-  client-fingerprint: firefox
-  uuid: 0c68b325-5c39-4b0d-b528-cdab82fc767e
-  flow: xtls-rprx-vision
-- name: 意大利(yudou99.com 玉豆分享) (13)
-  type: ss
-  server: 202.50.253.81
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 意大利(yudou99.com 玉豆分享) (14)
-  type: ss
-  server: 202.50.253.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 俄罗斯(yudou99.com 玉豆分享) (3)
-  type: vless
-  server: 193.36.38.135
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: v1n3.11676767.xyz
-  servername: v1n3.11676767.xyz
-  network: ws
-  ws-opts:
-    path: /go.php/products
-    headers:
-      Host: v1n3.11676767.xyz
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-- name: 美国(yudou99.com 玉豆分享) (87)
-  type: vless
-  server: 144.31.129.48
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: fi1.s812331.shop
-  servername: fi1.s812331.shop
-  client-fingerprint: firefox
-  uuid: 991a2857-4944-42d7-b5da-cd62e102efee
-  flow: xtls-rprx-vision
-- name: 美国(yudou99.com 玉豆分享) (89)
-  type: vless
-  server: 187.55.160.52
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: thistle-reach.cdn.cachefleet.com
-  servername: thistle-reach.cdn.cachefleet.com
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 67h2o3erm0t9imsj
-  uuid: 7ea5cbf3-79eb-40f2-98d1-d50e51a6e3e5
-- name: 美国(yudou99.com 玉豆分享) (90)
-  type: vless
-  server: 187.55.160.52
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: thistle-reach.cdn.cachefleet.com
-  servername: thistle-reach.cdn.cachefleet.com
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 67h2o3erm0t9imsj
-  alpn:
-  - h2
-  client-fingerprint: qq
-  uuid: 7ea5cbf3-79eb-40f2-98d1-d50e51a6e3e5
-- name: 英国(yudou99.com 玉豆分享) (3)
-  type: vless
-  server: 217.154.185.87
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: app-base-njw3ky.pages.dev
-  servername: app-base-njw3ky.pages.dev
-  network: ws
-  ws-opts:
-    path: /ws?ip=217.154.185.87:443
-    headers:
-      Host: app-base-njw3ky.pages.dev
-  alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  uuid: 92e8d9dc-8e3b-4f81-a278-d18c6bf1b962
-- name: 美国(yudou99.com 玉豆分享) (91)
-  type: vless
-  server: 72.56.53.26
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: status74.killershop.shop
-  servername: status74.killershop.shop
-  client-fingerprint: firefox
-  uuid: 1b7f90cf-1fb9-4457-892a-a4c4eef01a9b
-  flow: xtls-rprx-vision
-- name: 德国(yudou99.com 玉豆分享) (7)
-  type: vless
-  server: 48.102.204.17
-  port: 2083
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: www.amd.com
-  servername: www.amd.com
-  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
-  flow: xtls-rprx-vision
-- name: 瑞典(yudou99.com 玉豆分享)
-  type: vless
-  server: 193.180.209.28
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: v1n3.11676767.xyz
-  servername: v1n3.11676767.xyz
-  network: ws
-  ws-opts:
-    path: /go.php/products
-    headers:
-      Host: v1n3.11676767.xyz
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-- name: 印度(yudou99.com 玉豆分享) (2)
-  type: vless
-  server: 43.229.254.71
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: v1n3.11676767.xyz
-  servername: v1n3.11676767.xyz
-  network: ws
-  ws-opts:
-    path: /picture/lessons
-    headers:
-      Host: v1n3.11676767.xyz
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-- name: 俄罗斯(yudou99.com 玉豆分享) (4)
-  type: vless
-  server: 192.124.176.70
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: iok.yunn.me
-  servername: iok.yunn.me
-  network: ws
-  ws-opts:
-    path: /info/document/proxyip=ProxyIP.US.CMLiussss.net?ed=2560
-    headers:
-      Host: iok.yunn.me
-  client-fingerprint: chrome
-  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
-- name: 西班牙(yudou99.com 玉豆分享) (5)
-  type: vless
-  server: 196.196.148.227
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: 6d0d3ct.se5.h1clayd.shop
-  servername: 6d0d3ct.se5.h1clayd.shop
-  client-fingerprint: firefox
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-- name: 美国(yudou99.com 玉豆分享) (92)
-  type: vless
-  server: 107.189.17.141
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: app-base-njw3ky.pages.dev
-  servername: app-base-njw3ky.pages.dev
-  network: ws
-  ws-opts:
-    path: /ws?ip=107.189.17.141:443
-    headers:
-      Host: app-base-njw3ky.pages.dev
-  client-fingerprint: chrome
-  uuid: 92e8d9dc-8e3b-4f81-a278-d18c6bf1b962
-- name: 澳洲(yudou99.com 玉豆分享) (2)
-  type: vless
-  server: 113.20.1.233
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: v1n3.11676767.xyz
-  servername: v1n3.11676767.xyz
-  network: ws
-  ws-opts:
-    path: /go.php/products
-    headers:
-      Host: v1n3.11676767.xyz
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-- name: 美国(yudou99.com 玉豆分享) (93)
-  type: vless
-  server: 38.213.228.141
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: v1n3.11676767.xyz
-  servername: v1n3.11676767.xyz
-  network: ws
-  ws-opts:
-    path: /go.php/products
-    headers:
-      Host: v1n3.11676767.xyz
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-- name: 俄罗斯(yudou99.com 玉豆分享) (5)
-  type: vless
-  server: 45.80.228.94
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: iok.yunn.me
-  servername: iok.yunn.me
-  network: ws
-  ws-opts:
-    path: /info/document/proxyip=ProxyIP.US.CMLiussss.net?ed=2560
-    headers:
-      Host: iok.yunn.me
-  client-fingerprint: chrome
-  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
-- name: 美国(yudou99.com 玉豆分享) (94)
-  type: vless
-  server: 212.2.36.103
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: e9cc2et.se-p1.hopnode.icu
-  servername: e9cc2et.se-p1.hopnode.icu
-  client-fingerprint: chrome
-  uuid: 6b15d456-3843-411d-9812-da7a57df4e0a
-  flow: xtls-rprx-vision
-- name: 美国(yudou99.com 玉豆分享) (95)
-  type: vless
-  server: xray-dmr3b3hy-calm-maple-7.cloady.io
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: xray-dmr3b3hy-calm-maple-7.cloady.io
-  servername: xray-dmr3b3hy-calm-maple-7.cloady.io
-  network: ws
-  ws-opts:
-    path: /0175469f14317d82
-  uuid: 06a5afa1-2bbc-a5d1-1770-becd1089c636
-- name: 美国(yudou99.com 玉豆分享) (96)
-  type: vless
-  server: 108.165.189.78
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: v1n3.11676767.xyz
-  servername: v1n3.11676767.xyz
-  network: ws
-  ws-opts:
-    path: /go.php/products
-    headers:
-      Host: v1n3.11676767.xyz
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-- name: 美国(yudou99.com 玉豆分享) (97)
-  type: trojan
-  server: sclass-c2.catcat321.com
-  port: 20003
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: hk.catxstar.com
-  servername: hk.catxstar.com
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-- name: 俄罗斯(yudou99.com 玉豆分享) (6)
-  type: vless
-  server: 91.149.167.147
-  port: 8443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: iok.yunn.me
-  servername: iok.yunn.me
-  network: ws
-  ws-opts:
-    path: /info/document/proxyip=ProxyIP.US.CMLiussss.net?ed=2560
-    headers:
-      Host: iok.yunn.me
-  client-fingerprint: chrome
-  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
-- name: 美国(yudou99.com 玉豆分享) (98)
-  type: vless
-  server: 89.150.40.253
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: c2a3fcg.de27.hopnode.icu
-  servername: c2a3fcg.de27.hopnode.icu
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 7b9452553f64
-  client-fingerprint: firefox
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-- name: 荷兰(yudou99.com 玉豆分享) (4)
-  type: vless
-  server: 135.126.12.213
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: ogbudcl.physics.rest
-  servername: ogbudcl.physics.rest
-  uuid: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
-  flow: xtls-rprx-vision
-- name: 美国(yudou99.com 玉豆分享) (99)
-  type: vless
-  server: 194.76.146.25
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: app-base-njw3ky.pages.dev
-  servername: app-base-njw3ky.pages.dev
-  network: ws
-  ws-opts:
-    path: /ws?ip=194.76.146.25:443fp=chrome
-    headers:
-      Host: app-base-njw3ky.pages.dev
-  alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  uuid: 92e8d9dc-8e3b-4f81-a278-d18c6bf1b962
-- name: 美国(yudou99.com 玉豆分享) (100)
-  type: vless
-  server: 137.184.159.228
-  port: 8443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: v1n3.11676767.xyz
-  servername: v1n3.11676767.xyz
-  network: ws
-  ws-opts:
-    path: /go.php/products
-    headers:
-      Host: v1n3.11676767.xyz
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-- name: 美国(yudou99.com 玉豆分享) (101)
-  type: vless
-  server: 199.19.77.70
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: da1c91t.es2.hopnode.icu
-  servername: da1c91t.es2.hopnode.icu
-  client-fingerprint: firefox
-  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
-  flow: xtls-rprx-vision
-- name: 美国(yudou99.com 玉豆分享) (102)
-  type: vless
-  server: xray-dmr3b3hy-calm-maple-7.cloady.io
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: xray-dmr3b3hy-calm-maple-7.cloady.io
-  servername: xray-dmr3b3hy-calm-maple-7.cloady.io
-  network: ws
-  ws-opts:
-    path: /0175469f14317d82
-  client-fingerprint: chrome
-  uuid: 06a5afa1-2bbc-a5d1-1770-becd1089c636
-- name: 美国(yudou99.com 玉豆分享) (103)
-  type: vless
-  server: xray-ikmqcro3-rapid-river-6.cloady.io
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: xray-ikmqcro3-rapid-river-6.cloady.io
-  servername: xray-ikmqcro3-rapid-river-6.cloady.io
-  network: ws
-  ws-opts:
-    path: /c54a815e676d9acc
-  uuid: 213224a4-6cd1-b7f4-8bbc-4f50e5ed847b
-- name: 波兰(yudou99.com 玉豆分享)
-  type: vless
-  server: 199.19.77.70
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: da1c91t.es2.hopnode.icu
-  servername: da1c91t.es2.hopnode.icu
-  client-fingerprint: firefox
-  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
-  flow: xtls-rprx-vision
-- name: 英国(yudou99.com 玉豆分享) (4)
-  type: vless
-  server: 31.77.219.26
-  port: 8443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: iok.yunn.me
-  servername: iok.yunn.me
-  network: ws
-  ws-opts:
-    path: /info/document/proxyip=ProxyIP.US.CMLiussss.net?ed=2560
-    headers:
-      Host: iok.yunn.me
-  client-fingerprint: chrome
-  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
-- name: 美国(yudou99.com 玉豆分享) (104)
-  type: vless
-  server: 191.44.19.47
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: lark-thicket.cdn.cachefleet.com
-  servername: lark-thicket.cdn.cachefleet.com
-  client-fingerprint: firefox
-  uuid: 9fcec32a-65db-45bb-a3bf-5ae3a0b5afff
-  flow: xtls-rprx-vision
-- name: 俄罗斯(yudou99.com 玉豆分享) (7)
-  type: vless
-  server: 185.230.143.204
-  port: 8443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: v1n3.11676767.xyz
-  servername: v1n3.11676767.xyz
-  network: ws
-  ws-opts:
-    path: /picture/lessons
-    headers:
-      Host: v1n3.11676767.xyz
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-- name: 土耳其(yudou99.com 玉豆分享)
-  type: vless
-  server: 188.132.174.92
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: v1n3.11676767.xyz
-  servername: v1n3.11676767.xyz
-  network: ws
-  ws-opts:
-    path: /picture/lessons
-    headers:
-      Host: v1n3.11676767.xyz
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-- name: 美国(yudou99.com 玉豆分享) (106)
-  type: vless
-  server: r2.w-8.de5.net
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: r2.w-8.de5.net
-  servername: r2.w-8.de5.net
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 0z4HxFm7G8xMuoHSUKZKQSGPq
-  alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-- name: 美国(yudou99.com 玉豆分享) (107)
-  type: vless
-  server: 213.7.187.34
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: v1n3.11676767.xyz
-  servername: v1n3.11676767.xyz
-  network: ws
-  ws-opts:
-    path: /picture/lessons
-    headers:
-      Host: v1n3.11676767.xyz
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-- name: 美国(yudou99.com 玉豆分享) (108)
-  type: vless
-  server: e6.w-8.de5.net
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: e6.w-8.de5.net
-  servername: e6.w-8.de5.net
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 0z4HxFm7G8xMuoHSUKZKQSGPq
-  alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-- name: 新加坡(yudou99.com 玉豆分享) (3)
-  type: vless
-  server: 43.170.8.95
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: jp3.yohototo.top
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-  client-fingerprint: unsafe
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-- name: 美国(yudou99.com 玉豆分享) (109)
-  type: vless
-  server: 181.36.229.212
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: 1.proxy2.us.ci.
-  servername: 1.proxy2.us.ci.
-  network: ws
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: 1.proxy2.us.ci.
-  alpn:
-  - h3
-  - h2
-  - http/1.1
-  client-fingerprint: ios
-  uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
-- name: 荷兰(yudou99.com 玉豆分享) (5)
-  type: vless
-  server: mskmmg.dynv6.net
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: mskmmg.dynv6.net
-  servername: mskmmg.dynv6.net
-  network: ws
-  ws-opts:
-    path: /ws-msk-de
-    headers:
-      Host: mskmmg.dynv6.net
-  uuid: 31bb50c4-06cf-43f0-a599-71cc3e76dc10
-- name: 香港(yudou99.com 玉豆分享)
-  type: vless
-  server: 222.167.237.236
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: tansy-crest.cdn.cachefleet.com
-  servername: tansy-crest.cdn.cachefleet.com
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 3fa1cdac1830d911
-  client-fingerprint: qq
-  uuid: c8e7e1f9-64b3-41bf-a3f8-43bf297137b5
-- name: 美国(yudou99.com 玉豆分享) (110)
-  type: vmess
-  server: 204.12.225.226
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: avgobeat.org
-  servername: avgobeat.org
-  network: ws
-  ws-opts:
-    path: /linkvws
-    headers:
-      Host: avgobeat.org
-  uuid: ee716238-0808-4db5-a6be-145dab475114
-  alterId: 0
-  cipher: auto
-- name: 美国(yudou99.com 玉豆分享) (111)
-  type: vmess
-  server: 204.12.225.226
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  network: ws
-  ws-opts:
-    path: /linkvws
-    headers:
-      Host: avgobeat.org
-  uuid: ee716238-0808-4db5-a6be-145dab475114
-  alterId: 0
-  cipher: auto
-- name: 美国(yudou99.com 玉豆分享) (112)
-  type: vless
-  server: r4.w-8.de5.net
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: r4.w-8.de5.net
-  servername: r4.w-8.de5.net
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 0z4HxFm7G8xMuoHSUKZKQSGPq
-  alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-- name: 美国(yudou99.com 玉豆分享) (113)
-  type: vless
-  server: r1.w-8.de5.net
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: r1.w-8.de5.net
-  servername: r1.w-8.de5.net
-  network: grpc
-  grpc-opts:
-    grpc-service-name: NboAYZ3DXZpbcEwECTz4u
-  alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-- name: 美国(yudou99.com 玉豆分享) (114)
-  type: vless
-  server: r8.w-8.de5.net
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: r8.w-8.de5.net
-  servername: r8.w-8.de5.net
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 0z4HxFm7G8xMuoHSUKZKQSGPq
-  alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-- name: 西班牙(yudou99.com 玉豆分享) (6)
-  type: vless
-  server: 196.196.148.227
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: 6d0d3ct.se5.h1clayd.shop
-  servername: 6d0d3ct.se5.h1clayd.shop
-  client-fingerprint: firefox
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-- name: 美国(yudou99.com 玉豆分享) (115)
-  type: vless
-  server: r0.w-8.de5.net
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: r0.w-8.de5.net
-  servername: r0.w-8.de5.net
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 0z4HxFm7G8xMuoHSUKZKQSGPq
-  alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-- name: 美国(yudou99.com 玉豆分享) (116)
-  type: vless
-  server: r3.w-8.de5.net
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: r3.w-8.de5.net
-  servername: r3.w-8.de5.net
-  network: grpc
-  grpc-opts:
-    grpc-service-name: NboAYZ3DXZpbcEwECTz4u
-  alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-- name: 香港(yudou99.com 玉豆分享) (2)
-  type: vless
-  server: 103.219.195.65
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: jp3.yohototo.top
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-  client-fingerprint: unsafe
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-- name: 俄罗斯(yudou99.com 玉豆分享) (8)
-  type: vless
-  server: 45.92.143.22
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: 95e489t.pl17.hopnode.icu
-  servername: 95e489t.pl17.hopnode.icu
-  client-fingerprint: firefox
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-- name: 美国(yudou99.com 玉豆分享) (117)
-  type: vless
-  server: 77.83.198.35
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: 6a64d6t.pl5.hopnode.icu
-  servername: 6a64d6t.pl5.hopnode.icu
-  client-fingerprint: firefox
-  uuid: 69c4d58e-b232-4668-97d7-b43d96b739fb
-  flow: xtls-rprx-vision
-- name: 俄罗斯(yudou99.com 玉豆分享) (9)
-  type: vless
-  server: 45.92.143.22
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: 95e489t.pl17.hopnode.icu
-  servername: 95e489t.pl17.hopnode.icu
-  client-fingerprint: chrome
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-- name: 俄罗斯(yudou99.com 玉豆分享) (10)
-  type: vless
-  server: 45.92.143.22
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: 95e489t.pl17.hopnode.icu
-  servername: 95e489t.pl17.hopnode.icu
-  client-fingerprint: chrome
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-- name: 美国(yudou99.com 玉豆分享) (118)
-  type: vless
-  server: 196.196.148.227
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: 6d0d3ct.se5.h1clayd.shop
-  servername: 6d0d3ct.se5.h1clayd.shop
-  client-fingerprint: firefox
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-- name: 俄罗斯(yudou99.com 玉豆分享) (11)
-  type: vless
-  server: 45.92.143.22
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: 95e489t.pl17.hopnode.icu
-  servername: 95e489t.pl17.hopnode.icu
-  client-fingerprint: chrome
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-- name: 俄罗斯(yudou99.com 玉豆分享) (12)
-  type: vless
-  server: 45.92.143.22
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: 95e489t.pl17.hopnode.icu
-  servername: 95e489t.pl17.hopnode.icu
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-- name: 英国(yudou99.com 玉豆分享) (5)
-  type: vless
-  server: 8cc3e3t.us12.safetunn.shop
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: 8cc3e3t.us12.safetunn.shop
-  servername: 8cc3e3t.us12.safetunn.shop
-  client-fingerprint: firefox
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  flow: xtls-rprx-vision
-- name: 俄罗斯(yudou99.com 玉豆分享) (13)
-  type: vless
-  server: 45.15.179.54
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: bdc5a0t.lt4.h1clayd.click
-  servername: bdc5a0t.lt4.h1clayd.click
-  client-fingerprint: firefox
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-- name: 美国(yudou99.com 玉豆分享) (119)
-  type: vless
-  server: 196.242.10.27
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: 8d3887t.nl25.h1clayd.shop
-  servername: 8d3887t.nl25.h1clayd.shop
-  client-fingerprint: chrome
-  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
-- name: 美国(yudou99.com 玉豆分享) (120)
-  type: vless
-  server: r1.w-8.de5.net
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: r1.w-8.de5.net
-  servername: r1.w-8.de5.net
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 0z4HxFm7G8xMuoHSUKZKQSGPq
-  alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-- name: 美国(yudou99.com 玉豆分享) (121)
-  type: vless
-  server: 196.196.148.234
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: 8cc3e3t.us12.safetunn.shop
-  servername: 8cc3e3t.us12.safetunn.shop
-  client-fingerprint: firefox
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  flow: xtls-rprx-vision
-- name: 美国(yudou99.com 玉豆分享) (122)
-  type: vless
-  server: 45.15.179.54
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: bdc5a0t.lt4.h1clayd.click
-  servername: bdc5a0t.lt4.h1clayd.click
-  client-fingerprint: chrome
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
 - name: YouTube顺丰资源 美国_1
   type: vless
   server: 48.102.204.17
@@ -37278,6 +34643,1873 @@ proxies:
   servername: ch2-5.00000065.kdns.fr
   network: xhttp
   uuid: 08e0fcf7-5509-4bc8-8dce-d491bf1739f2
+- name: YouTube顺丰资源 美国_101
+  type: vless
+  server: g0.0000999.kdns.fr
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: g0.0000999.kdns.fr
+  network: xhttp
+  uuid: 1be81e37-1c56-443f-a4b1-74fa9e9eea6c
+- name: YouTube顺丰资源 美国_102
+  type: vless
+  server: y3.00000063.kdns.fr
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: y3.00000063.kdns.fr
+  network: xhttp
+  uuid: 1be81e37-1c56-443f-a4b1-74fa9e9eea6c
+- name: YouTube顺丰资源 美国_103
+  type: vless
+  server: y6.00000063.kdns.fr
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: y6.00000063.kdns.fr
+  network: xhttp
+  uuid: 08e0fcf7-5509-4bc8-8dce-d491bf1739f2
+- name: YouTube顺丰资源 美国_104
+  type: vless
+  server: y4.000006000.xyz
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: y4.000006000.xyz
+  network: xhttp
+  uuid: 1be81e37-1c56-443f-a4b1-74fa9e9eea6c
+- name: YouTube顺丰资源 美国_105
+  type: vless
+  server: x7.c0-8.ccwu.cc
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: x7.c0-8.ccwu.cc
+  network: xhttp
+  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
+- name: YouTube顺丰资源 美国_106
+  type: vless
+  server: x5.c0-8.ccwu.cc
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: x5.c0-8.ccwu.cc
+  network: xhttp
+  uuid: 4fd74e20-2a1d-4b9b-9f79-25dc03bf5d98
+- name: YouTube顺丰资源 美国_107
+  type: vless
+  server: y5.00000063.kdns.fr
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: y5.00000063.kdns.fr
+  network: xhttp
+  uuid: 08e0fcf7-5509-4bc8-8dce-d491bf1739f2
+- name: YouTube顺丰资源 美国_108
+  type: vless
+  server: g2.0000999.kdns.fr
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: g2.0000999.kdns.fr
+  network: xhttp
+  uuid: 08e0fcf7-5509-4bc8-8dce-d491bf1739f2
+- name: YouTube顺丰资源 美国_109
+  type: vless
+  server: g2.0000999.kdns.fr
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: g2.0000999.kdns.fr
+  network: xhttp
+  uuid: 1be81e37-1c56-443f-a4b1-74fa9e9eea6c
+- name: YouTube顺丰资源 美国_110
+  type: vless
+  server: g5.c0-8.ccwu.cc
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: g5.c0-8.ccwu.cc
+  network: xhttp
+  uuid: 91d9cd90-780f-48d8-94ac-925590bae28a
+- name: YouTube顺丰资源 西班牙_111
+  type: vless
+  server: 196.196.148.85
+  port: 443
+  tls: false
+  skip-cert-verify: false
+  servername: 5d0319t.nl7.h1clayd.click
+  network: tcp
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+- name: YouTube顺丰资源 美国_112
+  type: vless
+  server: g1.0000999.kdns.fr
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: g1.0000999.kdns.fr
+  network: xhttp
+  uuid: 08e0fcf7-5509-4bc8-8dce-d491bf1739f2
+- name: YouTube顺丰资源 美国_113
+  type: vless
+  server: x7.c0-8.ccwu.cc
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: x7.c0-8.ccwu.cc
+  network: xhttp
+  uuid: 4fd74e20-2a1d-4b9b-9f79-25dc03bf5d98
+- name: YouTube顺丰资源 美国_114
+  type: vless
+  server: ch2-9.00000065.kdns.fr
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: ch2-9.00000065.kdns.fr
+  network: xhttp
+  uuid: 08e0fcf7-5509-4bc8-8dce-d491bf1739f2
+- name: YouTube顺丰资源 美国_115
+  type: vless
+  server: y8.00000063.kdns.fr
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: y8.00000063.kdns.fr
+  network: xhttp
+  uuid: 1be81e37-1c56-443f-a4b1-74fa9e9eea6c
+- name: YouTube顺丰资源 美国_116
+  type: vless
+  server: g5.c0-8.ccwu.cc
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: g5.c0-8.ccwu.cc
+  network: xhttp
+  uuid: 4fd74e20-2a1d-4b9b-9f79-25dc03bf5d98
+- name: YouTube顺丰资源 美国_117
+  type: vless
+  server: 196.240.5.25
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: 96c7d0b7.ferrin.uk
+  network: xhttp
+  uuid: 96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50
+- name: YouTube顺丰资源 美国_118
+  type: vless
+  server: x5.c0-8.ccwu.cc
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: x5.c0-8.ccwu.cc
+  network: xhttp
+  uuid: 4fd74e20-2a1d-4b9b-9f79-25dc03bf5d98
+- name: YouTube顺丰资源 美国_119
+  type: vless
+  server: g1.c0-8.ccwu.cc
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: g1.c0-8.ccwu.cc
+  network: xhttp
+  uuid: 4fd74e20-2a1d-4b9b-9f79-25dc03bf5d98
+- name: YouTube顺丰资源 美国_120
+  type: vless
+  server: y8.000006000.xyz
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: y8.000006000.xyz
+  network: xhttp
+  uuid: 1be81e37-1c56-443f-a4b1-74fa9e9eea6c
+- name: YouTube顺丰资源 美国_121
+  type: vless
+  server: g6.0000999.kdns.fr
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: g6.0000999.kdns.fr
+  network: xhttp
+  uuid: 1be81e37-1c56-443f-a4b1-74fa9e9eea6c
+- name: YouTube顺丰资源 美国_122
+  type: vless
+  server: ch2-7.00000065.kdns.fr
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: ch2-7.00000065.kdns.fr
+  network: xhttp
+  uuid: 08e0fcf7-5509-4bc8-8dce-d491bf1739f2
+- name: YouTube顺丰资源 美国_123
+  type: vless
+  server: u9.00000060.kdns.fr
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: u9.00000060.kdns.fr
+  network: xhttp
+  uuid: 08e0fcf7-5509-4bc8-8dce-d491bf1739f2
+- name: YouTube顺丰资源 美国_124
+  type: vless
+  server: y7.00000063.kdns.fr
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: y7.00000063.kdns.fr
+  network: xhttp
+  uuid: 08e0fcf7-5509-4bc8-8dce-d491bf1739f2
+- name: YouTube顺丰资源 美国_125
+  type: vless
+  server: g8.c0-8.ccwu.cc
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: g8.c0-8.ccwu.cc
+  network: xhttp
+  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
+- name: YouTube顺丰资源 美国_126
+  type: vless
+  server: y6.000006000.xyz
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: y6.000006000.xyz
+  network: xhttp
+  uuid: 1be81e37-1c56-443f-a4b1-74fa9e9eea6c
+- name: YouTube顺丰资源 美国_127
+  type: vless
+  server: y5.00000063.kdns.fr
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: y5.00000063.kdns.fr
+  network: xhttp
+  uuid: 1be81e37-1c56-443f-a4b1-74fa9e9eea6c
+- name: YouTube顺丰资源 美国_128
+  type: vless
+  server: ch2-2.00000065.kdns.fr
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: ch2-2.00000065.kdns.fr
+  network: xhttp
+  uuid: 1be81e37-1c56-443f-a4b1-74fa9e9eea6c
+- name: YouTube顺丰资源 美国_129
+  type: vless
+  server: b5.c0-8.ccwu.cc
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: b5.c0-8.ccwu.cc
+  network: xhttp
+  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
+- name: YouTube顺丰资源 美国_130
+  type: vless
+  server: u8.iran.kz.ci
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: u8.iran.kz.ci
+  network: xhttp
+  uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
+- name: YouTube顺丰资源 美国_131
+  type: vless
+  server: g1.0000999.kdns.fr
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: g1.0000999.kdns.fr
+  network: xhttp
+  uuid: 1be81e37-1c56-443f-a4b1-74fa9e9eea6c
+- name: YouTube顺丰资源 美国_132
+  type: vless
+  server: g8.0000999.kdns.fr
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: g8.0000999.kdns.fr
+  network: xhttp
+  uuid: 08e0fcf7-5509-4bc8-8dce-d491bf1739f2
+- name: YouTube顺丰资源 美国_133
+  type: vless
+  server: y3.000006000.xyz
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: y3.000006000.xyz
+  network: xhttp
+  uuid: 1be81e37-1c56-443f-a4b1-74fa9e9eea6c
+- name: YouTube顺丰资源 美国_134
+  type: vless
+  server: g1.0000999.kdns.fr
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: g1.0000999.kdns.fr
+  network: xhttp
+  uuid: 08e0fcf7-5509-4bc8-8dce-d491bf1739f2
+- name: YouTube顺丰资源 美国_135
+  type: vless
+  server: g8.c0-8.ccwu.cc
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: g8.c0-8.ccwu.cc
+  network: xhttp
+  uuid: 4fd74e20-2a1d-4b9b-9f79-25dc03bf5d98
+- name: YouTube顺丰资源 美国_136
+  type: vless
+  server: x5.c0-8.ccwu.cc
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: x5.c0-8.ccwu.cc
+  network: xhttp
+  uuid: 91d9cd90-780f-48d8-94ac-925590bae28a
+- name: YouTube顺丰资源 美国_137
+  type: vless
+  server: ch2-7.00000065.kdns.fr
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: ch2-7.00000065.kdns.fr
+  network: xhttp
+  uuid: 08e0fcf7-5509-4bc8-8dce-d491bf1739f2
+- name: YouTube顺丰资源 美国_138
+  type: vless
+  server: y9.000006000.xyz
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: y9.000006000.xyz
+  network: xhttp
+  uuid: 1be81e37-1c56-443f-a4b1-74fa9e9eea6c
+- name: YouTube顺丰资源 美国_139
+  type: vless
+  server: h3.1xu.ccwu.cc
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: h3.1xu.ccwu.cc
+  network: xhttp
+  uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
+- name: YouTube顺丰资源 美国_140
+  type: vless
+  server: u3.00000060.kdns.fr
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: u3.00000060.kdns.fr
+  network: xhttp
+  uuid: 1be81e37-1c56-443f-a4b1-74fa9e9eea6c
+- name: YouTube顺丰资源 美国_141
+  type: vless
+  server: y8.00000063.kdns.fr
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: y8.00000063.kdns.fr
+  network: xhttp
+  uuid: 1be81e37-1c56-443f-a4b1-74fa9e9eea6c
+- name: YouTube顺丰资源 美国_142
+  type: vless
+  server: g5.c0-8.ccwu.cc
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: g5.c0-8.ccwu.cc
+  network: xhttp
+  uuid: 4fd74e20-2a1d-4b9b-9f79-25dc03bf5d98
+- name: YouTube顺丰资源 美国_143
+  type: vless
+  server: g4.0000999.kdns.fr
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: g4.0000999.kdns.fr
+  network: xhttp
+  uuid: 08e0fcf7-5509-4bc8-8dce-d491bf1739f2
+- name: YouTube顺丰资源 美国_144
+  type: vless
+  server: y8.00000063.kdns.fr
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: y8.00000063.kdns.fr
+  network: xhttp
+  uuid: 08e0fcf7-5509-4bc8-8dce-d491bf1739f2
+- name: YouTube顺丰资源 美国_145
+  type: vless
+  server: u4.iran.kz.ci
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: u4.iran.kz.ci
+  network: xhttp
+  uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
+- name: YouTube顺丰资源 美国_146
+  type: vless
+  server: y3.000006000.xyz
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: y3.000006000.xyz
+  network: xhttp
+  uuid: 1be81e37-1c56-443f-a4b1-74fa9e9eea6c
+- name: YouTube顺丰资源 美国_147
+  type: vless
+  server: u3.iran.kz.ci
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: u3.iran.kz.ci
+  network: xhttp
+  uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
+- name: YouTube顺丰资源 美国_148
+  type: vless
+  server: ch2-4.00000065.kdns.fr
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: ch2-4.00000065.kdns.fr
+  network: xhttp
+  uuid: 08e0fcf7-5509-4bc8-8dce-d491bf1739f2
+- name: YouTube顺丰资源 美国_149
+  type: vless
+  server: ch2-1.00000065.kdns.fr
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: ch2-1.00000065.kdns.fr
+  network: xhttp
+  uuid: 08e0fcf7-5509-4bc8-8dce-d491bf1739f2
+- name: YouTube顺丰资源 美国_151
+  type: vless
+  server: g8.0000999.kdns.fr
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: g8.0000999.kdns.fr
+  network: xhttp
+  uuid: 1be81e37-1c56-443f-a4b1-74fa9e9eea6c
+- name: YouTube顺丰资源 美国_152
+  type: vless
+  server: ch2-5.00000065.kdns.fr
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: ch2-5.00000065.kdns.fr
+  network: xhttp
+  uuid: 08e0fcf7-5509-4bc8-8dce-d491bf1739f2
+- name: YouTube顺丰资源 美国_154
+  type: vless
+  server: y1.00000063.kdns.fr
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: y1.00000063.kdns.fr
+  network: xhttp
+  uuid: 08e0fcf7-5509-4bc8-8dce-d491bf1739f2
+- name: YouTube顺丰资源 美国_155
+  type: vless
+  server: u1.iran.kz.ci
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: u1.iran.kz.ci
+  network: xhttp
+  uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
+- name: YouTube顺丰资源 美国_156
+  type: vless
+  server: x5.c0-8.ccwu.cc
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: x5.c0-8.ccwu.cc
+  network: xhttp
+  uuid: 91d9cd90-780f-48d8-94ac-925590bae28a
+- name: YouTube顺丰资源 美国_157
+  type: vless
+  server: ch2-8.00000065.kdns.fr
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: ch2-8.00000065.kdns.fr
+  network: xhttp
+  uuid: 1be81e37-1c56-443f-a4b1-74fa9e9eea6c
+- name: YouTube顺丰资源 美国_159
+  type: vless
+  server: ch2-8.00000065.kdns.fr
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: ch2-8.00000065.kdns.fr
+  network: xhttp
+  uuid: 08e0fcf7-5509-4bc8-8dce-d491bf1739f2
+- name: YouTube顺丰资源 美国_160
+  type: vless
+  server: y2.00000063.kdns.fr
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: y2.00000063.kdns.fr
+  network: xhttp
+  uuid: 08e0fcf7-5509-4bc8-8dce-d491bf1739f2
+- name: YouTube顺丰资源 美国_161
+  type: vless
+  server: g2.0000999.kdns.fr
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: g2.0000999.kdns.fr
+  network: xhttp
+  uuid: 08e0fcf7-5509-4bc8-8dce-d491bf1739f2
+- name: YouTube顺丰资源 美国_162
+  type: vless
+  server: ch2-3.00000065.kdns.fr
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: ch2-3.00000065.kdns.fr
+  network: xhttp
+  uuid: 08e0fcf7-5509-4bc8-8dce-d491bf1739f2
+- name: YouTube顺丰资源 美国_164
+  type: vless
+  server: y0.00000063.kdns.fr
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: y0.00000063.kdns.fr
+  network: xhttp
+  uuid: 1be81e37-1c56-443f-a4b1-74fa9e9eea6c
+- name: YouTube顺丰资源 美国_165
+  type: vless
+  server: g0.0000999.kdns.fr
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: g0.0000999.kdns.fr
+  network: xhttp
+  uuid: 08e0fcf7-5509-4bc8-8dce-d491bf1739f2
+- name: YouTube顺丰资源 美国_166
+  type: vless
+  server: y3.00000063.kdns.fr
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: y3.00000063.kdns.fr
+  network: xhttp
+  uuid: 1be81e37-1c56-443f-a4b1-74fa9e9eea6c
+- name: YouTube顺丰资源 美国_167
+  type: vless
+  server: ch2-9.00000065.kdns.fr
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: ch2-9.00000065.kdns.fr
+  network: xhttp
+  uuid: 1be81e37-1c56-443f-a4b1-74fa9e9eea6c
+- name: YouTube顺丰资源 美国_168
+  type: vless
+  server: u6.00000060.kdns.fr
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: u6.00000060.kdns.fr
+  network: xhttp
+  uuid: 1be81e37-1c56-443f-a4b1-74fa9e9eea6c
+- name: YouTube顺丰资源 美国_169
+  type: vless
+  server: b4.c0-8.ccwu.cc
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: b4.c0-8.ccwu.cc
+  network: xhttp
+  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
+- name: YouTube顺丰资源 美国_170
+  type: vless
+  server: y3.00000063.kdns.fr
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: y3.00000063.kdns.fr
+  network: xhttp
+  uuid: 08e0fcf7-5509-4bc8-8dce-d491bf1739f2
+- name: YouTube顺丰资源 美国_171
+  type: vless
+  server: f8.w-2.de5.net
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: f8.w-2.de5.net
+  network: xhttp
+  uuid: 2150219e-b4fa-461e-8d78-ff1db3f05184
+- name: YouTube顺丰资源 美国_172
+  type: vless
+  server: f3.w-2.de5.net
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: f3.w-2.de5.net
+  network: xhttp
+  uuid: 2150219e-b4fa-461e-8d78-ff1db3f05184
+- name: YouTube顺丰资源 美国_173
+  type: vless
+  server: ch2-5.00000065.kdns.fr
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: ch2-5.00000065.kdns.fr
+  network: xhttp
+  uuid: 1be81e37-1c56-443f-a4b1-74fa9e9eea6c
+- name: YouTube顺丰资源 美国_174
+  type: vless
+  server: 13.141.51.162
+  port: 443
+  tls: false
+  skip-cert-verify: false
+  servername: 55661dt.nl9.hopnode.icu
+  network: tcp
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+- name: YouTube顺丰资源 美国_175
+  type: vless
+  server: g1.c0-8.ccwu.cc
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: g1.c0-8.ccwu.cc
+  network: xhttp
+  uuid: 4fd74e20-2a1d-4b9b-9f79-25dc03bf5d98
+- name: YouTube顺丰资源 美国_176
+  type: vless
+  server: g9.0000999.kdns.fr
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: g9.0000999.kdns.fr
+  network: xhttp
+  uuid: 08e0fcf7-5509-4bc8-8dce-d491bf1739f2
+- name: YouTube顺丰资源 美国_177
+  type: vless
+  server: x5.c0-8.ccwu.cc
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: x5.c0-8.ccwu.cc
+  network: xhttp
+  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
+- name: YouTube顺丰资源 美国_178
+  type: vless
+  server: g8.c0-8.ccwu.cc
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: g8.c0-8.ccwu.cc
+  network: xhttp
+  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
+- name: YouTube顺丰资源 美国_179
+  type: vless
+  server: g3.0000999.kdns.fr
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: g3.0000999.kdns.fr
+  network: xhttp
+  uuid: 1be81e37-1c56-443f-a4b1-74fa9e9eea6c
+- name: YouTube顺丰资源 美国_180
+  type: vless
+  server: ch2-3.00000065.kdns.fr
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: ch2-3.00000065.kdns.fr
+  network: xhttp
+  uuid: 1be81e37-1c56-443f-a4b1-74fa9e9eea6c
+- name: YouTube顺丰资源 美国_181
+  type: vless
+  server: ch2-2.00000065.kdns.fr
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: ch2-2.00000065.kdns.fr
+  network: xhttp
+  uuid: 08e0fcf7-5509-4bc8-8dce-d491bf1739f2
+- name: YouTube顺丰资源 美国_182
+  type: vless
+  server: ch2-7.00000065.kdns.fr
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: ch2-7.00000065.kdns.fr
+  network: xhttp
+  uuid: 1be81e37-1c56-443f-a4b1-74fa9e9eea6c
+- name: YouTube顺丰资源 美国_183
+  type: vless
+  server: g8.c0-8.ccwu.cc
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: g8.c0-8.ccwu.cc
+  network: xhttp
+  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
+- name: YouTube顺丰资源 美国_184
+  type: vless
+  server: t7.205550555.xyz
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: t7.205550555.xyz
+  network: xhttp
+  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
+- name: YouTube顺丰资源 美国_185
+  type: vless
+  server: x7.c0-8.ccwu.cc
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: x7.c0-8.ccwu.cc
+  network: xhttp
+  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
+- name: YouTube顺丰资源 西班牙_186
+  type: vless
+  server: 196.196.148.85
+  port: 443
+  tls: false
+  skip-cert-verify: false
+  servername: 5d0319t.nl7.h1clayd.click
+  network: tcp
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+- name: YouTube顺丰资源 美国_187
+  type: vless
+  server: g8.c0-8.ccwu.cc
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: g8.c0-8.ccwu.cc
+  network: xhttp
+  uuid: 91d9cd90-780f-48d8-94ac-925590bae28a
+- name: YouTube顺丰资源 美国_188
+  type: vless
+  server: y1.00000063.kdns.fr
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: y1.00000063.kdns.fr
+  network: xhttp
+  uuid: 08e0fcf7-5509-4bc8-8dce-d491bf1739f2
+- name: YouTube顺丰资源 美国_189
+  type: vless
+  server: g0.0000999.kdns.fr
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: g0.0000999.kdns.fr
+  network: xhttp
+  uuid: 08e0fcf7-5509-4bc8-8dce-d491bf1739f2
+- name: YouTube顺丰资源 美国_190
+  type: vless
+  server: g8.0000999.kdns.fr
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: g8.0000999.kdns.fr
+  network: xhttp
+  uuid: 1be81e37-1c56-443f-a4b1-74fa9e9eea6c
+- name: YouTube顺丰资源 西班牙_191
+  type: vless
+  server: 196.196.148.85
+  port: 443
+  tls: false
+  skip-cert-verify: false
+  servername: 5d0319t.nl7.h1clayd.click
+  network: tcp
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+- name: YouTube顺丰资源 美国_192
+  type: vless
+  server: g7.c0-8.ccwu.cc
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: g7.c0-8.ccwu.cc
+  network: xhttp
+  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
+- name: YouTube顺丰资源 美国_193
+  type: vless
+  server: y1.00000063.kdns.fr
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: y1.00000063.kdns.fr
+  network: xhttp
+  uuid: 1be81e37-1c56-443f-a4b1-74fa9e9eea6c
+- name: YouTube顺丰资源 美国_194
+  type: vless
+  server: x2.c0-8.ccwu.cc
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: x2.c0-8.ccwu.cc
+  network: xhttp
+  uuid: 91d9cd90-780f-48d8-94ac-925590bae28a
+- name: YouTube顺丰资源 美国_195
+  type: vless
+  server: y9.00000063.kdns.fr
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: y9.00000063.kdns.fr
+  network: xhttp
+  uuid: 08e0fcf7-5509-4bc8-8dce-d491bf1739f2
+- name: YouTube顺丰资源 美国_196
+  type: vless
+  server: ch2-7.00000065.kdns.fr
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: ch2-7.00000065.kdns.fr
+  network: xhttp
+  uuid: 1be81e37-1c56-443f-a4b1-74fa9e9eea6c
+- name: YouTube顺丰资源 芬兰_197
+  type: vless
+  server: 164.5.225.125
+  port: 443
+  tls: false
+  skip-cert-verify: false
+  servername: 55661dt.nl9.hopnode.icu
+  network: tcp
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+- name: YouTube顺丰资源 美国_198
+  type: vless
+  server: b2.c0-8.ccwu.cc
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: b2.c0-8.ccwu.cc
+  network: xhttp
+  uuid: 91d9cd90-780f-48d8-94ac-925590bae28a
+- name: YouTube顺丰资源 芬兰_199
+  type: vless
+  server: 164.5.225.125
+  port: 443
+  tls: false
+  skip-cert-verify: false
+  servername: 55661dt.nl9.hopnode.icu
+  network: tcp
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+- name: YouTube顺丰资源 美国_200
+  type: vless
+  server: u5.0k0.ccwu.cc
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: u5.0k0.ccwu.cc
+  network: xhttp
+  uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
+- name: YouTube顺丰资源 伊朗_201
+  type: vless
+  server: 55661dt.nl9.hopnode.icu
+  port: 443
+  tls: false
+  skip-cert-verify: false
+  servername: 55661dt.nl9.hopnode.icu
+  network: tcp
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+- name: YouTube顺丰资源 美国_203
+  type: vless
+  server: g1.c0-8.ccwu.cc
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: g1.c0-8.ccwu.cc
+  network: xhttp
+  uuid: 4fd74e20-2a1d-4b9b-9f79-25dc03bf5d98
+- name: YouTube顺丰资源 美国_204
+  type: vless
+  server: y5.000006000.xyz
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: y5.000006000.xyz
+  network: xhttp
+  uuid: 1be81e37-1c56-443f-a4b1-74fa9e9eea6c
+- name: YouTube顺丰资源 美国_205
+  type: vless
+  server: g5.c0-8.ccwu.cc
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: g5.c0-8.ccwu.cc
+  network: xhttp
+  uuid: 4fd74e20-2a1d-4b9b-9f79-25dc03bf5d98
+- name: YouTube顺丰资源 美国_206
+  type: vless
+  server: y0.00000063.kdns.fr
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: y0.00000063.kdns.fr
+  network: xhttp
+  uuid: 08e0fcf7-5509-4bc8-8dce-d491bf1739f2
+- name: YouTube顺丰资源 美国_207
+  type: vless
+  server: g7.c0-8.ccwu.cc
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: g7.c0-8.ccwu.cc
+  network: xhttp
+  uuid: 4fd74e20-2a1d-4b9b-9f79-25dc03bf5d98
+- name: YouTube顺丰资源 美国_208
+  type: vless
+  server: g1.c0-8.ccwu.cc
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: g1.c0-8.ccwu.cc
+  network: xhttp
+  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
+- name: YouTube顺丰资源 新西兰_209
+  type: ss
+  server: 202.50.253.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: YouTube顺丰资源 美国_210
+  type: vless
+  server: g8.0000999.kdns.fr
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: g8.0000999.kdns.fr
+  network: xhttp
+  uuid: 08e0fcf7-5509-4bc8-8dce-d491bf1739f2
+- name: YouTube顺丰资源 美国_211
+  type: vless
+  server: y8.00000063.kdns.fr
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: y8.00000063.kdns.fr
+  network: xhttp
+  uuid: 08e0fcf7-5509-4bc8-8dce-d491bf1739f2
+- name: YouTube顺丰资源 西班牙_212
+  type: vless
+  server: 196.196.148.187
+  port: 443
+  tls: false
+  skip-cert-verify: false
+  servername: 33999at.de22.hopnode.icu
+  network: tcp
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+- name: YouTube顺丰资源 美国_213
+  type: vless
+  server: u7.00000060.kdns.fr
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: u7.00000060.kdns.fr
+  network: xhttp
+  uuid: 08e0fcf7-5509-4bc8-8dce-d491bf1739f2
+- name: YouTube顺丰资源 美国_214
+  type: vless
+  server: t5.w-9.de5.net
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: t5.w-9.de5.net
+  network: xhttp
+  uuid: a521e547-0a42-48cd-96df-1d366585e303
+- name: YouTube顺丰资源 美国_215
+  type: vless
+  server: r0.w-9.de5.net
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: r0.w-9.de5.net
+  network: xhttp
+  uuid: a521e547-0a42-48cd-96df-1d366585e303
+- name: YouTube顺丰资源 美国_216
+  type: vless
+  server: g8.c0-8.ccwu.cc
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: g8.c0-8.ccwu.cc
+  network: xhttp
+  uuid: 4fd74e20-2a1d-4b9b-9f79-25dc03bf5d98
+- name: YouTube顺丰资源 美国_217
+  type: vless
+  server: r7.w-9.de5.net
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: r7.w-9.de5.net
+  network: xhttp
+  uuid: a521e547-0a42-48cd-96df-1d366585e303
+- name: YouTube顺丰资源 美国_218
+  type: vless
+  server: t5.w-9.de5.net
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: t5.w-9.de5.net
+  network: xhttp
+  uuid: a521e547-0a42-48cd-96df-1d366585e303
+- name: YouTube顺丰资源 美国_219
+  type: vless
+  server: g5.c0-8.ccwu.cc
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: g5.c0-8.ccwu.cc
+  network: xhttp
+  uuid: 91d9cd90-780f-48d8-94ac-925590bae28a
+- name: YouTube顺丰资源 美国_220
+  type: vless
+  server: u5.iran.kz.ci
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: u5.iran.kz.ci
+  network: xhttp
+  uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
+- name: 美国(独立思维)
+  type: vless
+  server: saas.sin.fan
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: v1-24z.pages.dev
+  servername: v1-24z.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+  client-fingerprint: chrome
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+- name: 美国(独立思维) (2)
+  type: vless
+  server: 104.17.22.231
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: 1.proxy2.us.ci.
+  servername: 1.proxy2.us.ci.
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: 1.proxy2.us.ci.
+  alpn:
+  - h3
+  - h2
+  - http/1.1
+  client-fingerprint: ios
+  uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
+- name: 美国(独立思维) (3)
+  type: vless
+  server: 130.17.13.115
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: app-base-njw3ky.pages.dev
+  servername: app-base-njw3ky.pages.dev
+  network: ws
+  ws-opts:
+    path: /ws?ip=130.17.13.115:443
+    headers:
+      Host: app-base-njw3ky.pages.dev
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  uuid: 92e8d9dc-8e3b-4f81-a278-d18c6bf1b962
+- name: 美国(独立思维) (4)
+  type: vless
+  server: 66.151.43.131
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: xinlove.pages.dev
+  servername: xinlove.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+  uuid: 62b94836-6a13-433f-958c-f40362e9c272
+- name: 美国(独立思维) (5)
+  type: vless
+  server: 202.50.253.25
+  port: 52014
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: cloudflare.com
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+- name: 美国(独立思维) (6)
+  type: ss
+  server: 202.50.253.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国(独立思维) (8)
+  type: trojan
+  server: 104.19.9.47
+  port: 2096
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: N0Q4xprJ2d4X4pRCQ29l8JkcZd0.paGES.DeV
+  servername: N0Q4xprJ2d4X4pRCQ29l8JkcZd0.paGES.DeV
+  network: ws
+  ws-opts:
+    path: /tr/lqCTAonDgcErIZylZuNyy?ed=2560
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  password: vP!XvZBNdw.e*ddSgmH!
+- name: 美国(独立思维) (9)
+  type: vless
+  server: 172.67.163.209
+  port: 2087
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: alphefedo7865.pages.dev
+  servername: alphefedo7865.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+  client-fingerprint: chrome
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+- name: 美国(独立思维) (10)
+  type: ss
+  server: 202.50.253.119
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国(独立思维) (11)
+  type: ss
+  server: 202.50.253.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国(独立思维) (12)
+  type: ss
+  server: 202.50.253.36
+  port: 2999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国(独立思维) (13)
+  type: ss
+  server: 202.50.253.29
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国(独立思维) (14)
+  type: ss
+  server: 202.50.253.108
+  port: 2999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 加拿大(独立思维)
+  type: vless
+  server: 104.21.70.21
+  port: 8080
+  tls: false
+  skip-cert-verify: false
+  udp: true
+  sni: xstack.mahanfixe.workers.dev
+  servername: xstack.mahanfixe.workers.dev
+  network: ws
+  ws-opts:
+    path: /xiron
+    headers:
+      Host: xstack.mahanfixe.workers.dev
+  uuid: a8b1d666-d3ba-4b17-90c4-ba7514c74f78
+- name: 美国(独立思维) (15)
+  type: vless
+  server: 185.122.130.25
+  port: 52014
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: cloudflare.com
+  servername: cloudflare.com
+  client-fingerprint: random
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+- name: 美国(独立思维) (16)
+  type: vmess
+  server: 176.126.194.33
+  port: 11371
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: xmfhlpy.com
+  servername: xmfhlpy.com
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+- name: 美国(独立思维) (17)
+  type: vless
+  server: 188.164.248.110
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: imanvipreserved.pages.dev
+  servername: imanvipreserved.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: imanvipreserved.pages.dev
+  client-fingerprint: chrome
+  uuid: 13134515-adc7-404b-8d2a-f9ad99e8dcbd
+- name: 美国(独立思维) (18)
+  type: vless
+  server: 176.126.194.25
+  port: 52014
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: cloudflare.com
+  servername: cloudflare.com
+  client-fingerprint: random
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+- name: 美国(独立思维) (19)
+  type: vmess
+  server: 176.126.194.24
+  port: 11371
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: xmfhlpy.com
+  servername: xmfhlpy.com
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+- name: 美国(独立思维) (20)
+  type: vmess
+  server: 158.173.4.208
+  port: 1270
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: xmfhlpy.com
+  servername: xmfhlpy.com
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+- name: 美国(独立思维) (21)
+  type: vmess
+  server: 176.126.194.15
+  port: 11371
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: xmfhlpy.com
+  servername: xmfhlpy.com
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+- name: 美国(独立思维) (22)
+  type: vless
+  server: 176.126.194.16
+  port: 52014
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: cloudflare.com
+  servername: cloudflare.com
+  client-fingerprint: firefox
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+- name: 美国(独立思维) (23)
+  type: vmess
+  server: 176.126.194.42
+  port: 11371
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: xmfhlpy.com
+  servername: xmfhlpy.com
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+- name: 加拿大(独立思维) (2)
+  type: vless
+  server: 144.31.7.224
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: fin5.starmy.store
+  servername: fin5.starmy.store
+  client-fingerprint: edge
+  uuid: 9e5ca0ff-2d8d-139b-9e4f-c3a82231cfc2
+  flow: xtls-rprx-vision
+- name: 美国(独立思维) (24)
+  type: trojan
+  server: 108.62.160.192
+  port: 8443
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
+  servername: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
+  network: ws
+  ws-opts:
+    path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
+- name: 美国(独立思维) (25)
+  type: vmess
+  server: 176.126.194.26
+  port: 1270
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: xmfhlpy.com
+  servername: xmfhlpy.com
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+- name: 美国(独立思维) (26)
+  type: vmess
+  server: 176.126.194.15
+  port: 11371
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: xmfhlpy.com
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+- name: 美国(独立思维) (27)
+  type: vmess
+  server: 176.126.194.6
+  port: 11371
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: xmfhlpy.com
+  servername: xmfhlpy.com
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+- name: 美国(独立思维) (28)
+  type: vless
+  server: 176.126.194.34
+  port: 52014
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: cloudflare.com
+  servername: cloudflare.com
+  client-fingerprint: firefox
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+- name: 美国(独立思维) (29)
+  type: vless
+  server: 176.126.194.25
+  port: 52014
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: cloudflare.com
+  servername: cloudflare.com
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+- name: 美国(独立思维) (30)
+  type: vless
+  server: 176.126.194.34
+  port: 52014
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: cloudflare.com
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+- name: 美国(独立思维) (31)
+  type: vmess
+  server: 176.126.194.6
+  port: 11371
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: xmfhlpy.com
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+- name: 美国(独立思维) (32)
+  type: vmess
+  server: 158.173.4.8
+  port: 1270
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: xmfhlpy.com
+  servername: xmfhlpy.com
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+- name: 美国(独立思维) (33)
+  type: vless
+  server: 176.126.194.43
+  port: 52014
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: cloudflare.com
+  servername: cloudflare.com
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+- name: 美国(独立思维) (34)
+  type: vless
+  server: 176.126.194.16
+  port: 52014
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: cloudflare.com
+  servername: cloudflare.com
+  client-fingerprint: random
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+- name: 美国(独立思维) (35)
+  type: vmess
+  server: 176.126.194.44
+  port: 1270
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: xmfhlpy.com
+  servername: xmfhlpy.com
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+- name: 美国(独立思维) (36)
+  type: vmess
+  server: 176.126.194.42
+  port: 11371
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: xmfhlpy.com
+  servername: xmfhlpy.com
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+- name: 美国(独立思维) (37)
+  type: vmess
+  server: 176.126.194.42
+  port: 11371
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: xmfhlpy.com
+  servername: xmfhlpy.com
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+- name: 美国(独立思维) (38)
+  type: vless
+  server: 176.126.194.25
+  port: 52014
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: cloudflare.com
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+- name: 美国(独立思维) (39)
+  type: vmess
+  server: 158.173.4.8
+  port: 1270
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: xmfhlpy.com
+  servername: xmfhlpy.com
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+- name: 美国(独立思维) (40)
+  type: vmess
+  server: 176.126.194.17
+  port: 1270
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: xmfhlpy.com
+  servername: xmfhlpy.com
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+- name: 美国(独立思维) (41)
+  type: vless
+  server: 176.126.194.43
+  port: 52014
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: cloudflare.com
+  servername: cloudflare.com
+  client-fingerprint: random
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+- name: 美国(独立思维) (42)
+  type: vmess
+  server: 176.126.194.15
+  port: 11371
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: xmfhlpy.com
+  servername: xmfhlpy.com
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+- name: 美国(独立思维) (43)
+  type: vmess
+  server: 176.126.194.33
+  port: 11371
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: xmfhlpy.com
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+- name: 美国(独立思维) (44)
+  type: trojan
+  server: 188.114.96.3
+  port: 2096
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: n0q4XPrJ2D4X4PRCQ29L8JKCZd0.pAGES.dev
+  servername: n0q4XPrJ2D4X4PRCQ29L8JKCZd0.pAGES.dev
+  network: ws
+  ws-opts:
+    path: /tr/ZFttmjSqvda5ohOQ?ed=2560
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  password: vP!XvZBNdw.e*ddSgmH!
+- name: 美国(独立思维) (45)
+  type: vmess
+  server: 176.126.194.17
+  port: 1270
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: xmfhlpy.com
+  servername: xmfhlpy.com
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+- name: 美国(独立思维) (46)
+  type: vmess
+  server: 176.126.194.42
+  port: 11371
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: xmfhlpy.com
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+- name: 美国(独立思维) (47)
+  type: vmess
+  server: 176.126.194.15
+  port: 11371
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: xmfhlpy.com
+  servername: xmfhlpy.com
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+- name: 美国(独立思维) (48)
+  type: vmess
+  server: 176.126.194.44
+  port: 1270
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: xmfhlpy.com
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+- name: 美国(独立思维) (49)
+  type: vless
+  server: 176.126.194.16
+  port: 52014
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: cloudflare.com
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+- name: 美国(独立思维) (50)
+  type: vmess
+  server: 176.126.194.33
+  port: 11371
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: xmfhlpy.com
+  servername: xmfhlpy.com
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+- name: 美国(独立思维) (51)
+  type: vmess
+  server: 158.173.4.208
+  port: 1270
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: xmfhlpy.com
+  servername: xmfhlpy.com
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+- name: 英国(独立思维)
+  type: vless
+  server: 176.126.194.25
+  port: 52014
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: cloudflare.com
+  servername: cloudflare.com
+  client-fingerprint: random
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+- name: 美国(独立思维) (52)
+  type: vmess
+  server: 158.173.4.208
+  port: 1270
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: xmfhlpy.com
+  servername: xmfhlpy.com
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+- name: 美国(独立思维) (53)
+  type: vless
+  server: 176.126.194.16
+  port: 52014
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: cloudflare.com
+  servername: cloudflare.com
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+- name: 美国(独立思维) (54)
+  type: vmess
+  server: 176.126.194.24
+  port: 11371
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: xmfhlpy.com
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+- name: 美国(独立思维) (55)
+  type: vmess
+  server: 176.126.194.24
+  port: 11371
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: xmfhlpy.com
+  servername: xmfhlpy.com
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+- name: 美国(独立思维) (56)
+  type: vmess
+  server: 176.126.194.17
+  port: 1270
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: xmfhlpy.com
+  servername: xmfhlpy.com
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+- name: 美国(独立思维) (57)
+  type: vless
+  server: 176.126.194.25
+  port: 52014
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: cloudflare.com
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+- name: 美国(独立思维) (58)
+  type: vmess
+  server: 176.126.194.26
+  port: 1270
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: xmfhlpy.com
+  servername: xmfhlpy.com
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+- name: 美国(独立思维) (59)
+  type: vless
+  server: 176.126.194.34
+  port: 52014
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: cloudflare.com
+  servername: cloudflare.com
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+- name: 美国(独立思维) (60)
+  type: vless
+  server: 176.126.194.43
+  port: 52014
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: cloudflare.com
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+- name: 美国(独立思维) (61)
+  type: vmess
+  server: 176.126.194.33
+  port: 11371
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: xmfhlpy.com
+  servername: xmfhlpy.com
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+- name: 美国(独立思维) (62)
+  type: ss
+  server: 185.122.130.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 美国(独立思维) (63)
+  type: vmess
+  server: 158.173.4.8
+  port: 1270
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: xmfhlpy.com
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+- name: 美国(独立思维) (64)
+  type: vless
+  server: 176.126.194.25
+  port: 52014
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: cloudflare.com
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+- name: 美国(独立思维) (65)
+  type: vmess
+  server: 176.126.194.33
+  port: 11371
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: xmfhlpy.com
+  servername: xmfhlpy.com
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+- name: 美国(独立思维) (66)
+  type: vmess
+  server: 176.126.194.26
+  port: 1270
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: xmfhlpy.com
+  servername: xmfhlpy.com
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+- name: 美国(独立思维) (67)
+  type: vless
+  server: 176.126.194.43
+  port: 52014
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: cloudflare.com
+  servername: cloudflare.com
+  client-fingerprint: firefox
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
 proxy-groups:
 - name: Auto
   type: select
@@ -37334,6 +36566,7 @@ proxy-groups:
   - 美国(独立思维)_46
   - 美国(独立思维)_47
   - 俄罗斯(独立思维)_6
+  - 白俄(独立思维)
   - 美国(独立思维)_49
   - 俄罗斯(独立思维)_7
   - 美国(独立思维)_51
@@ -37400,6 +36633,7 @@ proxy-groups:
   - 美国  YouTube@小青科学网_32
   - 未知  YouTube@小青科学网_2
   - 美国  YouTube@小青科学网_8
+  - 俄罗斯  YouTube@小青科学网
   - 美国  YouTube@小青科学网_29
   - 美国  YouTube@小青科学网_63
   - 美国  YouTube@小青科学网_33
@@ -37481,7 +36715,6 @@ proxy-groups:
   - 未知  YouTube@小青科学网_13
   - 德国  YouTube@小青科学网_9
   - 荷兰  YouTube@小青科学网_20
-  - 德国  YouTube@小青科学网_10
   - 荷兰  YouTube@小青科学网_18
   - 美国  YouTube@小青科学网_151
   - 新加坡  YouTube@小青科学网
@@ -37529,7 +36762,6 @@ proxy-groups:
   - 加拿大  YouTube@小青科学网_41
   - 英国  YouTube@小青科学网_7
   - 英国  YouTube@小青科学网_8
-  - 英国  YouTube@小青科学网_9
   - 英国  YouTube@小青科学网_11
   - 美国  YouTube@小青科学网_62
   - 美国  YouTube@小青科学网_63
@@ -37600,6 +36832,7 @@ proxy-groups:
   - 香港  YouTube@小青科学网_5
   - 美国  YouTube@小青科学网_56
   - 印度  YouTube@小青科学网
+  - 未知  YouTube@小青科学网_29
   - 新加坡  YouTube@小青科学网_5
   - 未知  YouTube@小青科学网_30
   - 未知  YouTube@小青科学网_31
@@ -37632,6 +36865,7 @@ proxy-groups:
   - 美国  YouTube@小青科学网_59
   - 美国  YouTube@小青科学网_60
   - 美国  YouTube@小青科学网_61
+  - 美国  YouTube@小青科学网_62
   - 美国  YouTube@小青科学网_63
   - 美国  YouTube@小青科学网_65
   - 美国  YouTube@小青科学网_66
@@ -37639,7 +36873,6 @@ proxy-groups:
   - 日本  YouTube@小青科学网_20
   - 美国  YouTube@小青科学网_73
   - 英国  YouTube@小青科学网_2
-  - 香港  YouTube@小青科学网_8
   - 新加坡  YouTube@小青科学网_9
   - 新加坡  YouTube@小青科学网_10
   - 新加坡  YouTube@小青科学网_11
@@ -37647,7 +36880,6 @@ proxy-groups:
   - 新加坡  YouTube@小青科学网_14
   - 新加坡  YouTube@小青科学网_16
   - 新加坡  YouTube@小青科学网_17
-  - 新加坡  YouTube@小青科学网_18
   - 韩国  YouTube@小青科学网_12
   - 美国  YouTube@小青科学网_77
   - 未知  YouTube@小青科学网_38
@@ -37699,7 +36931,6 @@ proxy-groups:
   - 未知  YouTube@小青科学网_83
   - 未知  YouTube@小青科学网_84
   - 未知  YouTube@小青科学网_86
-  - 未知  YouTube@小青科学网_87
   - 未知  YouTube@小青科学网_88
   - 未知  YouTube@小青科学网_90
   - 未知  YouTube@小青科学网_94
@@ -37755,6 +36986,7 @@ proxy-groups:
   - 俄罗斯_xiaozhou168.top_89
   - 新加坡_xiaozhou168.top_90
   - 荷兰_xiaozhou168.top_93
+  - 美国_xiaozhou168.top_94
   - 塞浦路斯_xiaozhou168.top_97
   - 德国_xiaozhou168.top_98
   - 德国_xiaozhou168.top_99
@@ -37859,7 +37091,6 @@ proxy-groups:
   - 香港_xiaozhou168.top_273
   - 美国_xiaozhou168.top_276
   - 印度_xiaozhou168.top_277
-  - 亚美尼亚_xiaozhou168.top_279
   - 新加坡_xiaozhou168.top_280
   - 保加利亚_xiaozhou168.top_281
   - 智利_xiaozhou168.top_283
@@ -37892,6 +37123,7 @@ proxy-groups:
   - 美国_xiaozhou168.top_330
   - 美国_xiaozhou168.top_331
   - 美国_xiaozhou168.top_332
+  - 美国_xiaozhou168.top_333
   - 美国_xiaozhou168.top_334
   - 美国_xiaozhou168.top_336
   - 美国_xiaozhou168.top_337
@@ -37899,7 +37131,6 @@ proxy-groups:
   - 日本_xiaozhou168.top_350
   - 美国_xiaozhou168.top_353
   - 英国_xiaozhou168.top_355
-  - 香港_xiaozhou168.top_356
   - 新加坡_xiaozhou168.top_359
   - 新加坡_xiaozhou168.top_360
   - 新加坡_xiaozhou168.top_361
@@ -37907,7 +37138,6 @@ proxy-groups:
   - 新加坡_xiaozhou168.top_364
   - 新加坡_xiaozhou168.top_366
   - 新加坡_xiaozhou168.top_367
-  - 新加坡_xiaozhou168.top_368
   - 韩国_xiaozhou168.top_373
   - 美国_xiaozhou168.top_374
   - 未知_xiaozhou168.top_375
@@ -37944,6 +37174,7 @@ proxy-groups:
   - 新加坡_xiaozhou168.top_429
   - 韩国_xiaozhou168.top_430
   - 未知_xiaozhou168.top_434
+  - 亚美尼亚_xiaozhou168.top_437
   - 新加坡_xiaozhou168.top_438
   - 美国_xiaozhou168.top_439
   - 新加坡_xiaozhou168.top_445
@@ -37958,7 +37189,6 @@ proxy-groups:
   - 韩国_xiaozhou168.top_464
   - 意大利_xiaozhou168.top_465
   - 新加坡_xiaozhou168.top_467
-  - 新加坡_xiaozhou168.top_468
   - 智利_xiaozhou168.top_469
   - 新加坡_xiaozhou168.top_471
   - 美国_xiaozhou168.top_475
@@ -37973,6 +37203,7 @@ proxy-groups:
   - 新加坡(独立思维)_1
   - 新加坡(独立思维)_2
   - 新加坡(独立思维)_3
+  - 韩国(独立思维)
   - 美国(独立思维)_14
   - 日本(独立思维)_7
   - 新加坡(独立思维)_4
@@ -38058,6 +37289,7 @@ proxy-groups:
   - 荷兰(独立思维)_3
   - 美国(独立思维)_97
   - 美国(独立思维)_98
+  - 美国(独立思维)_99
   - 美国(独立思维)_100
   - 德国(独立思维)_19
   - 德国(独立思维)_20
@@ -38087,7 +37319,6 @@ proxy-groups:
   - 新西兰  YouTube@小青科学网_4
   - 新西兰  YouTube@小青科学网_5
   - 新西兰  YouTube@小青科学网_6
-  - 美国  YouTube@小青科学网_29
   - 德国  YouTube@小青科学网_9
   - 未知  YouTube@小青科学网_33
   - 未知  YouTube@小青科学网_19
@@ -38585,23 +37816,13 @@ proxy-groups:
   - 加拿大(独立思维) (2)
   - 瑞士  YouTube@小青科学网_2
   - 瑞士  YouTube@小青科学网_3
-  - 美国  YouTube@小青科学网
   - 俄罗斯  YouTube@小青科学网
   - 未知  YouTube@小青科学网_1
-  - 美国  YouTube@小青科学网_33
-  - 美国  YouTube@小青科学网_4
   - 瑞士  YouTube@小青科学网_1
   - 美国  YouTube@小青科学网_51
-  - 英国  YouTube@小青科学网_10
   - 韩国  YouTube@小青科学网_1
-  - 美国  YouTube@小青科学网_32
-  - 美国  YouTube@小青科学网_35
-  - 美国  YouTube@小青科学网_49
-  - 美国  YouTube@小青科学网_58
-  - 英国  YouTube@小青科学网_11
   - 荷兰  YouTube@小青科学网_1
   - 美国  YouTube@小青科学网_7
-  - 土耳其  YouTube@小青科学网_7
   - 荷兰  YouTube@小青科学网_7
   - 荷兰  YouTube@小青科学网_9
   - 奥地利  YouTube@小青科学网_3
@@ -38635,8 +37856,10 @@ proxy-groups:
   - 未知  YouTube@小青科学网_15
   - 荷兰  YouTube@小青科学网_10
   - 未知  YouTube@小青科学网_16
+  - 荷兰  YouTube@小青科学网_14
   - 荷兰  YouTube@小青科学网_21
   - 德国  YouTube@小青科学网_6
+  - 未知  YouTube@小青科学网_25
   - 未知  YouTube@小青科学网_28
   - 荷兰(独立思维)
   - 美国(独立思维)
@@ -38712,6 +37935,7 @@ proxy-groups:
   - 德国  YouTube@小青科学网_7
   - 尼日尔  YouTube@小青科学网_1
   - 荷兰  YouTube@小青科学网_9
+  - 荷兰  YouTube@小青科学网_18
   - 荷兰  YouTube@小青科学网_23
   - 美国  YouTube@小青科学网_49
   - 日本  YouTube@小青科学网_2
@@ -38750,6 +37974,7 @@ proxy-groups:
   - 西班牙  YouTube@小青科学网_4
   - 美国  YouTube@小青科学网_15
   - 美国  YouTube@小青科学网_12
+  - 爱尔兰  YouTube@小青科学网
   - 美国  YouTube@小青科学网_19
   - 西班牙  YouTube@小青科学网_1
   - 西班牙  YouTube@小青科学网_11
@@ -38762,6 +37987,7 @@ proxy-groups:
   - YouTube顺丰资源 新西兰_25
   - YouTube顺丰资源 新西兰_26
   - YouTube顺丰资源 新西兰_27
+  - YouTube顺丰资源 爱尔兰_28
   - YouTube顺丰资源 新西兰_30
   - YouTube顺丰资源 西班牙_31
   - YouTube顺丰资源 西班牙_33
@@ -38897,6 +38123,7 @@ proxy-groups:
   - 美国(独立思维) (25)
   - 美国(独立思维) (26)
   - 美国(独立思维) (27)
+  - 美国(独立思维) (29)
   - 美国(独立思维) (30)
   - 西班牙(独立思维) (3)
   - 美国(独立思维) (31)
@@ -38927,6 +38154,7 @@ proxy-groups:
   - YouTube顺丰资源 新西兰_26
   - YouTube顺丰资源 美国_28
   - YouTube顺丰资源 新西兰_29
+  - YouTube顺丰资源 爱尔兰_30
   - YouTube顺丰资源 新西兰_31
   - YouTube顺丰资源 新西兰_32
   - YouTube顺丰资源 新西兰_33
@@ -39053,6 +38281,7 @@ proxy-groups:
   - YouTube顺丰资源 南非_17
   - YouTube顺丰资源 西班牙_20
   - YouTube顺丰资源 西班牙_21
+  - YouTube顺丰资源 爱尔兰_22
   - YouTube顺丰资源 美国_23
   - YouTube顺丰资源 美国_24
   - YouTube顺丰资源 西班牙_28
@@ -39154,6 +38383,7 @@ proxy-groups:
   - YouTube顺丰资源 德国_205
   - YouTube顺丰资源 美国_208
   - YouTube顺丰资源 美国_213
+  - 香港(独立思维)
   - 德国(独立思维) (2)
   - 法国(独立思维)
   - 意大利(独立思维)
@@ -39226,6 +38456,7 @@ proxy-groups:
   - 荷兰(独立思维) (3)
   - 美国(独立思维) (43)
   - 美国(独立思维) (44)
+  - 美国(独立思维) (45)
   - 荷兰(独立思维) (4)
   - 美国(独立思维) (46)
   - 俄罗斯(独立思维) (22)
@@ -39235,6 +38466,7 @@ proxy-groups:
   - 美国(独立思维) (47)
   - 俄罗斯(独立思维) (26)
   - 荷兰(独立思维) (5)
+  - 美国(独立思维) (48)
   - 美国(独立思维) (49)
   - 美国(独立思维) (50)
   - 美国(独立思维) (51)
@@ -39266,6 +38498,7 @@ proxy-groups:
   - YouTube顺丰资源 巴西_32
   - YouTube顺丰资源 爱尔兰_34
   - YouTube顺丰资源 俄罗斯_36
+  - YouTube顺丰资源 爱尔兰_37
   - YouTube顺丰资源 西班牙_40
   - YouTube顺丰资源 西班牙_43
   - YouTube顺丰资源 爱尔兰_45
@@ -39336,7 +38569,6 @@ proxy-groups:
   - YouTube顺丰资源 美国_123
   - YouTube顺丰资源 美国_125
   - YouTube顺丰资源 美国_128
-  - YouTube顺丰资源 美国_129
   - YouTube顺丰资源 西班牙_130
   - YouTube顺丰资源 俄罗斯_131
   - YouTube顺丰资源 新西兰_132
@@ -39554,193 +38786,6 @@ proxy-groups:
   - 俄罗斯  YouTube@小青科学网_4
   - 香港  YouTube@小青科学网_7
   - 俄罗斯  YouTube@小青科学网_6
-  - 美国(yudou99.com 玉豆分享)
-  - 美国(yudou99.com 玉豆分享) (2)
-  - 美国(yudou99.com 玉豆分享) (3)
-  - 美国(yudou99.com 玉豆分享) (4)
-  - 美国(yudou99.com 玉豆分享) (5)
-  - 美国(yudou99.com 玉豆分享) (6)
-  - 日本(yudou99.com 玉豆分享)
-  - 日本(yudou99.com 玉豆分享) (2)
-  - 美国(yudou99.com 玉豆分享) (7)
-  - 日本(yudou99.com 玉豆分享) (3)
-  - 美国(yudou99.com 玉豆分享) (8)
-  - 美国(yudou99.com 玉豆分享) (9)
-  - 印度(yudou99.com 玉豆分享)
-  - 美国(yudou99.com 玉豆分享) (10)
-  - 美国(yudou99.com 玉豆分享) (11)
-  - 美国(yudou99.com 玉豆分享) (12)
-  - 美国(yudou99.com 玉豆分享) (13)
-  - 德国(yudou99.com 玉豆分享) (2)
-  - 美国(yudou99.com 玉豆分享) (14)
-  - 美国(yudou99.com 玉豆分享) (15)
-  - 美国(yudou99.com 玉豆分享) (16)
-  - 美国(yudou99.com 玉豆分享) (17)
-  - 美国(yudou99.com 玉豆分享) (18)
-  - 美国(yudou99.com 玉豆分享) (19)
-  - 美国(yudou99.com 玉豆分享) (20)
-  - 美国(yudou99.com 玉豆分享) (21)
-  - 美国(yudou99.com 玉豆分享) (22)
-  - 美国(yudou99.com 玉豆分享) (23)
-  - 美国(yudou99.com 玉豆分享) (24)
-  - 美国(yudou99.com 玉豆分享) (25)
-  - 美国(yudou99.com 玉豆分享) (26)
-  - 美国(yudou99.com 玉豆分享) (27)
-  - 美国(yudou99.com 玉豆分享) (28)
-  - 美国(yudou99.com 玉豆分享) (29)
-  - 美国(yudou99.com 玉豆分享) (30)
-  - 美国(yudou99.com 玉豆分享) (31)
-  - 美国(yudou99.com 玉豆分享) (32)
-  - 美国(yudou99.com 玉豆分享) (33)
-  - 意大利(yudou99.com 玉豆分享)
-  - 美国(yudou99.com 玉豆分享) (34)
-  - 俄罗斯(yudou99.com 玉豆分享)
-  - 意大利(yudou99.com 玉豆分享) (2)
-  - 意大利(yudou99.com 玉豆分享) (3)
-  - 美国(yudou99.com 玉豆分享) (35)
-  - 美国(yudou99.com 玉豆分享) (36)
-  - 荷兰(yudou99.com 玉豆分享)
-  - 西班牙(yudou99.com 玉豆分享)
-  - 意大利(yudou99.com 玉豆分享) (4)
-  - 意大利(yudou99.com 玉豆分享) (5)
-  - 意大利(yudou99.com 玉豆分享) (6)
-  - 西班牙(yudou99.com 玉豆分享) (2)
-  - 美国(yudou99.com 玉豆分享) (37)
-  - 美国(yudou99.com 玉豆分享) (38)
-  - 意大利(yudou99.com 玉豆分享) (7)
-  - 意大利(yudou99.com 玉豆分享) (8)
-  - 新西兰(yudou99.com 玉豆分享)
-  - 新西兰(yudou99.com 玉豆分享) (2)
-  - 意大利(yudou99.com 玉豆分享) (9)
-  - 美国(yudou99.com 玉豆分享) (39)
-  - 美国(yudou99.com 玉豆分享) (40)
-  - 美国(yudou99.com 玉豆分享) (41)
-  - 美国(yudou99.com 玉豆分享) (42)
-  - 美国(yudou99.com 玉豆分享) (43)
-  - 美国(yudou99.com 玉豆分享) (44)
-  - 德国(yudou99.com 玉豆分享) (3)
-  - 美国(yudou99.com 玉豆分享) (45)
-  - 德国(yudou99.com 玉豆分享) (4)
-  - 美国(yudou99.com 玉豆分享) (46)
-  - 德国(yudou99.com 玉豆分享) (5)
-  - 美国(yudou99.com 玉豆分享) (47)
-  - 美国(yudou99.com 玉豆分享) (48)
-  - 美国(yudou99.com 玉豆分享) (49)
-  - 美国(yudou99.com 玉豆分享) (50)
-  - 美国(yudou99.com 玉豆分享) (51)
-  - 美国(yudou99.com 玉豆分享) (52)
-  - 美国(yudou99.com 玉豆分享) (53)
-  - 美国(yudou99.com 玉豆分享) (54)
-  - 美国(yudou99.com 玉豆分享) (55)
-  - 美国(yudou99.com 玉豆分享) (56)
-  - 美国(yudou99.com 玉豆分享) (57)
-  - 美国(yudou99.com 玉豆分享) (58)
-  - 德国(yudou99.com 玉豆分享) (6)
-  - 美国(yudou99.com 玉豆分享) (59)
-  - 西班牙(yudou99.com 玉豆分享) (3)
-  - 法国(yudou99.com 玉豆分享)
-  - 美国(yudou99.com 玉豆分享) (60)
-  - 美国(yudou99.com 玉豆分享) (61)
-  - 加拿大(yudou99.com 玉豆分享)
-  - 美国(yudou99.com 玉豆分享) (62)
-  - 美国(yudou99.com 玉豆分享) (63)
-  - 美国(yudou99.com 玉豆分享) (64)
-  - 美国(yudou99.com 玉豆分享) (65)
-  - 美国(yudou99.com 玉豆分享) (66)
-  - 荷兰(yudou99.com 玉豆分享) (2)
-  - 美国(yudou99.com 玉豆分享) (67)
-  - 美国(yudou99.com 玉豆分享) (68)
-  - 美国(yudou99.com 玉豆分享) (69)
-  - 美国(yudou99.com 玉豆分享) (70)
-  - 美国(yudou99.com 玉豆分享) (71)
-  - 美国(yudou99.com 玉豆分享) (72)
-  - 俄罗斯(yudou99.com 玉豆分享) (2)
-  - 西班牙(yudou99.com 玉豆分享) (4)
-  - 新加坡(yudou99.com 玉豆分享)
-  - 美国(yudou99.com 玉豆分享) (73)
-  - 美国(yudou99.com 玉豆分享) (74)
-  - 美国(yudou99.com 玉豆分享) (75)
-  - 美国(yudou99.com 玉豆分享) (76)
-  - 美国(yudou99.com 玉豆分享) (77)
-  - 美国(yudou99.com 玉豆分享) (78)
-  - 美国(yudou99.com 玉豆分享) (79)
-  - 美国(yudou99.com 玉豆分享) (80)
-  - 法国(yudou99.com 玉豆分享) (3)
-  - 新加坡(yudou99.com 玉豆分享) (2)
-  - 美国(yudou99.com 玉豆分享) (81)
-  - 美国(yudou99.com 玉豆分享) (82)
-  - 英国(yudou99.com 玉豆分享)
-  - 意大利(yudou99.com 玉豆分享) (10)
-  - 美国(yudou99.com 玉豆分享) (83)
-  - 意大利(yudou99.com 玉豆分享) (11)
-  - 意大利(yudou99.com 玉豆分享) (12)
-  - 美国(yudou99.com 玉豆分享) (84)
-  - 美国(yudou99.com 玉豆分享) (85)
-  - 美国(yudou99.com 玉豆分享) (86)
-  - 荷兰(yudou99.com 玉豆分享) (3)
-  - 意大利(yudou99.com 玉豆分享) (13)
-  - 意大利(yudou99.com 玉豆分享) (14)
-  - 俄罗斯(yudou99.com 玉豆分享) (3)
-  - 美国(yudou99.com 玉豆分享) (87)
-  - 美国(yudou99.com 玉豆分享) (89)
-  - 美国(yudou99.com 玉豆分享) (90)
-  - 英国(yudou99.com 玉豆分享) (3)
-  - 美国(yudou99.com 玉豆分享) (91)
-  - 德国(yudou99.com 玉豆分享) (7)
-  - 瑞典(yudou99.com 玉豆分享)
-  - 印度(yudou99.com 玉豆分享) (2)
-  - 俄罗斯(yudou99.com 玉豆分享) (4)
-  - 西班牙(yudou99.com 玉豆分享) (5)
-  - 美国(yudou99.com 玉豆分享) (92)
-  - 澳洲(yudou99.com 玉豆分享) (2)
-  - 美国(yudou99.com 玉豆分享) (93)
-  - 俄罗斯(yudou99.com 玉豆分享) (5)
-  - 美国(yudou99.com 玉豆分享) (94)
-  - 美国(yudou99.com 玉豆分享) (95)
-  - 美国(yudou99.com 玉豆分享) (96)
-  - 美国(yudou99.com 玉豆分享) (97)
-  - 俄罗斯(yudou99.com 玉豆分享) (6)
-  - 美国(yudou99.com 玉豆分享) (98)
-  - 荷兰(yudou99.com 玉豆分享) (4)
-  - 美国(yudou99.com 玉豆分享) (99)
-  - 美国(yudou99.com 玉豆分享) (100)
-  - 美国(yudou99.com 玉豆分享) (101)
-  - 美国(yudou99.com 玉豆分享) (102)
-  - 美国(yudou99.com 玉豆分享) (103)
-  - 波兰(yudou99.com 玉豆分享)
-  - 英国(yudou99.com 玉豆分享) (4)
-  - 美国(yudou99.com 玉豆分享) (104)
-  - 俄罗斯(yudou99.com 玉豆分享) (7)
-  - 土耳其(yudou99.com 玉豆分享)
-  - 美国(yudou99.com 玉豆分享) (106)
-  - 美国(yudou99.com 玉豆分享) (107)
-  - 美国(yudou99.com 玉豆分享) (108)
-  - 新加坡(yudou99.com 玉豆分享) (3)
-  - 美国(yudou99.com 玉豆分享) (109)
-  - 荷兰(yudou99.com 玉豆分享) (5)
-  - 香港(yudou99.com 玉豆分享)
-  - 美国(yudou99.com 玉豆分享) (110)
-  - 美国(yudou99.com 玉豆分享) (111)
-  - 美国(yudou99.com 玉豆分享) (112)
-  - 美国(yudou99.com 玉豆分享) (113)
-  - 美国(yudou99.com 玉豆分享) (114)
-  - 西班牙(yudou99.com 玉豆分享) (6)
-  - 美国(yudou99.com 玉豆分享) (115)
-  - 美国(yudou99.com 玉豆分享) (116)
-  - 香港(yudou99.com 玉豆分享) (2)
-  - 俄罗斯(yudou99.com 玉豆分享) (8)
-  - 美国(yudou99.com 玉豆分享) (117)
-  - 俄罗斯(yudou99.com 玉豆分享) (9)
-  - 俄罗斯(yudou99.com 玉豆分享) (10)
-  - 美国(yudou99.com 玉豆分享) (118)
-  - 俄罗斯(yudou99.com 玉豆分享) (11)
-  - 俄罗斯(yudou99.com 玉豆分享) (12)
-  - 英国(yudou99.com 玉豆分享) (5)
-  - 俄罗斯(yudou99.com 玉豆分享) (13)
-  - 美国(yudou99.com 玉豆分享) (119)
-  - 美国(yudou99.com 玉豆分享) (120)
-  - 美国(yudou99.com 玉豆分享) (121)
-  - 美国(yudou99.com 玉豆分享) (122)
   - YouTube顺丰资源 美国_1
   - YouTube顺丰资源 德国_2
   - YouTube顺丰资源 德国_3
@@ -40262,5 +39307,189 @@ proxy-groups:
   - YouTube顺丰资源 美国_97
   - YouTube顺丰资源 美国_98
   - YouTube顺丰资源 美国_100
+  - YouTube顺丰资源 美国_101
+  - YouTube顺丰资源 美国_102
+  - YouTube顺丰资源 美国_103
+  - YouTube顺丰资源 美国_104
+  - YouTube顺丰资源 美国_105
+  - YouTube顺丰资源 美国_106
+  - YouTube顺丰资源 美国_107
+  - YouTube顺丰资源 美国_108
+  - YouTube顺丰资源 美国_109
+  - YouTube顺丰资源 美国_110
+  - YouTube顺丰资源 西班牙_111
+  - YouTube顺丰资源 美国_112
+  - YouTube顺丰资源 美国_113
+  - YouTube顺丰资源 美国_114
+  - YouTube顺丰资源 美国_115
+  - YouTube顺丰资源 美国_116
+  - YouTube顺丰资源 美国_117
+  - YouTube顺丰资源 美国_118
+  - YouTube顺丰资源 美国_119
+  - YouTube顺丰资源 美国_120
+  - YouTube顺丰资源 美国_121
+  - YouTube顺丰资源 美国_122
+  - YouTube顺丰资源 美国_123
+  - YouTube顺丰资源 美国_124
+  - YouTube顺丰资源 美国_125
+  - YouTube顺丰资源 美国_126
+  - YouTube顺丰资源 美国_127
+  - YouTube顺丰资源 美国_128
+  - YouTube顺丰资源 美国_129
+  - YouTube顺丰资源 美国_130
+  - YouTube顺丰资源 美国_131
+  - YouTube顺丰资源 美国_132
+  - YouTube顺丰资源 美国_133
+  - YouTube顺丰资源 美国_134
+  - YouTube顺丰资源 美国_135
+  - YouTube顺丰资源 美国_136
+  - YouTube顺丰资源 美国_137
+  - YouTube顺丰资源 美国_138
+  - YouTube顺丰资源 美国_139
+  - YouTube顺丰资源 美国_140
+  - YouTube顺丰资源 美国_141
+  - YouTube顺丰资源 美国_142
+  - YouTube顺丰资源 美国_143
+  - YouTube顺丰资源 美国_144
+  - YouTube顺丰资源 美国_145
+  - YouTube顺丰资源 美国_146
+  - YouTube顺丰资源 美国_147
+  - YouTube顺丰资源 美国_148
+  - YouTube顺丰资源 美国_149
+  - YouTube顺丰资源 美国_151
+  - YouTube顺丰资源 美国_152
+  - YouTube顺丰资源 美国_154
+  - YouTube顺丰资源 美国_155
+  - YouTube顺丰资源 美国_156
+  - YouTube顺丰资源 美国_157
+  - YouTube顺丰资源 美国_159
+  - YouTube顺丰资源 美国_160
+  - YouTube顺丰资源 美国_161
+  - YouTube顺丰资源 美国_162
+  - YouTube顺丰资源 美国_164
+  - YouTube顺丰资源 美国_165
+  - YouTube顺丰资源 美国_166
+  - YouTube顺丰资源 美国_167
+  - YouTube顺丰资源 美国_168
+  - YouTube顺丰资源 美国_169
+  - YouTube顺丰资源 美国_170
+  - YouTube顺丰资源 美国_171
+  - YouTube顺丰资源 美国_172
+  - YouTube顺丰资源 美国_173
+  - YouTube顺丰资源 美国_174
+  - YouTube顺丰资源 美国_175
+  - YouTube顺丰资源 美国_176
+  - YouTube顺丰资源 美国_177
+  - YouTube顺丰资源 美国_178
+  - YouTube顺丰资源 美国_179
+  - YouTube顺丰资源 美国_180
+  - YouTube顺丰资源 美国_181
+  - YouTube顺丰资源 美国_182
+  - YouTube顺丰资源 美国_183
+  - YouTube顺丰资源 美国_184
+  - YouTube顺丰资源 美国_185
+  - YouTube顺丰资源 西班牙_186
+  - YouTube顺丰资源 美国_187
+  - YouTube顺丰资源 美国_188
+  - YouTube顺丰资源 美国_189
+  - YouTube顺丰资源 美国_190
+  - YouTube顺丰资源 西班牙_191
+  - YouTube顺丰资源 美国_192
+  - YouTube顺丰资源 美国_193
+  - YouTube顺丰资源 美国_194
+  - YouTube顺丰资源 美国_195
+  - YouTube顺丰资源 美国_196
+  - YouTube顺丰资源 芬兰_197
+  - YouTube顺丰资源 美国_198
+  - YouTube顺丰资源 芬兰_199
+  - YouTube顺丰资源 美国_200
+  - YouTube顺丰资源 伊朗_201
+  - YouTube顺丰资源 美国_203
+  - YouTube顺丰资源 美国_204
+  - YouTube顺丰资源 美国_205
+  - YouTube顺丰资源 美国_206
+  - YouTube顺丰资源 美国_207
+  - YouTube顺丰资源 美国_208
+  - YouTube顺丰资源 新西兰_209
+  - YouTube顺丰资源 美国_210
+  - YouTube顺丰资源 美国_211
+  - YouTube顺丰资源 西班牙_212
+  - YouTube顺丰资源 美国_213
+  - YouTube顺丰资源 美国_214
+  - YouTube顺丰资源 美国_215
+  - YouTube顺丰资源 美国_216
+  - YouTube顺丰资源 美国_217
+  - YouTube顺丰资源 美国_218
+  - YouTube顺丰资源 美国_219
+  - YouTube顺丰资源 美国_220
+  - 美国(独立思维)
+  - 美国(独立思维) (2)
+  - 美国(独立思维) (3)
+  - 美国(独立思维) (4)
+  - 美国(独立思维) (5)
+  - 美国(独立思维) (6)
+  - 美国(独立思维) (8)
+  - 美国(独立思维) (9)
+  - 美国(独立思维) (10)
+  - 美国(独立思维) (11)
+  - 美国(独立思维) (12)
+  - 美国(独立思维) (13)
+  - 美国(独立思维) (14)
+  - 加拿大(独立思维)
+  - 美国(独立思维) (15)
+  - 美国(独立思维) (16)
+  - 美国(独立思维) (17)
+  - 美国(独立思维) (18)
+  - 美国(独立思维) (19)
+  - 美国(独立思维) (20)
+  - 美国(独立思维) (21)
+  - 美国(独立思维) (22)
+  - 美国(独立思维) (23)
+  - 加拿大(独立思维) (2)
+  - 美国(独立思维) (24)
+  - 美国(独立思维) (25)
+  - 美国(独立思维) (26)
+  - 美国(独立思维) (27)
+  - 美国(独立思维) (28)
+  - 美国(独立思维) (29)
+  - 美国(独立思维) (30)
+  - 美国(独立思维) (31)
+  - 美国(独立思维) (32)
+  - 美国(独立思维) (33)
+  - 美国(独立思维) (34)
+  - 美国(独立思维) (35)
+  - 美国(独立思维) (36)
+  - 美国(独立思维) (37)
+  - 美国(独立思维) (38)
+  - 美国(独立思维) (39)
+  - 美国(独立思维) (40)
+  - 美国(独立思维) (41)
+  - 美国(独立思维) (42)
+  - 美国(独立思维) (43)
+  - 美国(独立思维) (44)
+  - 美国(独立思维) (45)
+  - 美国(独立思维) (46)
+  - 美国(独立思维) (47)
+  - 美国(独立思维) (48)
+  - 美国(独立思维) (49)
+  - 美国(独立思维) (50)
+  - 美国(独立思维) (51)
+  - 英国(独立思维)
+  - 美国(独立思维) (52)
+  - 美国(独立思维) (53)
+  - 美国(独立思维) (54)
+  - 美国(独立思维) (55)
+  - 美国(独立思维) (56)
+  - 美国(独立思维) (57)
+  - 美国(独立思维) (58)
+  - 美国(独立思维) (59)
+  - 美国(独立思维) (60)
+  - 美国(独立思维) (61)
+  - 美国(独立思维) (62)
+  - 美国(独立思维) (63)
+  - 美国(独立思维) (64)
+  - 美国(独立思维) (65)
+  - 美国(独立思维) (66)
+  - 美国(独立思维) (67)
 rules:
 - MATCH,Auto

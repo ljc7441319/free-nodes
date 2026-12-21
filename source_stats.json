@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-21T06:04:52Z",
-  "total_sources": 73,
-  "success_count": 34,
+  "updated_at": "2026-12-21T18:51:55Z",
+  "total_sources": 77,
+  "success_count": 37,
   "empty_count": 10,
-  "error_count": 29,
+  "error_count": 30,
   "filtered_count": 0,
   "items": [
     {
@@ -273,8 +273,8 @@
     },
     {
       "url": "https://uu.yudou226.top/202612/20261211mb5eta.yaml",
-      "status": "ok",
-      "count": 196
+      "status": "error",
+      "count": 0
     },
     {
       "url": "https://drive.google.com/uc?export=download&id=1Q9pLsQdDXVMDk7kYh8fl_i5oNCpumE0g",
@@ -307,6 +307,26 @@
       "count": 0
     },
     {
+      "url": "https://gist.githubusercontent.com/meitan16/a37b5a286f9b35d94e712254f0daed6f/raw/0641a82749272a5deee650c48d0dedab5ebcda15/nodes.yaml",
+      "status": "ok",
+      "count": 241
+    },
+    {
+      "url": "https://gist.githubusercontent.com/guidongone/37117721704a7bce48e8155908427da6/raw/1221.yaml",
+      "status": "ok",
+      "count": 53
+    },
+    {
+      "url": "https://shz.al/Qp4s",
+      "status": "ok",
+      "count": 395
+    },
+    {
+      "url": "https://drive.google.com/uc?export=download&id=1AFj_8RyaXUoB2LG2MyWHtM7EKxuKbBEf",
+      "status": "ok",
+      "count": 220
+    },
+    {
       "url": "https://paste.to/?14372a45d5d8fbb7#771Xe1zSng91Tx3prCuwVyDeT3hBy9gmsiCBaPDUszb",
       "status": "empty",
       "count": 0
@@ -314,7 +334,7 @@
     {
       "url": "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml",
       "status": "ok",
-      "count": 432
+      "count": 470
     },
     {
       "url": "https://raw.githubusercontent.com/anaer/Sub/main/clash.yaml",
