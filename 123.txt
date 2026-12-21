@@ -59,3 +59,4 @@ https://drive.google.com/uc?export=download&id=1QKuXA01lwf_7aHxJO6uXoHovvxZjJSTN
 https://sfc.twpp.ccwu.cc/YouTube/aB7k12/c.yaml
 https://shz.al/xPzm
 https://gist.githubusercontent.com/meitan16/a37b5a286f9b35d94e712254f0daed6f/raw/0641a82749272a5deee650c48d0dedab5ebcda15/nodes.yaml
+https://gist.githubusercontent.com/guidongone/37117721704a7bce48e8155908427da6/raw/1221.yaml
