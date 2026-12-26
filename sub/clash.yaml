@@ -831,17 +831,6 @@ proxies:
   - http/1.1
   client-fingerprint: chrome
   uuid: dadb0935-c238-4171-aa65-b8a54fc492b5
-- name: 白俄(独立思维)
-  type: vless
-  server: 46.243.183.2
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  servername: stream.indigo.ru
-  client-fingerprint: chrome
-  uuid: 6c713691-3ca2-4446-ad25-113d1bed6b03
-  flow: xtls-rprx-vision
 - name: 美国(独立思维)_49
   type: vless
   server: 188.114.98.0
@@ -1916,17 +1905,6 @@ proxies:
       Host: snip.edgeoneai.cc.cd
   client-fingerprint: chrome
   uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
-- name: 俄罗斯  YouTube@小青科学网
-  type: vless
-  server: 46.243.183.2
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  servername: stream.indigo.ru
-  client-fingerprint: chrome
-  uuid: 6c713691-3ca2-4446-ad25-113d1bed6b03
-  flow: xtls-rprx-vision
 - name: 美国  YouTube@小青科学网_29
   type: vless
   server: 162.159.135.234
@@ -3836,18 +3814,6 @@ proxies:
     headers:
       Host: 17922408591353.206355.xyz
   password: 25aeb778-0973-4d82-9f23-1b4084e27da8
-- name: 英国  YouTube@小青科学网_11
-  type: trojan
-  server: bestcdn3.868863.xyz
-  port: 2053
-  skip-cert-verify: true
-  udp: true
-  sni: 17922408593651.168381.xyz
-  ws-opts:
-    path: /tianboephth
-    headers:
-      Host: 17922408591421.168381.xyz
-  password: 25aeb778-0973-4d82-9f23-1b4084e27da8
 - name: 美国  YouTube@小青科学网_62
   type: vless
   server: 31.76.227.60
@@ -4674,6 +4640,21 @@ proxies:
       Host: snip.edgeoneai.cc.cd
   client-fingerprint: chrome
   uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
+- name: 马来西亚  YouTube@小青科学网_1
+  type: vless
+  server: 72.60.235.49
+  port: 8443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  servername: snip.edgeoneai.cc.cd
+  network: ws
+  ws-opts:
+    path: /fdip=sstp://vpn:vpn@public-vpn-200.opengw.net:443?ed=2560fp=chromefp=chrome
+    headers:
+      Host: snip.edgeoneai.cc.cd
+  client-fingerprint: chrome
+  uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
 - name: 德国  YouTube@小青科学网_7
   type: vless
   server: 152.53.127.16
@@ -5187,9 +5168,9 @@ proxies:
     headers:
       Host: snip.edgeoneai.cc.cd
   uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
-- name: 韩国  YouTube@小青科学网_11
+- name: 马来西亚  YouTube@小青科学网_4
   type: vless
-  server: 52.79.188.223
+  server: 166.88.35.242
   port: 443
   tls: true
   skip-cert-verify: true
@@ -5202,10 +5183,25 @@ proxies:
       Host: snip.edgeoneai.cc.cd
   client-fingerprint: chrome
   uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
-- name: 马来西亚  YouTube@小青科学网_4
+- name: 马来西亚  YouTube@小青科学网_6
   type: vless
-  server: 166.88.35.242
-  port: 443
+  server: 72.60.236.128
+  port: 8443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  servername: snip.edgeoneai.cc.cd
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: snip.edgeoneai.cc.cd
+  client-fingerprint: chrome
+  uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
+- name: 马来西亚  YouTube@小青科学网_7
+  type: vless
+  server: 87.76.160.237
+  port: 8443
   tls: true
   skip-cert-verify: true
   udp: true
@@ -5349,6 +5345,21 @@ proxies:
     path: /fp=chrome
     headers:
       Host: snip.edgeoneai.cc.cd
+  uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
+- name: 香港  YouTube@小青科学网_7
+  type: vless
+  server: 108.165.100.106
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  servername: snip.edgeoneai.cc.cd
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: snip.edgeoneai.cc.cd
+  client-fingerprint: chrome
   uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
 - name: 日本  YouTube@小青科学网_16
   type: vless
@@ -8398,6 +8409,21 @@ proxies:
       Host: snip.edgeoneai.cc.cd
   client-fingerprint: chrome
   uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
+- name: 马来西亚_xiaozhou168.top_258
+  type: vless
+  server: 72.60.235.49
+  port: 8443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  servername: snip.edgeoneai.cc.cd
+  network: ws
+  ws-opts:
+    path: /fdip=sstp://vpn:vpn@public-vpn-200.opengw.net:443?ed=2560fp=chromefp=chrome
+    headers:
+      Host: snip.edgeoneai.cc.cd
+  client-fingerprint: chrome
+  uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
 - name: 德国_xiaozhou168.top_260
   type: vless
   server: 152.53.127.16
@@ -8911,9 +8937,9 @@ proxies:
     headers:
       Host: snip.edgeoneai.cc.cd
   uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
-- name: 韩国_xiaozhou168.top_322
+- name: 马来西亚_xiaozhou168.top_324
   type: vless
-  server: 52.79.188.223
+  server: 166.88.35.242
   port: 443
   tls: true
   skip-cert-verify: true
@@ -8926,10 +8952,25 @@ proxies:
       Host: snip.edgeoneai.cc.cd
   client-fingerprint: chrome
   uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
-- name: 马来西亚_xiaozhou168.top_324
+- name: 马来西亚_xiaozhou168.top_326
   type: vless
-  server: 166.88.35.242
-  port: 443
+  server: 72.60.236.128
+  port: 8443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  servername: snip.edgeoneai.cc.cd
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: snip.edgeoneai.cc.cd
+  client-fingerprint: chrome
+  uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
+- name: 马来西亚_xiaozhou168.top_327
+  type: vless
+  server: 87.76.160.237
+  port: 8443
   tls: true
   skip-cert-verify: true
   udp: true
@@ -9074,6 +9115,21 @@ proxies:
     headers:
       Host: snip.edgeoneai.cc.cd
   uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
+- name: 香港_xiaozhou168.top_345
+  type: vless
+  server: 108.165.100.106
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  servername: snip.edgeoneai.cc.cd
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: snip.edgeoneai.cc.cd
+  client-fingerprint: chrome
+  uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
 - name: 日本_xiaozhou168.top_346
   type: vless
   server: 138.2.41.8
@@ -9203,21 +9259,6 @@ proxies:
     path: /
     headers:
       Host: snip.edgeoneai.cc.cd
-  uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
-- name: 新加坡_xiaozhou168.top_366
-  type: vless
-  server: 216.195.195.205
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  servername: snip.edgeoneai.cc.cd
-  network: ws
-  ws-opts:
-    path: /fp=unsafe
-    headers:
-      Host: snip.edgeoneai.cc.cd
-  client-fingerprint: chrome
   uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
 - name: 新加坡_xiaozhou168.top_367
   type: vless
@@ -12739,6 +12780,890 @@ proxies:
     headers:
       Host: vms.lifetime19.workers.dev
   uuid: 6202b230-417c-4d8e-b624-0f71afa9c75d
+- name: 巴西01【由零开始优选节点】
+  type: vmess
+  server: 151.244.213.53
+  port: 1270
+  tls: true
+  network: tcp
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+- name: 巴西02【由零开始优选节点】
+  type: vless
+  server: 151.244.213.61
+  port: 52014
+  tls: false
+  skip-cert-verify: true
+  udp: true
+  servername: cloudflare.com
+  network: tcp
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+- name: 巴西03【由零开始优选节点】
+  type: vless
+  server: 151.244.213.61
+  port: 52014
+  tls: false
+  skip-cert-verify: true
+  udp: true
+  servername: cloudflare.com
+  network: tcp
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+- name: 巴西04【由零开始优选节点】
+  type: vless
+  server: 151.244.213.7
+  port: 52014
+  tls: false
+  skip-cert-verify: true
+  udp: true
+  servername: cloudflare.com
+  network: tcp
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+- name: 巴西05【由零开始优选节点】
+  type: vmess
+  server: 151.244.213.33
+  port: 11371
+  tls: true
+  network: tcp
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+- name: 巴西06【由零开始优选节点】
+  type: vless
+  server: 151.244.213.7
+  port: 52014
+  tls: false
+  skip-cert-verify: true
+  udp: true
+  servername: cloudflare.com
+  network: tcp
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+- name: 巴西07【由零开始优选节点】
+  type: vless
+  server: 151.244.213.52
+  port: 52014
+  tls: false
+  skip-cert-verify: true
+  udp: true
+  servername: cloudflare.com
+  network: tcp
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+- name: 德国01【由零开始优选节点】
+  type: vless
+  server: 199.19.77.70
+  port: 443
+  tls: false
+  skip-cert-verify: true
+  udp: true
+  servername: da1c91t.es2.hopnode.icu
+  network: tcp
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  flow: xtls-rprx-vision
+- name: 德国02【由零开始优选节点】
+  type: vless
+  server: 64.204.147.25
+  port: 52014
+  tls: false
+  skip-cert-verify: true
+  udp: true
+  servername: cloudflare.com
+  network: tcp
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+- name: 德国03【由零开始优选节点】
+  type: vmess
+  server: 64.204.147.161
+  port: 1270
+  tls: true
+  network: tcp
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+- name: 德国04【由零开始优选节点】
+  type: vmess
+  server: 64.204.147.69
+  port: 11371
+  tls: true
+  network: tcp
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+- name: 德国05【由零开始优选节点】
+  type: vmess
+  server: 64.204.147.89
+  port: 1270
+  tls: true
+  network: tcp
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+- name: 德国06【由零开始优选节点】
+  type: vmess
+  server: 64.204.147.251
+  port: 1270
+  tls: true
+  network: tcp
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+- name: 德国07【由零开始优选节点】
+  type: vmess
+  server: 64.204.147.53
+  port: 1270
+  tls: true
+  network: tcp
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+- name: 德国08【由零开始优选节点】
+  type: vless
+  server: r7.pythonmakemigreat.wiki
+  port: 8443
+  skip-cert-verify: true
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+- name: 德国09【由零开始优选节点】
+  type: vmess
+  server: 64.204.147.251
+  port: 1270
+  tls: true
+  network: tcp
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+- name: 德国10【由零开始优选节点】
+  type: vmess
+  server: 64.204.147.69
+  port: 11371
+  tls: true
+  network: tcp
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+- name: 德国11【由零开始优选节点】
+  type: vless
+  server: 153.56.231.178
+  port: 443
+  tls: false
+  skip-cert-verify: true
+  udp: true
+  servername: 6d0d3ct.se5.h1clayd.shop
+  network: tcp
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+- name: 俄罗斯01【由零开始优选节点】
+  type: vless
+  server: 45.15.179.54
+  port: 443
+  tls: false
+  skip-cert-verify: true
+  udp: true
+  servername: bdc5a0t.lt4.h1clayd.click
+  network: tcp
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+- name: 俄罗斯02【由零开始优选节点】
+  type: vless
+  server: 45.15.179.54
+  port: 443
+  tls: false
+  skip-cert-verify: true
+  udp: true
+  servername: bdc5a0t.lt4.h1clayd.click
+  network: tcp
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+- name: 俄罗斯03【由零开始优选节点】
+  type: vless
+  server: cdn.playremote.stream
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  servername: cdn.playremote.stream
+  network: ws
+  ws-opts:
+    path: /session-ws
+    headers:
+      host: cdn.playremote.stream
+  uuid: 00000000-0000-0001-0000-000000000000
+- name: 芬兰01【由零开始优选节点】
+  type: vless
+  server: 6eceedt.tr2.safetunn.shop
+  port: 443
+  tls: false
+  skip-cert-verify: true
+  udp: true
+  servername: 6eceedt.tr2.safetunn.shop
+  network: tcp
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  flow: xtls-rprx-vision
+- name: 芬兰02【由零开始优选节点】
+  type: vless
+  server: 6eceedt.tr2.safetunn.shop
+  port: 443
+  tls: false
+  skip-cert-verify: true
+  udp: true
+  servername: 6eceedt.tr2.safetunn.shop
+  network: tcp
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  flow: xtls-rprx-vision
+- name: 荷兰01【由零开始优选节点】
+  type: vless
+  server: 76574ct.nl8.h1clayd.click
+  port: 443
+  tls: false
+  skip-cert-verify: true
+  udp: true
+  servername: 76574ct.nl8.h1clayd.click
+  network: tcp
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+- name: 荷兰02【由零开始优选节点】
+  type: vless
+  server: 717252g.nl8.h1clayd.click
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  servername: 717252g.nl8.h1clayd.click
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 204adda7e3da
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+- name: 荷兰03【由零开始优选节点】
+  type: vless
+  server: 76574ct.nl8.h1clayd.click
+  port: 443
+  tls: false
+  skip-cert-verify: true
+  udp: true
+  servername: 76574ct.nl8.h1clayd.click
+  network: tcp
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+- name: 荷兰04【由零开始优选节点】
+  type: vless
+  server: 76574ct.nl8.h1clayd.click
+  port: 443
+  tls: false
+  skip-cert-verify: true
+  udp: true
+  servername: 76574ct.nl8.h1clayd.click
+  network: tcp
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+- name: 荷兰05【由零开始优选节点】
+  type: vless
+  server: 13.141.36.136
+  port: 443
+  skip-cert-verify: true
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+- name: 荷兰06【由零开始优选节点】
+  type: vless
+  server: c3c488t.de27.hopnode.icu
+  port: 443
+  tls: false
+  skip-cert-verify: true
+  udp: true
+  servername: c3c488t.de27.hopnode.icu
+  network: tcp
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+- name: 荷兰07【由零开始优选节点】
+  type: vless
+  server: c2a3fcg.de27.hopnode.icu
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  servername: c2a3fcg.de27.hopnode.icu
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 7b9452553f64
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+- name: 荷兰08【由零开始优选节点】
+  type: vless
+  server: 196.196.148.187
+  port: 443
+  tls: false
+  skip-cert-verify: true
+  udp: true
+  servername: 33999at.de22.hopnode.icu
+  network: tcp
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  flow: xtls-rprx-vision
+- name: 荷兰09【由零开始优选节点】
+  type: vless
+  server: 6d0d3ct.se5.h1clayd.shop
+  port: 443
+  tls: false
+  skip-cert-verify: true
+  udp: true
+  servername: 6d0d3ct.se5.h1clayd.shop
+  network: tcp
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+- name: 荷兰10【由零开始优选节点】
+  type: vless
+  server: c3c488t.de27.hopnode.icu
+  port: 443
+  tls: false
+  skip-cert-verify: true
+  udp: true
+  servername: c3c488t.de27.hopnode.icu
+  network: tcp
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+- name: 荷兰11【由零开始优选节点】
+  type: vless
+  server: c3c488t.de27.hopnode.icu
+  port: 443
+  tls: false
+  skip-cert-verify: true
+  udp: true
+  network: tcp
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+- name: 美国01【由零开始优选节点】
+  type: vless
+  server: spsudu.pages.dev
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  servername: spsudu.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      host: spsudu.pages.dev
+  uuid: 57715fc4-f787-4e90-9eb2-53fa515fbf37
+- name: 美国02【由零开始优选节点】
+  type: vmess
+  server: 151.244.213.62
+  port: 1270
+  tls: true
+  network: tcp
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+- name: 美国03【由零开始优选节点】
+  type: vmess
+  server: 151.244.213.33
+  port: 11371
+  tls: true
+  network: tcp
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+- name: 美国04【由零开始优选节点】
+  type: vless
+  server: 45.88.183.55
+  port: 443
+  tls: false
+  skip-cert-verify: true
+  udp: true
+  servername: bdc5a0t.lt3.h1clayd.click
+  network: tcp
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+- name: 美国05【由零开始优选节点】
+  type: vless
+  server: 45.15.179.54
+  port: 443
+  tls: false
+  skip-cert-verify: true
+  udp: true
+  servername: bdc5a0t.lt4.h1clayd.click
+  network: tcp
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+- name: 美国06【由零开始优选节点】
+  type: vmess
+  server: 151.244.213.33
+  port: 11371
+  tls: true
+  network: tcp
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+- name: 美国07【由零开始优选节点】
+  type: vless
+  server: 151.244.213.52
+  port: 52014
+  tls: false
+  skip-cert-verify: true
+  udp: true
+  servername: cloudflare.com
+  network: tcp
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+- name: 美国08【由零开始优选节点】
+  type: vless
+  server: 45.88.183.55
+  port: 443
+  tls: false
+  skip-cert-verify: true
+  udp: true
+  servername: bdc5a0t.lt3.h1clayd.click
+  network: tcp
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+- name: 美国09【由零开始优选节点】
+  type: vless
+  server: 194.147.173.117
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  servername: uk1.connectsuite.org
+  network: ws
+  ws-opts:
+    path: /cdn-cgi/ws
+    headers:
+      host: uk1.connectsuite.org
+  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
+- name: 美国10【由零开始优选节点】
+  type: vless
+  server: 196.196.148.227
+  port: 443
+  tls: false
+  skip-cert-verify: true
+  udp: true
+  servername: 6d0d3ct.se5.h1clayd.shop
+  network: tcp
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+- name: 美国11【由零开始优选节点】
+  type: vless
+  server: 196.196.148.187
+  port: 443
+  tls: false
+  skip-cert-verify: true
+  udp: true
+  servername: 33999at.de22.hopnode.icu
+  network: tcp
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  flow: xtls-rprx-vision
+- name: 美国12【由零开始优选节点】
+  type: vless
+  server: 112.121.184.194
+  port: 10002
+  tls: false
+  skip-cert-verify: true
+  udp: true
+  servername: cloudflare.com
+  network: tcp
+  uuid: 3f66a75b-bea0-4ff7-9f3e-292186dea758
+- name: 美国15【由零开始优选节点】
+  type: vmess
+  server: 151.244.213.62
+  port: 1270
+  tls: true
+  network: tcp
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+- name: 美国16【由零开始优选节点】
+  type: vless
+  server: 151.244.213.43
+  port: 52014
+  tls: false
+  skip-cert-verify: true
+  udp: true
+  servername: cloudflare.com
+  network: tcp
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+- name: 美国17【由零开始优选节点】
+  type: vless
+  server: 151.244.213.25
+  port: 52014
+  tls: false
+  skip-cert-verify: true
+  udp: true
+  servername: cloudflare.com
+  network: tcp
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+- name: 美国19【由零开始优选节点】
+  type: vmess
+  server: 151.244.213.51
+  port: 11371
+  tls: true
+  network: tcp
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+- name: 美国20【由零开始优选节点】
+  type: vless
+  server: 199.19.77.70
+  port: 443
+  tls: false
+  skip-cert-verify: true
+  udp: true
+  servername: da1c91t.es2.hopnode.icu
+  network: tcp
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  flow: xtls-rprx-vision
+- name: 美国22【由零开始优选节点】
+  type: vmess
+  server: 151.244.213.42
+  port: 11371
+  tls: true
+  network: tcp
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+- name: 美国23【由零开始优选节点】
+  type: vmess
+  server: 151.244.213.24
+  port: 11371
+  tls: true
+  network: tcp
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+- name: 美国24【由零开始优选节点】
+  type: vless
+  server: 199.19.77.70
+  port: 443
+  tls: false
+  skip-cert-verify: true
+  udp: true
+  servername: da1c91t.es2.hopnode.icu
+  network: tcp
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  flow: xtls-rprx-vision
+- name: 美国25【由零开始优选节点】
+  type: vmess
+  server: 151.244.213.42
+  port: 11371
+  tls: true
+  network: tcp
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+- name: 美国26【由零开始优选节点】
+  type: vless
+  server: 130.17.13.115
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  servername: app-base-njw3ky.pages.dev
+  network: ws
+  ws-opts:
+    path: /ws?ip=130.17.13.115:443
+    headers:
+      host: app-base-njw3ky.pages.dev
+  uuid: 92e8d9dc-8e3b-4f81-a278-d18c6bf1b962
+- name: 美国27【由零开始优选节点】
+  type: vless
+  server: 66.151.43.131
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  servername: xinlove.pages.dev
+  network: ws
+  ws-opts:
+    path: /proxyip=147.90.229.229,147.90.229.226,146.185.156.65,2.56.212.172,81.22.132.136,188.226.164.231,188.226.171.114,77.83.85.158
+    headers:
+      host: xinlove.pages.dev
+  uuid: 62b94836-6a13-433f-958c-f40362e9c272
+- name: 美国28【由零开始优选节点】
+  type: vless
+  server: 109.66.98.63
+  port: 443
+  tls: false
+  skip-cert-verify: true
+  udp: true
+  servername: 33999at.de22.hopnode.icu
+  network: tcp
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  flow: xtls-rprx-vision
+- name: 美国29【由零开始优选节点】
+  type: trojan
+  server: 172.66.47.18
+  port: 443
+  skip-cert-verify: true
+  udp: true
+  sni: APkD964o1oghlTghHt0L0Of.pAgeS.Dev
+  network: ws
+  ws-opts:
+    path: /tr/SIeRkg2QvR2Zcpu0SeEMow?ed=2560
+  password: e7TTceggMwUMg%2BaFN%3AF4
+- name: 美国30【由零开始优选节点】
+  type: vless
+  server: 66.154.108.187
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  servername: v5-4b5.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      host: v5-4b5.pages.dev
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+- name: 美国31【由零开始优选节点】
+  type: vless
+  server: us1.relaysurf.icu
+  port: 8443
+  skip-cert-verify: true
+  uuid: 3a4a4cef-d1b9-4b7e-9f92-038208791fb9
+- name: 美国32【由零开始优选节点】
+  type: vless
+  server: 66.151.43.131
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  servername: xinlove.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      host: xinlove.pages.dev
+  uuid: 62b94836-6a13-433f-958c-f40362e9c272
+- name: 美国33【由零开始优选节点】
+  type: vless
+  server: 107.189.17.141
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  servername: app-base-njw3ky.pages.dev
+  network: ws
+  ws-opts:
+    path: /ws?ip=107.189.17.141:443
+    headers:
+      host: app-base-njw3ky.pages.dev
+  uuid: 92e8d9dc-8e3b-4f81-a278-d18c6bf1b962
+- name: 美国34【由零开始优选节点】
+  type: vless
+  server: 195.123.213.218
+  port: 443
+  tls: false
+  skip-cert-verify: true
+  udp: true
+  servername: www.cloudflare.com
+  network: tcp
+  uuid: d59ebc9b-7dbb-4794-a033-c6688b986d70
+  flow: xtls-rprx-vision
+- name: 美国35【由零开始优选节点】
+  type: vless
+  server: 104.18.26.217
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  servername: wallweb6.pages.dev
+  network: ws
+  ws-opts:
+    path: /fp=chrome
+    headers:
+      host: wallweb6.pages.dev
+  uuid: cced2d3b-9840-4579-a6b3-5de365f3bf50
+- name: 美国36【由零开始优选节点】
+  type: vless
+  server: saas.sin.fan
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  servername: v1-24z.pages.dev
+  network: ws
+  ws-opts:
+    path: /fp=chrome
+    headers:
+      host: v1-24z.pages.dev
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+- name: 美国37【由零开始优选节点】
+  type: vless
+  server: 207.65.189.9
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  servername: spsudu.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      host: spsudu.pages.dev
+  uuid: 57715fc4-f787-4e90-9eb2-53fa515fbf37
+- name: 美国38【由零开始优选节点】
+  type: vless
+  server: saas.sin.fan
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  servername: v1-24z.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      host: v1-24z.pages.dev
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+- name: 美国39【由零开始优选节点】
+  type: vless
+  server: 66.151.43.131
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  servername: xinlove.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      host: xinlove.pages.dev
+  uuid: 62b94836-6a13-433f-958c-f40362e9c272
+- name: 美国40【由零开始优选节点】
+  type: vless
+  server: 6eceedt.tr2.safetunn.shop
+  port: 443
+  tls: false
+  skip-cert-verify: true
+  udp: true
+  servername: 6eceedt.tr2.safetunn.shop
+  network: tcp
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  flow: xtls-rprx-vision
+- name: 美国41【由零开始优选节点】
+  type: vless
+  server: 6eceedt.tr2.safetunn.shop
+  port: 443
+  tls: false
+  skip-cert-verify: true
+  udp: true
+  servername: 6eceedt.tr2.safetunn.shop
+  network: tcp
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  flow: xtls-rprx-vision
+- name: 美国42【由零开始优选节点】
+  type: vless
+  server: www.musinsa.com
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  servername: xx.jimobenpao.com
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      host: xx.jimobenpao.com
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+- name: 瑞士01【由零开始优选节点】
+  type: vless
+  server: 194.147.173.117
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  servername: uk1.connectsuite.org
+  network: ws
+  ws-opts:
+    path: /cdn-cgi/ws
+    headers:
+      host: uk1.connectsuite.org
+  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
+- name: 乌克兰01【由零开始优选节点】
+  type: vless
+  server: 91.196.163.185
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  servername: uk1.connectsuite.org
+  network: ws
+  ws-opts:
+    path: /cdn-cgi/ws
+    headers:
+      host: uk1.connectsuite.org
+  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
+- name: 乌克兰02【由零开始优选节点】
+  type: vless
+  server: 91.196.163.185
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  servername: uk1.connectsuite.org
+  network: ws
+  ws-opts:
+    path: /cdn-cgi/ws
+    headers:
+      host: uk1.connectsuite.org
+  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
+- name: 西班牙01【由零开始优选节点】
+  type: vless
+  server: 196.196.148.227
+  port: 443
+  tls: false
+  skip-cert-verify: true
+  udp: true
+  servername: 6d0d3ct.se5.h1clayd.shop
+  network: tcp
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+- name: 西班牙02【由零开始优选节点】
+  type: vless
+  server: 196.196.148.227
+  port: 443
+  tls: false
+  skip-cert-verify: true
+  udp: true
+  servername: 6d0d3ct.se5.h1clayd.shop
+  network: tcp
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+- name: 西班牙03【由零开始优选节点】
+  type: vless
+  server: 196.196.148.227
+  port: 443
+  tls: false
+  skip-cert-verify: true
+  udp: true
+  servername: 6d0d3ct.se5.h1clayd.shop
+  network: tcp
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+- name: 香港01【由零开始优选节点】
+  type: vless
+  server: es1.efv.me
+  port: 443
+  skip-cert-verify: true
+  uuid: a44e64bc-72fb-41e6-97ac-54ab1b97d7b9
+- name: 香港02【由零开始优选节点】
+  type: vless
+  server: 216.167.115.108
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  servername: tt.hysenvedio.top
+  network: tcp
+  uuid: 3fa19440-0e1f-468d-ba4b-fcc5f08d4573
+- name: 以色列01【由零开始优选节点】
+  type: vless
+  server: 33999at.de22.hopnode.icu
+  port: 443
+  tls: false
+  skip-cert-verify: true
+  udp: true
+  servername: 33999at.de22.hopnode.icu
+  network: tcp
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  flow: xtls-rprx-vision
+- name: 英国01【由零开始优选节点】
+  type: vless
+  server: 31.76.127.59
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  servername: v9-eim.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      host: v9-eim.pages.dev
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
 - name: 新加坡(独立思维)
   type: vless
   server: 43.174.195.1
@@ -14544,6 +15469,21 @@ proxies:
     headers:
       Host: snip.edgeoneai.cc.cd
   uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
+- name: xiaozhou168.top_155
+  type: vless
+  server: 103.143.81.178
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: snip.edgeoneai.cc.cd
+  servername: snip.edgeoneai.cc.cd
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: snip.edgeoneai.cc.cd
+  uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
 - name: xiaozhou168.top_157
   type: vless
   server: 141.98.41.20
@@ -15380,6 +16320,18 @@ proxies:
     path: /assignment
   client-fingerprint: chrome
   password: humanity
+- name: 巴西  YouTube@小青科学网
+  type: vless
+  server: 177.7.51.29
+  port: 8443
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: www.apple.com
+  servername: www.apple.com
+  client-fingerprint: chrome
+  uuid: c6b1b2d0-ed5e-48ce-99e6-112ff330030d
+  flow: xtls-rprx-vision
 - name: 荷兰  YouTube@小青科学网_5
   type: vless
   server: 213.152.180.104
@@ -16422,6 +17374,18 @@ proxies:
     headers:
       Host: www.pleadcourt.org
   password: humanity
+- name: 美国(独立思维) (70)
+  type: vless
+  server: 177.7.51.29
+  port: 8443
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: www.apple.com
+  servername: www.apple.com
+  client-fingerprint: chrome
+  uuid: c6b1b2d0-ed5e-48ce-99e6-112ff330030d
+  flow: xtls-rprx-vision
 - name: 荷兰(独立思维) (12)
   type: vless
   server: 199.232.239.239
@@ -17236,6 +18200,22 @@ proxies:
       Host: xy1ej.stream-node-us.danfeng.qzz.io
   alpn:
   - http/1.1
+  client-fingerprint: firefox
+  uuid: 26524cce-d514-4014-a426-365fb266a14d
+- name: 英国(独立思维)
+  type: vless
+  server: 45.152.67.226
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: xy1ej.stream-node-us.danfeng.qzz.io
+  servername: xy1ej.stream-node-us.danfeng.qzz.io
+  network: ws
+  ws-opts:
+    path: /danfeng?ed=2560
+    headers:
+      Host: xy1ej.stream-node-us.danfeng.qzz.io
   client-fingerprint: firefox
   uuid: 26524cce-d514-4014-a426-365fb266a14d
 - name: 美国(独立思维) (2)
@@ -25529,18 +26509,6 @@ proxies:
   client-fingerprint: chrome
   uuid: a7595994-695d-484e-bfcb-e9fbb73cfa39
   flow: xtls-rprx-vision
-- name: 美国(独立思维) (49)
-  type: vless
-  server: 83.141.73.90
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: e293c7t.us6.h1clayd.click
-  servername: e293c7t.us6.h1clayd.click
-  client-fingerprint: firefox
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  flow: xtls-rprx-vision
 - name: 美国(独立思维) (50)
   type: vless
   server: 13.141.36.10
@@ -25747,15 +26715,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: YouTube顺丰资源 英国_10
-  type: vless
-  server: 31.77.9.90
-  port: 443
-  tls: false
-  skip-cert-verify: false
-  servername: lesson134.schoolpizorbz.xyz
-  network: xhttp
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
 - name: YouTube顺丰资源 新西兰_13
   type: ss
   server: 202.50.253.63
@@ -25895,15 +26854,6 @@ proxies:
   servername: 8a2e72t.nl20.h1clayd.shop
   network: tcp
   uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-- name: YouTube顺丰资源 爱尔兰_45
-  type: vless
-  server: 83.141.73.90
-  port: 443
-  tls: false
-  skip-cert-verify: false
-  servername: e293c7t.us6.h1clayd.click
-  network: tcp
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
 - name: YouTube顺丰资源 美国_46
   type: vless
   server: 153.56.231.73
@@ -27211,24 +28161,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: YouTube顺丰资源 爱尔兰_40
-  type: vless
-  server: 83.141.73.90
-  port: 443
-  tls: false
-  skip-cert-verify: false
-  servername: e293c7t.us6.h1clayd.click
-  network: tcp
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-- name: YouTube顺丰资源 爱尔兰_41
-  type: vless
-  server: 83.141.73.90
-  port: 443
-  tls: false
-  skip-cert-verify: false
-  servername: e293c7t.us6.h1clayd.click
-  network: tcp
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
 - name: YouTube顺丰资源 美国_47
   type: vless
   server: 104.21.16.18
@@ -28322,42 +29254,6 @@ proxies:
   client-fingerprint: chrome
   uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
   flow: xtls-rprx-vision
-- name: 爱尔兰  YouTube@小青科学网_1
-  type: vless
-  server: 83.141.73.90
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: e293c7t.us6.h1clayd.click
-  servername: e293c7t.us6.h1clayd.click
-  client-fingerprint: firefox
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  flow: xtls-rprx-vision
-- name: 爱尔兰  YouTube@小青科学网_3
-  type: vless
-  server: 83.141.73.90
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: e293c7t.us6.h1clayd.click
-  servername: e293c7t.us6.h1clayd.click
-  client-fingerprint: firefox
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  flow: xtls-rprx-vision
-- name: 美国  YouTube@小青科学网_62
-  type: vless
-  server: 83.141.73.90
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: e293c7t.us6.h1clayd.click
-  servername: e293c7t.us6.h1clayd.click
-  client-fingerprint: firefox
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  flow: xtls-rprx-vision
 - name: 美国  YouTube@小青科学网_17
   type: vless
   server: 45.92.143.2
@@ -28892,6 +29788,15 @@ proxies:
   servername: c2a3fcg.de27.hopnode.icu
   network: grpc
   uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+- name: YouTube顺丰资源 俄罗斯_17
+  type: vless
+  server: ru-nltw1.wemakecode.ru
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  servername: ru-nltw1.wemakecode.ru
+  network: xhttp
+  uuid: 8b068a65-22c3-47bc-9adf-177cb7b96b8d
 - name: YouTube顺丰资源 西班牙_19
   type: vless
   server: 196.196.148.187
@@ -30631,6 +31536,16 @@ proxies:
   client-fingerprint: firefox
   uuid: 1b7f90cf-1fb9-4457-892a-a4c4eef01a9b
   flow: xtls-rprx-vision
+- name: 俄罗斯  YouTube@小青科学网_2
+  type: vless
+  server: ru-nltw1.wemakecode.ru
+  port: 443
+  tls: true
+  udp: true
+  servername: ru-nltw1.wemakecode.ru
+  network: xhttp
+  client-fingerprint: chrome
+  uuid: 8b068a65-22c3-47bc-9adf-177cb7b96b8d
 - name: 香港  YouTube@小青科学网_1
   type: trojan
   server: bestcdn3.868863.xyz
@@ -31026,6 +31941,16 @@ proxies:
   servername: 90ac46t.msk1.safetunn.shop
   client-fingerprint: firefox
   uuid: 70dbe40d-1974-49ab-a293-cf6063298321
+- name: 俄罗斯  YouTube@小青科学网
+  type: vless
+  server: ru-nltw1.wemakecode.ru
+  port: 443
+  tls: true
+  udp: true
+  servername: ru-nltw1.wemakecode.ru
+  network: xhttp
+  client-fingerprint: firefox
+  uuid: 8b068a65-22c3-47bc-9adf-177cb7b96b8d
 - name: 美国  YouTube@小青科学网_106
   type: vless
   server: g1.c0-8.ccwu.cc
@@ -33224,6 +34149,15 @@ proxies:
     headers:
       host: hhh-73a.pages.dev
   uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+- name: YouTube顺丰资源 西班牙_6
+  type: vless
+  server: 150.241.87.52
+  port: 443
+  tls: false
+  skip-cert-verify: false
+  servername: pl.galacticworld.online
+  network: tcp
+  uuid: ecc0e60a-f2cc-4266-8353-b228df89730a
 - name: YouTube顺丰资源 新西兰_10
   type: ss
   server: 202.50.253.45
@@ -35792,960 +36726,6 @@ proxies:
   client-fingerprint: chrome
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   flow: xtls-rprx-vision
-- name: 美国(独立思维) (65)
-  type: vmess
-  server: 176.126.194.33
-  port: 11371
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: xmfhlpy.com
-  servername: xmfhlpy.com
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-- name: 美国(独立思维) (66)
-  type: vmess
-  server: 176.126.194.26
-  port: 1270
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: xmfhlpy.com
-  servername: xmfhlpy.com
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-- name: 美国(独立思维) (67)
-  type: vless
-  server: 176.126.194.43
-  port: 52014
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: cloudflare.com
-  servername: cloudflare.com
-  client-fingerprint: firefox
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-- name: 美国(独立思维) (68)
-  type: vless
-  server: 104.168.152.26
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: cf-1rm.pages.dev
-  servername: cf-1rm.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-  uuid: 5e610f80-fc6a-479d-8621-b672355b96a1
-- name: 新加坡(独立思维)
-  type: vmess
-  server: 158.173.142.208
-  port: 1270
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: xmfhlpy.com
-  servername: xmfhlpy.com
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-- name: 新加坡(独立思维) (2)
-  type: vmess
-  server: 158.173.142.208
-  port: 1270
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: xmfhlpy.com
-  servername: xmfhlpy.com
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-- name: 新加坡(独立思维) (3)
-  type: vmess
-  server: 158.173.142.208
-  port: 1270
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: xmfhlpy.com
-  servername: xmfhlpy.com
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-- name: 美国(独立思维) (69)
-  type: vmess
-  server: 173.232.182.33
-  port: 11371
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: xmfhlpy.com
-  servername: xmfhlpy.com
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-- name: 美国(独立思维) (70)
-  type: vmess
-  server: 173.232.182.168
-  port: 11371
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: xmfhlpy.com
-  servername: xmfhlpy.com
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-- name: 美国(独立思维) (71)
-  type: vmess
-  server: 173.232.182.125
-  port: 1270
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: xmfhlpy.com
-  servername: xmfhlpy.com
-  client-fingerprint: chrome
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-- name: 美国(独立思维) (72)
-  type: vless
-  server: 173.232.182.79
-  port: 52014
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: cloudflare.com
-  servername: cloudflare.com
-  client-fingerprint: random
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-- name: 美国(独立思维) (73)
-  type: vmess
-  server: 173.232.182.152
-  port: 1270
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: xmfhlpy.com
-  servername: xmfhlpy.com
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-- name: 美国(独立思维) (74)
-  type: vmess
-  server: 173.232.182.98
-  port: 1270
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: xmfhlpy.com
-  servername: xmfhlpy.com
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-- name: 美国(独立思维) (75)
-  type: vmess
-  server: 173.232.182.150
-  port: 11371
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: xmfhlpy.com
-  servername: xmfhlpy.com
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-- name: 美国(独立思维) (76)
-  type: vmess
-  server: 173.232.182.15
-  port: 11371
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: xmfhlpy.com
-  servername: xmfhlpy.com
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-- name: 美国(独立思维) (77)
-  type: vmess
-  server: 173.232.182.123
-  port: 11371
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: xmfhlpy.com
-  servername: xmfhlpy.com
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-- name: 美国(独立思维) (78)
-  type: vmess
-  server: 173.232.182.42
-  port: 11371
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: xmfhlpy.com
-  servername: xmfhlpy.com
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-- name: 美国(独立思维) (79)
-  type: vless
-  server: 173.232.182.115
-  port: 52014
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: cloudflare.com
-  servername: cloudflare.com
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-- name: 德国(独立思维)
-  type: vless
-  server: 147.90.14.132
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: app-base-njw3ky.pages.dev
-  servername: app-base-njw3ky.pages.dev
-  network: ws
-  ws-opts:
-    path: /ws?ip=147.90.14.132:443
-    headers:
-      Host: app-base-njw3ky.pages.dev
-  alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  uuid: 92e8d9dc-8e3b-4f81-a278-d18c6bf1b962
-- name: 美国(独立思维) (80)
-  type: vmess
-  server: 173.232.182.168
-  port: 11371
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: xmfhlpy.com
-  servername: xmfhlpy.com
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-- name: 美国(独立思维) (81)
-  type: vmess
-  server: 173.232.182.141
-  port: 11371
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: xmfhlpy.com
-  servername: xmfhlpy.com
-  client-fingerprint: chrome
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-- name: 美国(独立思维) (82)
-  type: vless
-  server: 173.232.182.178
-  port: 52014
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: cloudflare.com
-  servername: cloudflare.com
-  client-fingerprint: firefox
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-- name: 美国(独立思维) (83)
-  type: vless
-  server: 173.232.182.142
-  port: 52014
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: cloudflare.com
-  servername: cloudflare.com
-  client-fingerprint: random
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-- name: 美国(独立思维) (84)
-  type: vmess
-  server: 173.232.182.33
-  port: 11371
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: xmfhlpy.com
-  servername: xmfhlpy.com
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-- name: 美国(独立思维) (85)
-  type: vless
-  server: 173.232.182.88
-  port: 52014
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: cloudflare.com
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-- name: 美国(独立思维) (86)
-  type: vmess
-  server: 176.126.194.42
-  port: 11371
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: xmfhlpy.com
-  servername: xmfhlpy.com
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-- name: 美国(独立思维) (87)
-  type: vmess
-  server: 173.232.182.123
-  port: 11371
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: xmfhlpy.com
-  servername: xmfhlpy.com
-  client-fingerprint: chrome
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-- name: 美国(独立思维) (88)
-  type: vmess
-  server: 173.232.182.159
-  port: 11371
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: xmfhlpy.com
-  servername: xmfhlpy.com
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-- name: 墨西哥(独立思维)
-  type: vmess
-  server: 151.242.20.6
-  port: 11371
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: xmfhlpy.com
-  servername: xmfhlpy.com
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-- name: 美国(独立思维) (89)
-  type: vless
-  server: 173.232.182.43
-  port: 52014
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: cloudflare.com
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-- name: 美国(独立思维) (90)
-  type: vmess
-  server: 173.232.182.96
-  port: 11371
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: xmfhlpy.com
-  servername: xmfhlpy.com
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-- name: 美国(独立思维) (91)
-  type: vless
-  server: 173.232.182.70
-  port: 52014
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: cloudflare.com
-  servername: cloudflare.com
-  client-fingerprint: random
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-- name: 美国(独立思维) (92)
-  type: vmess
-  server: 173.232.182.87
-  port: 11371
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: xmfhlpy.com
-  servername: xmfhlpy.com
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-- name: 美国(独立思维) (93)
-  type: vless
-  server: 173.232.182.43
-  port: 52014
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: cloudflare.com
-  servername: cloudflare.com
-  client-fingerprint: random
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-- name: 美国(独立思维) (94)
-  type: vless
-  server: 173.232.182.43
-  port: 52014
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: cloudflare.com
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-- name: 美国(独立思维) (95)
-  type: vmess
-  server: 173.232.182.98
-  port: 1270
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: xmfhlpy.com
-  servername: xmfhlpy.com
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-- name: 美国(独立思维) (96)
-  type: vmess
-  server: 173.232.182.60
-  port: 11371
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: xmfhlpy.com
-  servername: xmfhlpy.com
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-- name: 德国(独立思维) (2)
-  type: vmess
-  server: 151.242.20.6
-  port: 11371
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: xmfhlpy.com
-  servername: xmfhlpy.com
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-- name: 美国(独立思维) (97)
-  type: vmess
-  server: 173.232.182.161
-  port: 1270
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: xmfhlpy.com
-  servername: xmfhlpy.com
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-- name: 美国(独立思维) (98)
-  type: vless
-  server: 173.232.182.34
-  port: 52014
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: cloudflare.com
-  servername: cloudflare.com
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-- name: 美国(独立思维) (99)
-  type: vless
-  server: 173.232.182.16
-  port: 52014
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: cloudflare.com
-  servername: cloudflare.com
-  client-fingerprint: random
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-- name: 美国(独立思维) (100)
-  type: vmess
-  server: 173.232.182.15
-  port: 11371
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: xmfhlpy.com
-  servername: xmfhlpy.com
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-- name: 美国(独立思维) (101)
-  type: vmess
-  server: 173.232.182.168
-  port: 11371
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: xmfhlpy.com
-  servername: xmfhlpy.com
-  client-fingerprint: chrome
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-- name: 美国(独立思维) (102)
-  type: vless
-  server: 173.232.182.178
-  port: 52014
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: cloudflare.com
-  servername: cloudflare.com
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-- name: 美国(独立思维) (103)
-  type: vless
-  server: 173.232.182.34
-  port: 52014
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: cloudflare.com
-  servername: cloudflare.com
-  client-fingerprint: random
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-- name: 美国(独立思维) (104)
-  type: vmess
-  server: 173.232.182.132
-  port: 11371
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: xmfhlpy.com
-  servername: xmfhlpy.com
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-- name: 美国(独立思维) (105)
-  type: vless
-  server: 40.27.216.70
-  port: 52014
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: cloudflare.com
-  servername: cloudflare.com
-  client-fingerprint: random
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-- name: 美国(独立思维) (106)
-  type: vless
-  server: 173.232.182.34
-  port: 52014
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: cloudflare.com
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-- name: 美国(独立思维) (107)
-  type: vless
-  server: 40.27.216.70
-  port: 52014
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: cloudflare.com
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-- name: 美国(独立思维) (108)
-  type: vmess
-  server: 173.232.182.17
-  port: 1270
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: xmfhlpy.com
-  servername: xmfhlpy.com
-  client-fingerprint: chrome
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-- name: 美国(独立思维) (109)
-  type: vless
-  server: 173.232.182.160
-  port: 52014
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: cloudflare.com
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-- name: 美国(独立思维) (110)
-  type: vmess
-  server: 76.9.109.53
-  port: 1270
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: xmfhlpy.com
-  servername: xmfhlpy.com
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-- name: 美国(独立思维) (111)
-  type: vmess
-  server: 173.232.182.177
-  port: 11371
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: xmfhlpy.com
-  servername: xmfhlpy.com
-  client-fingerprint: chrome
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-- name: 美国(独立思维) (112)
-  type: vmess
-  server: 173.232.182.134
-  port: 1270
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: xmfhlpy.com
-  servername: xmfhlpy.com
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-- name: 美国(独立思维) (113)
-  type: vmess
-  server: 173.232.182.116
-  port: 1270
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: xmfhlpy.com
-  servername: xmfhlpy.com
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-- name: 美国(独立思维) (114)
-  type: vmess
-  server: 173.232.182.141
-  port: 11371
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: xmfhlpy.com
-  servername: xmfhlpy.com
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-- name: 美国(独立思维) (115)
-  type: vless
-  server: 173.232.182.115
-  port: 52014
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: cloudflare.com
-  servername: cloudflare.com
-  client-fingerprint: random
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-- name: 美国(独立思维) (116)
-  type: vmess
-  server: 173.232.182.168
-  port: 11371
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: xmfhlpy.com
-  servername: xmfhlpy.com
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-- name: 美国(独立思维) (117)
-  type: vless
-  server: 40.27.216.52
-  port: 52014
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: cloudflare.com
-  servername: cloudflare.com
-  client-fingerprint: random
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-- name: 美国(独立思维) (118)
-  type: vless
-  server: 173.232.182.79
-  port: 52014
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: cloudflare.com
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-- name: 美国(独立思维) (119)
-  type: vmess
-  server: 173.232.182.107
-  port: 1270
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: xmfhlpy.com
-  servername: xmfhlpy.com
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-- name: 美国(独立思维) (120)
-  type: ss
-  server: 76.9.109.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 美国(独立思维) (121)
-  type: vmess
-  server: 76.9.109.78
-  port: 11371
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: xmfhlpy.com
-  servername: xmfhlpy.com
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-- name: 美国(独立思维) (122)
-  type: vmess
-  server: 76.9.109.33
-  port: 11371
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: xmfhlpy.com
-  servername: xmfhlpy.com
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-- name: 美国(独立思维) (123)
-  type: vless
-  server: 76.9.109.34
-  port: 52014
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: cloudflare.com
-  servername: cloudflare.com
-  client-fingerprint: random
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-- name: 美国(独立思维) (124)
-  type: vless
-  server: 76.9.109.61
-  port: 52014
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: cloudflare.com
-  servername: cloudflare.com
-  client-fingerprint: random
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-- name: 美国(独立思维) (125)
-  type: vmess
-  server: 40.27.216.60
-  port: 11371
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: xmfhlpy.com
-  servername: xmfhlpy.com
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-- name: 美国(独立思维) (126)
-  type: vless
-  server: 76.9.109.25
-  port: 52014
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: cloudflare.com
-  servername: cloudflare.com
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-- name: 美国(独立思维) (127)
-  type: vmess
-  server: 76.9.109.78
-  port: 11371
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: xmfhlpy.com
-  servername: xmfhlpy.com
-  alpn:
-  - h2
-  - http/1.1
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-- name: 美国(独立思维) (128)
-  type: vmess
-  server: 76.9.109.60
-  port: 11371
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: xmfhlpy.com
-  servername: xmfhlpy.com
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-- name: 美国(独立思维) (129)
-  type: vmess
-  server: 173.232.182.33
-  port: 11371
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: xmfhlpy.com
-  servername: xmfhlpy.com
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-- name: 美国(独立思维) (130)
-  type: vless
-  server: 173.232.182.115
-  port: 52014
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: cloudflare.com
-  servername: cloudflare.com
-  client-fingerprint: random
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-- name: 美国(独立思维) (131)
-  type: vless
-  server: 173.232.182.79
-  port: 52014
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: cloudflare.com
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-- name: 美国(独立思维) (132)
-  type: vmess
-  server: 173.232.182.6
-  port: 11371
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: xmfhlpy.com
-  servername: xmfhlpy.com
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-- name: 美国(独立思维) (133)
-  type: vless
-  server: 76.9.109.79
-  port: 52014
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: cloudflare.com
-  servername: cloudflare.com
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-- name: 美国(独立思维) (134)
-  type: vless
-  server: 76.9.109.43
-  port: 52014
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: cloudflare.com
-  servername: cloudflare.com
-  client-fingerprint: random
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-- name: 美国(独立思维) (135)
-  type: vmess
-  server: 173.232.182.116
-  port: 1270
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: xmfhlpy.com
-  servername: xmfhlpy.com
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-- name: 美国(独立思维) (136)
-  type: vmess
-  server: 76.9.109.6
-  port: 11371
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: xmfhlpy.com
-  servername: xmfhlpy.com
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-- name: 美国(独立思维) (137)
-  type: vmess
-  server: 173.232.182.26
-  port: 1270
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: xmfhlpy.com
-  servername: xmfhlpy.com
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
 proxy-groups:
 - name: Auto
   type: select
@@ -36802,7 +36782,6 @@ proxy-groups:
   - 美国(独立思维)_46
   - 美国(独立思维)_47
   - 俄罗斯(独立思维)_6
-  - 白俄(独立思维)
   - 美国(独立思维)_49
   - 俄罗斯(独立思维)_7
   - 美国(独立思维)_51
@@ -36867,7 +36846,6 @@ proxy-groups:
   - 美国  YouTube@小青科学网_6
   - 美国  YouTube@小青科学网_32
   - 未知  YouTube@小青科学网_2
-  - 俄罗斯  YouTube@小青科学网
   - 美国  YouTube@小青科学网_29
   - 美国  YouTube@小青科学网_63
   - 美国  YouTube@小青科学网_33
@@ -36997,7 +36975,6 @@ proxy-groups:
   - 英国  YouTube@小青科学网_7
   - 英国  YouTube@小青科学网_8
   - 英国  YouTube@小青科学网_9
-  - 英国  YouTube@小青科学网_11
   - 美国  YouTube@小青科学网_62
   - 美国  YouTube@小青科学网_63
   - 德国  YouTube@小青科学网_1
@@ -37055,6 +37032,7 @@ proxy-groups:
   - 未知  YouTube@小青科学网_20
   - 未知  YouTube@小青科学网_21
   - 未知  YouTube@小青科学网_22
+  - 马来西亚  YouTube@小青科学网_1
   - 德国  YouTube@小青科学网_7
   - 未知  YouTube@小青科学网_25
   - 未知  YouTube@小青科学网_26
@@ -37090,8 +37068,9 @@ proxy-groups:
   - 韩国  YouTube@小青科学网_7
   - 韩国  YouTube@小青科学网_9
   - 韩国  YouTube@小青科学网_10
-  - 韩国  YouTube@小青科学网_11
   - 马来西亚  YouTube@小青科学网_4
+  - 马来西亚  YouTube@小青科学网_6
+  - 马来西亚  YouTube@小青科学网_7
   - 美国  YouTube@小青科学网_57
   - 美国  YouTube@小青科学网_58
   - 美国  YouTube@小青科学网_59
@@ -37101,6 +37080,7 @@ proxy-groups:
   - 美国  YouTube@小青科学网_63
   - 美国  YouTube@小青科学网_65
   - 美国  YouTube@小青科学网_66
+  - 香港  YouTube@小青科学网_7
   - 日本  YouTube@小青科学网_16
   - 日本  YouTube@小青科学网_20
   - 美国  YouTube@小青科学网_73
@@ -37310,6 +37290,7 @@ proxy-groups:
   - 塞浦路斯_xiaozhou168.top_253
   - 保加利亚_xiaozhou168.top_254
   - 塞浦路斯_xiaozhou168.top_256
+  - 马来西亚_xiaozhou168.top_258
   - 德国_xiaozhou168.top_260
   - 爱沙尼亚_xiaozhou168.top_263
   - 阿塞拜疆_xiaozhou168.top_264
@@ -37345,8 +37326,9 @@ proxy-groups:
   - 韩国_xiaozhou168.top_318
   - 韩国_xiaozhou168.top_320
   - 韩国_xiaozhou168.top_321
-  - 韩国_xiaozhou168.top_322
   - 马来西亚_xiaozhou168.top_324
+  - 马来西亚_xiaozhou168.top_326
+  - 马来西亚_xiaozhou168.top_327
   - 美国_xiaozhou168.top_328
   - 美国_xiaozhou168.top_329
   - 美国_xiaozhou168.top_330
@@ -37356,6 +37338,7 @@ proxy-groups:
   - 美国_xiaozhou168.top_334
   - 美国_xiaozhou168.top_336
   - 美国_xiaozhou168.top_337
+  - 香港_xiaozhou168.top_345
   - 日本_xiaozhou168.top_346
   - 日本_xiaozhou168.top_350
   - 美国_xiaozhou168.top_353
@@ -37365,7 +37348,6 @@ proxy-groups:
   - 新加坡_xiaozhou168.top_361
   - 新加坡_xiaozhou168.top_363
   - 新加坡_xiaozhou168.top_364
-  - 新加坡_xiaozhou168.top_366
   - 新加坡_xiaozhou168.top_367
   - 韩国_xiaozhou168.top_373
   - 美国_xiaozhou168.top_374
@@ -37610,6 +37592,88 @@ proxy-groups:
   - 韩国  YouTube@小青科学网_1
   - 美国  YouTube@小青科学网_3
   - 未知  YouTube@小青科学网_41
+  - 巴西01【由零开始优选节点】
+  - 巴西02【由零开始优选节点】
+  - 巴西03【由零开始优选节点】
+  - 巴西04【由零开始优选节点】
+  - 巴西05【由零开始优选节点】
+  - 巴西06【由零开始优选节点】
+  - 巴西07【由零开始优选节点】
+  - 德国01【由零开始优选节点】
+  - 德国02【由零开始优选节点】
+  - 德国03【由零开始优选节点】
+  - 德国04【由零开始优选节点】
+  - 德国05【由零开始优选节点】
+  - 德国06【由零开始优选节点】
+  - 德国07【由零开始优选节点】
+  - 德国08【由零开始优选节点】
+  - 德国09【由零开始优选节点】
+  - 德国10【由零开始优选节点】
+  - 德国11【由零开始优选节点】
+  - 俄罗斯01【由零开始优选节点】
+  - 俄罗斯02【由零开始优选节点】
+  - 俄罗斯03【由零开始优选节点】
+  - 芬兰01【由零开始优选节点】
+  - 芬兰02【由零开始优选节点】
+  - 荷兰01【由零开始优选节点】
+  - 荷兰02【由零开始优选节点】
+  - 荷兰03【由零开始优选节点】
+  - 荷兰04【由零开始优选节点】
+  - 荷兰05【由零开始优选节点】
+  - 荷兰06【由零开始优选节点】
+  - 荷兰07【由零开始优选节点】
+  - 荷兰08【由零开始优选节点】
+  - 荷兰09【由零开始优选节点】
+  - 荷兰10【由零开始优选节点】
+  - 荷兰11【由零开始优选节点】
+  - 美国01【由零开始优选节点】
+  - 美国02【由零开始优选节点】
+  - 美国03【由零开始优选节点】
+  - 美国04【由零开始优选节点】
+  - 美国05【由零开始优选节点】
+  - 美国06【由零开始优选节点】
+  - 美国07【由零开始优选节点】
+  - 美国08【由零开始优选节点】
+  - 美国09【由零开始优选节点】
+  - 美国10【由零开始优选节点】
+  - 美国11【由零开始优选节点】
+  - 美国12【由零开始优选节点】
+  - 美国15【由零开始优选节点】
+  - 美国16【由零开始优选节点】
+  - 美国17【由零开始优选节点】
+  - 美国19【由零开始优选节点】
+  - 美国20【由零开始优选节点】
+  - 美国22【由零开始优选节点】
+  - 美国23【由零开始优选节点】
+  - 美国24【由零开始优选节点】
+  - 美国25【由零开始优选节点】
+  - 美国26【由零开始优选节点】
+  - 美国27【由零开始优选节点】
+  - 美国28【由零开始优选节点】
+  - 美国29【由零开始优选节点】
+  - 美国30【由零开始优选节点】
+  - 美国31【由零开始优选节点】
+  - 美国32【由零开始优选节点】
+  - 美国33【由零开始优选节点】
+  - 美国34【由零开始优选节点】
+  - 美国35【由零开始优选节点】
+  - 美国36【由零开始优选节点】
+  - 美国37【由零开始优选节点】
+  - 美国38【由零开始优选节点】
+  - 美国39【由零开始优选节点】
+  - 美国40【由零开始优选节点】
+  - 美国41【由零开始优选节点】
+  - 美国42【由零开始优选节点】
+  - 瑞士01【由零开始优选节点】
+  - 乌克兰01【由零开始优选节点】
+  - 乌克兰02【由零开始优选节点】
+  - 西班牙01【由零开始优选节点】
+  - 西班牙02【由零开始优选节点】
+  - 西班牙03【由零开始优选节点】
+  - 香港01【由零开始优选节点】
+  - 香港02【由零开始优选节点】
+  - 以色列01【由零开始优选节点】
+  - 英国01【由零开始优选节点】
   - 新加坡(独立思维)
   - 新加坡(独立思维)_1
   - 日本(独立思维)
@@ -37758,6 +37822,7 @@ proxy-groups:
   - xiaozhou168.top_152
   - xiaozhou168.top_153
   - xiaozhou168.top_154
+  - xiaozhou168.top_155
   - xiaozhou168.top_157
   - xiaozhou168.top_159
   - xiaozhou168.top_164
@@ -37823,6 +37888,7 @@ proxy-groups:
   - 未知  YouTube@小青科学网_18
   - 德国  YouTube@小青科学网_4
   - 未知  YouTube@小青科学网_62
+  - 巴西  YouTube@小青科学网
   - 荷兰  YouTube@小青科学网_5
   - 法国  YouTube@小青科学网_1
   - 荷兰  YouTube@小青科学网_8
@@ -37905,6 +37971,7 @@ proxy-groups:
   - 美国(独立思维) (68)
   - 美国(独立思维) (69)
   - 加拿大(独立思维) (3)
+  - 美国(独立思维) (70)
   - 荷兰(独立思维) (12)
   - 加拿大(独立思维) (4)
   - 德国(独立思维) (8)
@@ -37959,6 +38026,7 @@ proxy-groups:
   - 香港(独立思维)
   - 新加坡(独立思维)
   - 美国(独立思维)
+  - 英国(独立思维)
   - 美国(独立思维) (2)
   - 日本(独立思维) (2)
   - 德国(独立思维)
@@ -38657,7 +38725,6 @@ proxy-groups:
   - 美国(独立思维) (47)
   - 荷兰(独立思维) (5)
   - 美国(独立思维) (48)
-  - 美国(独立思维) (49)
   - 美国(独立思维) (50)
   - 美国(独立思维) (51)
   - 美国(独立思维) (52)
@@ -38674,7 +38741,6 @@ proxy-groups:
   - YouTube顺丰资源 Nofound_6
   - YouTube顺丰资源 新西兰_8
   - YouTube顺丰资源 新西兰_9
-  - YouTube顺丰资源 英国_10
   - YouTube顺丰资源 新西兰_13
   - YouTube顺丰资源 新西兰_14
   - YouTube顺丰资源 新西兰_15
@@ -38691,7 +38757,6 @@ proxy-groups:
   - YouTube顺丰资源 爱尔兰_37
   - YouTube顺丰资源 西班牙_40
   - YouTube顺丰资源 西班牙_43
-  - YouTube顺丰资源 爱尔兰_45
   - YouTube顺丰资源 美国_46
   - YouTube顺丰资源 美国_47
   - YouTube顺丰资源 美国_48
@@ -38836,8 +38901,6 @@ proxy-groups:
   - YouTube顺丰资源 新西兰_35
   - YouTube顺丰资源 新西兰_37
   - YouTube顺丰资源 新西兰_39
-  - YouTube顺丰资源 爱尔兰_40
-  - YouTube顺丰资源 爱尔兰_41
   - YouTube顺丰资源 美国_47
   - YouTube顺丰资源 美国_48
   - YouTube顺丰资源 美国_50
@@ -38932,9 +38995,6 @@ proxy-groups:
   - 美国  YouTube@小青科学网_28
   - 美国  YouTube@小青科学网_10
   - 意大利  YouTube@小青科学网_3
-  - 爱尔兰  YouTube@小青科学网_1
-  - 爱尔兰  YouTube@小青科学网_3
-  - 美国  YouTube@小青科学网_62
   - 美国  YouTube@小青科学网_17
   - 美国  YouTube@小青科学网_14
   - 美国  YouTube@小青科学网_9
@@ -38980,6 +39040,7 @@ proxy-groups:
   - YouTube顺丰资源 新西兰_14
   - YouTube顺丰资源 新西兰_15
   - YouTube顺丰资源 意大利_16
+  - YouTube顺丰资源 俄罗斯_17
   - YouTube顺丰资源 西班牙_19
   - YouTube顺丰资源 新西兰_20
   - YouTube顺丰资源 美国_21
@@ -39172,6 +39233,7 @@ proxy-groups:
   - 美国  YouTube@小青科学网_109
   - 美国  YouTube@小青科学网_49
   - 美国  YouTube@小青科学网_17
+  - 俄罗斯  YouTube@小青科学网_2
   - 香港  YouTube@小青科学网_1
   - 美国  YouTube@小青科学网_63
   - 俄罗斯  YouTube@小青科学网_12
@@ -39207,6 +39269,7 @@ proxy-groups:
   - 美国  YouTube@小青科学网_99
   - 美国  YouTube@小青科学网_406
   - 俄罗斯  YouTube@小青科学网_7
+  - 俄罗斯  YouTube@小青科学网
   - 美国  YouTube@小青科学网_106
   - 美国  YouTube@小青科学网_80
   - 美国  YouTube@小青科学网_22
@@ -39402,6 +39465,7 @@ proxy-groups:
   - YouTube顺丰资源 瑞士_3
   - YouTube顺丰资源 美国_4
   - YouTube顺丰资源 美国_5
+  - YouTube顺丰资源 西班牙_6
   - YouTube顺丰资源 新西兰_10
   - YouTube顺丰资源 美国_11
   - YouTube顺丰资源 瑞士_14
@@ -39666,84 +39730,5 @@ proxy-groups:
   - 美国(独立思维) (62)
   - 美国(独立思维) (63)
   - 美国(独立思维) (64)
-  - 美国(独立思维) (65)
-  - 美国(独立思维) (66)
-  - 美国(独立思维) (67)
-  - 美国(独立思维) (68)
-  - 新加坡(独立思维)
-  - 新加坡(独立思维) (2)
-  - 新加坡(独立思维) (3)
-  - 美国(独立思维) (69)
-  - 美国(独立思维) (70)
-  - 美国(独立思维) (71)
-  - 美国(独立思维) (72)
-  - 美国(独立思维) (73)
-  - 美国(独立思维) (74)
-  - 美国(独立思维) (75)
-  - 美国(独立思维) (76)
-  - 美国(独立思维) (77)
-  - 美国(独立思维) (78)
-  - 美国(独立思维) (79)
-  - 德国(独立思维)
-  - 美国(独立思维) (80)
-  - 美国(独立思维) (81)
-  - 美国(独立思维) (82)
-  - 美国(独立思维) (83)
-  - 美国(独立思维) (84)
-  - 美国(独立思维) (85)
-  - 美国(独立思维) (86)
-  - 美国(独立思维) (87)
-  - 美国(独立思维) (88)
-  - 墨西哥(独立思维)
-  - 美国(独立思维) (89)
-  - 美国(独立思维) (90)
-  - 美国(独立思维) (91)
-  - 美国(独立思维) (92)
-  - 美国(独立思维) (93)
-  - 美国(独立思维) (94)
-  - 美国(独立思维) (95)
-  - 美国(独立思维) (96)
-  - 德国(独立思维) (2)
-  - 美国(独立思维) (97)
-  - 美国(独立思维) (98)
-  - 美国(独立思维) (99)
-  - 美国(独立思维) (100)
-  - 美国(独立思维) (101)
-  - 美国(独立思维) (102)
-  - 美国(独立思维) (103)
-  - 美国(独立思维) (104)
-  - 美国(独立思维) (105)
-  - 美国(独立思维) (106)
-  - 美国(独立思维) (107)
-  - 美国(独立思维) (108)
-  - 美国(独立思维) (109)
-  - 美国(独立思维) (110)
-  - 美国(独立思维) (111)
-  - 美国(独立思维) (112)
-  - 美国(独立思维) (113)
-  - 美国(独立思维) (114)
-  - 美国(独立思维) (115)
-  - 美国(独立思维) (116)
-  - 美国(独立思维) (117)
-  - 美国(独立思维) (118)
-  - 美国(独立思维) (119)
-  - 美国(独立思维) (120)
-  - 美国(独立思维) (121)
-  - 美国(独立思维) (122)
-  - 美国(独立思维) (123)
-  - 美国(独立思维) (124)
-  - 美国(独立思维) (125)
-  - 美国(独立思维) (126)
-  - 美国(独立思维) (127)
-  - 美国(独立思维) (128)
-  - 美国(独立思维) (129)
-  - 美国(独立思维) (130)
-  - 美国(独立思维) (131)
-  - 美国(独立思维) (132)
-  - 美国(独立思维) (133)
-  - 美国(独立思维) (134)
-  - 美国(独立思维) (135)
-  - 美国(独立思维) (136)
-  - 美国(独立思维) (137)
 rules:
 - MATCH,Auto
