@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-29T03:48:36Z",
+  "updated_at": "2026-12-29T13:06:10Z",
   "total_sources": 77,
-  "success_count": 36,
+  "success_count": 34,
   "empty_count": 10,
-  "error_count": 31,
+  "error_count": 33,
   "filtered_count": 0,
   "items": [
     {
@@ -223,8 +223,8 @@
     },
     {
       "url": "https://drive.google.com/uc?export=download&id=17cPtj3M04HjBfTXl_a0s4HwFaN9AYPIS",
-      "status": "ok",
-      "count": 195
+      "status": "error",
+      "count": 0
     },
     {
       "url": "https://gist.githubusercontent.com/meitan16/8a442e6c81f9d5a5519764ca0c8becfb/raw/88e11a86a01ea90939910ab30992b8dbfec5b2e0/nodes.yaml",
@@ -243,8 +243,8 @@
     },
     {
       "url": "https://drive.google.com/uc?export=download&id=1PRzEgOwzvrreqVMdsAw41r7zkwOebv_z",
-      "status": "ok",
-      "count": 193
+      "status": "error",
+      "count": 0
     },
     {
       "url": "https://gist.githubusercontent.com/meitan16/2e1c7a741ee51182995fdd5e9144b740/raw/e5573b328a7968ea6ee385119d1958a7182b828b/nodes.yaml",
