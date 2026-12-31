@@ -3772,17 +3772,17 @@ proxies:
     headers:
       Host: 17922408595662.206353.xyz
   password: 25aeb778-0973-4d82-9f23-1b4084e27da8
-- name: 英国  YouTube@小青科学网_11
+- name: 英国  YouTube@小青科学网_9
   type: trojan
   server: bestcdn3.868863.xyz
   port: 2053
   skip-cert-verify: true
   udp: true
-  sni: 17922408593651.168381.xyz
+  sni: 17922408593835.206355.xyz
   ws-opts:
-    path: /tianboephth
+    path: /videomuaawe
     headers:
-      Host: 17922408591421.168381.xyz
+      Host: 17922408591353.206355.xyz
   password: 25aeb778-0973-4d82-9f23-1b4084e27da8
 - name: 美国  YouTube@小青科学网_62
   type: vless
@@ -5933,21 +5933,6 @@ proxies:
   network: ws
   ws-opts:
     path: /
-    headers:
-      Host: snip.edgeoneai.cc.cd
-  client-fingerprint: chrome
-  uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
-- name: 未知  YouTube@小青科学网_48
-  type: vless
-  server: 123.111.169.70
-  port: 443
-  tls: true
-  skip-cert-verify: true
-  udp: true
-  servername: snip.edgeoneai.cc.cd
-  network: ws
-  ws-opts:
-    path: /fp=chrome
     headers:
       Host: snip.edgeoneai.cc.cd
   client-fingerprint: chrome
@@ -19098,16 +19083,6 @@ proxies:
   client-fingerprint: chrome
   uuid: db80088c-32a1-4cb8-a907-0f3cb7844152
   flow: xtls-rprx-vision
-- name: 未知  YouTube@小青科学网_5
-  type: trojan
-  server: sclass-00.catcat321.com
-  port: 20123
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: hk.catxstar.com
-  servername: hk.catxstar.com
-  password: d9064589-74af-432a-9390-5d8a9da281bf
 - name: 日本  YouTube@小青科学网
   type: vless
   server: 52.195.211.175
@@ -19642,18 +19617,6 @@ proxies:
       Host: v6-95o.pages.dev
   client-fingerprint: chrome
   uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
-- name: 美国(独立思维) (14)
-  type: vless
-  server: 45.88.176.223
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: m.yourvibe.my
-  servername: m.yourvibe.my
-  network: xhttp
-  client-fingerprint: firefox
-  uuid: d73e3cdc-a80b-4e73-a11b-cc467d7a84f8
 - name: 加拿大(独立思维) (2)
   type: vless
   server: 172.64.149.88
@@ -21003,13 +20966,6 @@ proxies:
     path: /
   client-fingerprint: chrome
   uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-- name: 德国(独立思维) (3)
-  type: ss
-  server: 47.254.167.157
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
 - name: 美国(独立思维) (14)
   type: vless
   server: 8.35.211.73
@@ -21892,36 +21848,6 @@ proxies:
       Host: mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV
   client-fingerprint: chrome
   uuid: 4d945644-69ab-47e0-98b3-d43a6313135d
-- name: 俄罗斯(独立思维) (3)
-  type: vless
-  server: bookend.filnex.baby
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: ferncrest.gerqix.online
-  servername: ferncrest.gerqix.online
-  network: ws
-  ws-opts:
-    path: /api/de1/stream
-    headers:
-      Host: bookend.filnex.baby
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-- name: 俄罗斯(独立思维) (4)
-  type: vless
-  server: harbor.gerqix.online
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: moorhen.gerqix.online
-  servername: moorhen.gerqix.online
-  network: ws
-  ws-opts:
-    path: /api/de1/stream
-    headers:
-      Host: harbor.gerqix.online
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
 - name: 美国(独立思维) (22)
   type: vless
   server: xray-dmr3b3hy-calm-maple-7.cloady.io
@@ -21935,22 +21861,6 @@ proxies:
   ws-opts:
     path: /0175469f14317d82
   uuid: 06a5afa1-2bbc-a5d1-1770-becd1089c636
-- name: 俄罗斯(独立思维) (7)
-  type: vless
-  server: mintleaf.moltex.click
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: mintleaf.moltex.click
-  servername: mintleaf.moltex.click
-  network: ws
-  ws-opts:
-    path: /api/de4/stream
-  alpn:
-  - http/1.1
-  client-fingerprint: firefox
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
 - name: 美国(独立思维) (23)
   type: vless
   server: xray-dmr3b3hy-calm-maple-7.cloady.io
@@ -21979,24 +21889,6 @@ proxies:
     path: /0175469f14317d82
   client-fingerprint: chrome
   uuid: 06a5afa1-2bbc-a5d1-1770-becd1089c636
-- name: 俄罗斯(独立思维) (9)
-  type: vless
-  server: 72.56.1.44
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: larchbank.elvano.website
-  servername: larchbank.elvano.website
-  network: ws
-  ws-opts:
-    path: /api/de2/stream
-    headers:
-      Host: woodgrain.filnex.baby
-  alpn:
-  - http/1.1
-  client-fingerprint: firefox
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
 - name: 美国(独立思维) (25)
   type: vless
   server: xray-ikmqcro3-rapid-river-6.cloady.io
@@ -22010,42 +21902,6 @@ proxies:
   ws-opts:
     path: /c54a815e676d9acc
   uuid: 213224a4-6cd1-b7f4-8bbc-4f50e5ed847b
-- name: 俄罗斯(独立思维) (10)
-  type: vless
-  server: harbor.gerqix.online
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: moorhen.gerqix.online
-  servername: moorhen.gerqix.online
-  network: ws
-  ws-opts:
-    path: /api/de1/stream
-    headers:
-      Host: harbor.gerqix.online
-  alpn:
-  - http/1.1
-  client-fingerprint: firefox
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-- name: 俄罗斯(独立思维) (11)
-  type: vless
-  server: woodgrain.filnex.baby
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: larchbank.elvano.website
-  servername: larchbank.elvano.website
-  network: ws
-  ws-opts:
-    path: /api/de2/stream
-    headers:
-      Host: woodgrain.filnex.baby
-  alpn:
-  - http/1.1
-  client-fingerprint: firefox
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
 - name: 美国(独立思维) (26)
   type: vless
   server: 45.131.184.173
@@ -22125,24 +21981,6 @@ proxies:
   client-fingerprint: firefox
   uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
   flow: xtls-rprx-vision
-- name: 俄罗斯(独立思维) (12)
-  type: vless
-  server: sienna.merlano.monster
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: sienna.merlano.monster
-  servername: sienna.merlano.monster
-  network: ws
-  ws-opts:
-    path: /api/de4/stream
-    headers:
-      Host: sienna.merlano.monster
-  alpn:
-  - http/1.1
-  client-fingerprint: firefox
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
 - name: 美国(独立思维) (32)
   type: vless
   server: 196.198.111.166
@@ -22155,39 +21993,6 @@ proxies:
   client-fingerprint: chrome
   uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
   flow: xtls-rprx-vision
-- name: 俄罗斯(独立思维) (14)
-  type: vless
-  server: mintleaf.moltex.click
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: mintleaf.moltex.click
-  servername: mintleaf.moltex.click
-  network: ws
-  ws-opts:
-    path: /api/de4/stream
-    headers:
-      Host: mintleaf.moltex.click
-  alpn:
-  - http/1.1
-  client-fingerprint: firefox
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-- name: 俄罗斯(独立思维) (15)
-  type: vless
-  server: woodgrain.filnex.baby
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: larchbank.elvano.website
-  servername: larchbank.elvano.website
-  network: ws
-  ws-opts:
-    path: /api/de2/stream
-    headers:
-      Host: woodgrain.filnex.baby
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
 - name: 美国(独立思维) (33)
   type: vless
   server: 196.198.111.166
@@ -22257,24 +22062,6 @@ proxies:
   - h2
   uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
   flow: xtls-rprx-vision
-- name: 俄罗斯(独立思维) (17)
-  type: vless
-  server: bookend.filnex.baby
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: ferncrest.gerqix.online
-  servername: ferncrest.gerqix.online
-  network: ws
-  ws-opts:
-    path: /api/de1/stream
-    headers:
-      Host: bookend.filnex.baby
-  alpn:
-  - http/1.1
-  client-fingerprint: firefox
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
 - name: 美国(独立思维) (38)
   type: vless
   server: 196.198.111.173
@@ -22299,24 +22086,6 @@ proxies:
   client-fingerprint: firefox
   uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
   flow: xtls-rprx-vision
-- name: 俄罗斯(独立思维) (18)
-  type: vless
-  server: 72.56.238.135
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: ferncrest.gerqix.online
-  servername: ferncrest.gerqix.online
-  network: ws
-  ws-opts:
-    path: /api/de1/stream
-    headers:
-      Host: bookend.filnex.baby
-  alpn:
-  - http/1.1
-  client-fingerprint: firefox
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
 - name: 美国(独立思维) (39)
   type: vless
   server: 217.60.57.76
@@ -22328,21 +22097,6 @@ proxies:
   servername: glyphs.larchstatic.com
   uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
   flow: xtls-rprx-vision
-- name: 俄罗斯(独立思维) (19)
-  type: vless
-  server: sienna.merlano.monster
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: sienna.merlano.monster
-  servername: sienna.merlano.monster
-  network: ws
-  ws-opts:
-    path: /api/de4/stream
-    headers:
-      Host: sienna.merlano.monster
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
 - name: 美国(独立思维) (40)
   type: vless
   server: 196.198.111.173
@@ -22524,6 +22278,18 @@ proxies:
   servername: sladovna.russianpiwo.fun
   client-fingerprint: chrome
   uuid: a7595994-695d-484e-bfcb-e9fbb73cfa39
+  flow: xtls-rprx-vision
+- name: 美国(独立思维) (49)
+  type: vless
+  server: 83.141.73.90
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: e293c7t.us6.h1clayd.click
+  servername: e293c7t.us6.h1clayd.click
+  client-fingerprint: firefox
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
   flow: xtls-rprx-vision
 - name: 美国(独立思维) (50)
   type: vless
@@ -22786,19 +22552,6 @@ proxies:
     headers:
       host: 104.16.148.244
   uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
-- name: YouTube顺丰资源 美国_28
-  type: vless
-  server: bookend.filnex.baby
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  servername: ferncrest.gerqix.online
-  network: ws
-  ws-opts:
-    path: /api/de1/stream
-    headers:
-      host: bookend.filnex.baby
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
 - name: YouTube顺丰资源 伊朗_29
   type: vless
   server: 217.60.57.76
@@ -22843,6 +22596,15 @@ proxies:
   servername: sladovna.russianpiwo.fun
   network: tcp
   uuid: a7595994-695d-484e-bfcb-e9fbb73cfa39
+- name: YouTube顺丰资源 爱尔兰_45
+  type: vless
+  server: 83.141.73.90
+  port: 443
+  tls: false
+  skip-cert-verify: false
+  servername: e293c7t.us6.h1clayd.click
+  network: tcp
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
 - name: YouTube顺丰资源 美国_46
   type: vless
   server: 153.56.231.73
@@ -22870,15 +22632,6 @@ proxies:
   servername: fc82dfx.nl8.h1clayd.click
   network: xhttp
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-- name: YouTube顺丰资源 俄罗斯_49
-  type: vless
-  server: 195.58.46.231
-  port: 443
-  tls: false
-  skip-cert-verify: false
-  servername: node43.lmdscdn.ru
-  network: grpc
-  uuid: bbb945a6-7d16-4099-b802-d3a7ccebd3ca
 - name: YouTube顺丰资源 美国_51
   type: vless
   server: dd.044444444.xyz
@@ -22915,15 +22668,6 @@ proxies:
   servername: ee.oooo-2.ccwu.cc
   network: xhttp
   uuid: ec7b8366-7003-4363-802a-9a08494ffc40
-- name: YouTube顺丰资源 美国_55
-  type: vless
-  server: cobblestone.merlano.monster
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  servername: cobblestone.merlano.monster
-  network: grpc
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
 - name: YouTube顺丰资源 美国_56
   type: vless
   server: ffffff.02o.ccwu.cc
@@ -23293,13 +23037,6 @@ proxies:
   servername: bbbbbbbb.1x7.ccwu.cc
   network: xhttp
   uuid: ec7b8366-7003-4363-802a-9a08494ffc40
-- name: YouTube顺丰资源 德国_111
-  type: ss
-  server: 47.254.167.157
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
 - name: YouTube顺丰资源 美国_112
   type: vless
   server: fffffffff.02o.ccwu.cc
@@ -23412,28 +23149,6 @@ proxies:
   servername: eeeeeeee.oooo-2.ccwu.cc
   network: xhttp
   uuid: ec7b8366-7003-4363-802a-9a08494ffc40
-- name: YouTube顺丰资源 美国_129
-  type: vmess
-  server: 38.55.96.246
-  port: 2082
-  tls: false
-  network: ws
-  ws-opts:
-    path: /vmess
-    headers:
-      host: 38.55.96.246
-  uuid: e8d0f1ad-1b9c-4d92-a334-449dc4c38ff8
-  alterId: 0
-  cipher: auto
-- name: YouTube顺丰资源 俄罗斯_131
-  type: vless
-  server: 195.58.46.231
-  port: 443
-  tls: false
-  skip-cert-verify: false
-  servername: node43.lmdscdn.ru
-  network: grpc
-  uuid: bbb945a6-7d16-4099-b802-d3a7ccebd3ca
 - name: YouTube顺丰资源 新西兰_132
   type: ss
   server: 202.50.253.72
@@ -23466,19 +23181,6 @@ proxies:
   servername: www.apple.com
   network: tcp
   uuid: aceaa0fe-1328-408a-9ad9-b37b7ff8cb4e
-- name: YouTube顺丰资源 美国_145
-  type: vless
-  server: mintleaf.moltex.click
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  servername: mintleaf.moltex.click
-  network: ws
-  ws-opts:
-    path: /api/de4/stream
-    headers:
-      host: mintleaf.moltex.click
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
 - name: YouTube顺丰资源 巴西_146
   type: vless
   server: 186.246.8.13
@@ -23695,19 +23397,6 @@ proxies:
   servername: aaaaa.02o.ccwu.cc
   network: xhttp
   uuid: ec7b8366-7003-4363-802a-9a08494ffc40
-- name: YouTube顺丰资源 美国_173
-  type: vless
-  server: mintleaf.moltex.click
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  servername: mintleaf.moltex.click
-  network: ws
-  ws-opts:
-    path: /api/de4/stream
-    headers:
-      host: mintleaf.moltex.click
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
 - name: YouTube顺丰资源 美国_174
   type: vless
   server: wwwwwwww.000000500.xyz
@@ -24211,6 +23900,24 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: YouTube顺丰资源 爱尔兰_40
+  type: vless
+  server: 83.141.73.90
+  port: 443
+  tls: false
+  skip-cert-verify: false
+  servername: e293c7t.us6.h1clayd.click
+  network: tcp
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+- name: YouTube顺丰资源 爱尔兰_41
+  type: vless
+  server: 83.141.73.90
+  port: 443
+  tls: false
+  skip-cert-verify: false
+  servername: e293c7t.us6.h1clayd.click
+  network: tcp
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
 - name: YouTube顺丰资源 美国_47
   type: vless
   server: 104.21.16.18
@@ -25297,6 +25004,42 @@ proxies:
   client-fingerprint: chrome
   uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
   flow: xtls-rprx-vision
+- name: 爱尔兰  YouTube@小青科学网_1
+  type: vless
+  server: 83.141.73.90
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: e293c7t.us6.h1clayd.click
+  servername: e293c7t.us6.h1clayd.click
+  client-fingerprint: firefox
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  flow: xtls-rprx-vision
+- name: 爱尔兰  YouTube@小青科学网_3
+  type: vless
+  server: 83.141.73.90
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: e293c7t.us6.h1clayd.click
+  servername: e293c7t.us6.h1clayd.click
+  client-fingerprint: firefox
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  flow: xtls-rprx-vision
+- name: 美国  YouTube@小青科学网_62
+  type: vless
+  server: 83.141.73.90
+  port: 443
+  tls: true
+  skip-cert-verify: false
+  udp: true
+  sni: e293c7t.us6.h1clayd.click
+  servername: e293c7t.us6.h1clayd.click
+  client-fingerprint: firefox
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  flow: xtls-rprx-vision
 - name: 美国  YouTube@小青科学网_9
   type: vless
   server: 153.56.231.163
@@ -25614,18 +25357,6 @@ proxies:
   ws-opts:
     path: /c54a815e676d9acc
   uuid: 213224a4-6cd1-b7f4-8bbc-4f50e5ed847b
-- name: 香港  YouTube@小青科学网_7
-  type: vless
-  server: 191.223.39.92
-  port: 443
-  tls: true
-  skip-cert-verify: false
-  udp: true
-  sni: www.17173.com
-  servername: www.17173.com
-  client-fingerprint: chrome
-  uuid: 99cb1fd5-00ab-4dec-8d86-930b9a243268
-  flow: xtls-rprx-vision
 - name: YouTube顺丰资源 德国_2
   type: vless
   server: 212.17.225.65
@@ -27486,16 +27217,6 @@ proxies:
   alpn:
   - h3
   uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
-- name: 美国  YouTube@小青科学网_17
-  type: vless
-  server: 72.56.53.26
-  port: 443
-  tls: true
-  udp: true
-  servername: status74.killershop.shop
-  client-fingerprint: firefox
-  uuid: 1b7f90cf-1fb9-4457-892a-a4c4eef01a9b
-  flow: xtls-rprx-vision
 - name: 俄罗斯  YouTube@小青科学网_2
   type: vless
   server: ru-nltw1.wemakecode.ru
@@ -28545,16 +28266,6 @@ proxies:
   alpn:
   - h3
   uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
-- name: 美国  YouTube@小青科学网_272
-  type: vless
-  server: 104.192.82.52
-  port: 443
-  tls: true
-  udp: true
-  servername: www.17173.com
-  client-fingerprint: chrome
-  uuid: 5053de67-cadf-477a-b959-ea6c85adc47a
-  flow: xtls-rprx-vision
 - name: 美国  YouTube@小青科学网_429
   type: vless
   server: d7.fu-2.ccwu.cc
@@ -34978,16 +34689,6 @@ proxies:
   client-fingerprint: edge
   uuid: 5cddd303-5908-4838-b90f-edc5044ff969
   flow: xtls-rprx-vision
-- name: 瑞典  YouTube@小青科学网
-  type: vless
-  server: 144.31.179.135
-  port: 2053
-  tls: true
-  udp: true
-  servername: www.samsung.com
-  client-fingerprint: chrome
-  uuid: 3be8be9d-5afc-481b-966f-ab683914ce59
-  flow: xtls-rprx-vision
 - name: 美国  YouTube@小青科学网_19
   type: vless
   server: 164.5.225.125
@@ -36771,6 +36472,159 @@ proxies:
   servername: cloudflare.com
   network: tcp
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: YouTube顺丰资源 美国_167
+  type: vless
+  server: 40.27.216.52
+  port: 52014
+  tls: false
+  skip-cert-verify: false
+  servername: cloudflare.com
+  network: tcp
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: YouTube顺丰资源 美国_168
+  type: vmess
+  server: 40.27.216.53
+  port: 1270
+  tls: true
+  skip-cert-verify: false
+  servername: xmfhlpy.com
+  network: tcp
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+- name: YouTube顺丰资源 乌克兰_169
+  type: ss
+  server: 178.93.231.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: YouTube顺丰资源 美国_170
+  type: ss
+  server: 64.204.147.117
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: YouTube顺丰资源 西班牙_171
+  type: ss
+  server: 93.177.115.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: YouTube顺丰资源 美国_172
+  type: ss
+  server: 40.27.216.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: YouTube顺丰资源 美国_173
+  type: ss
+  server: 40.27.216.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: YouTube顺丰资源 西班牙_174
+  type: ss
+  server: 93.177.115.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: YouTube顺丰资源 新西兰_175
+  type: ss
+  server: 202.50.253.27
+  port: 2999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: YouTube顺丰资源 西班牙_176
+  type: ss
+  server: 93.177.115.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: YouTube顺丰资源 西班牙_177
+  type: ss
+  server: 93.177.115.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: YouTube顺丰资源 西班牙_178
+  type: ss
+  server: 93.177.115.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: YouTube顺丰资源 英国_179
+  type: ss
+  server: 62.169.132.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: YouTube顺丰资源 美国_180
+  type: ss
+  server: 64.204.147.225
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: YouTube顺丰资源 美国_181
+  type: ss
+  server: 64.204.147.153
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: YouTube顺丰资源 丹麦_182
+  type: ss
+  server: 158.173.6.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: YouTube顺丰资源 西班牙_183
+  type: ss
+  server: 93.177.115.99
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: YouTube顺丰资源 丹麦_184
+  type: ss
+  server: 158.173.6.209
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: YouTube顺丰资源 西班牙_185
+  type: ss
+  server: 93.177.115.90
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: YouTube顺丰资源 美国_186
+  type: ss
+  server: 40.27.216.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: YouTube顺丰资源 乌克兰_187
+  type: ss
+  server: 178.93.212.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: Auto
   type: select
@@ -37017,7 +36871,7 @@ proxy-groups:
   - 加拿大  YouTube@小青科学网_41
   - 英国  YouTube@小青科学网_7
   - 英国  YouTube@小青科学网_8
-  - 英国  YouTube@小青科学网_11
+  - 英国  YouTube@小青科学网_9
   - 美国  YouTube@小青科学网_62
   - 美国  YouTube@小青科学网_63
   - 德国  YouTube@小青科学网_1
@@ -37166,7 +37020,6 @@ proxy-groups:
   - 美国  YouTube@小青科学网_99
   - 未知  YouTube@小青科学网_44
   - 未知  YouTube@小青科学网_47
-  - 未知  YouTube@小青科学网_48
   - 未知  YouTube@小青科学网_52
   - 未知  YouTube@小青科学网_55
   - 未知  YouTube@小青科学网_56
@@ -38135,7 +37988,6 @@ proxy-groups:
   - 芬兰  YouTube@小青科学网
   - 加拿大  YouTube@小青科学网_1
   - 波兰  YouTube@小青科学网
-  - 未知  YouTube@小青科学网_5
   - 日本  YouTube@小青科学网
   - 美国  YouTube@小青科学网_41
   - 美国  YouTube@小青科学网_43
@@ -38179,7 +38031,6 @@ proxy-groups:
   - 土耳其(独立思维)
   - 美国(独立思维) (13)
   - 加拿大(独立思维)
-  - 美国(独立思维) (14)
   - 加拿大(独立思维) (2)
   - 加拿大(独立思维) (3)
   - 俄罗斯(独立思维)
@@ -38284,7 +38135,6 @@ proxy-groups:
   - 加拿大(独立思维) (2)
   - 美国(独立思维) (12)
   - 美国(独立思维) (13)
-  - 德国(独立思维) (3)
   - 美国(独立思维) (14)
   - 加拿大(独立思维) (3)
   - 美国(独立思维) (15)
@@ -38358,37 +38208,25 @@ proxy-groups:
   - 新加坡(独立思维) (2)
   - 美国(独立思维) (17)
   - 新加坡(独立思维) (3)
-  - 俄罗斯(独立思维) (3)
-  - 俄罗斯(独立思维) (4)
   - 美国(独立思维) (22)
-  - 俄罗斯(独立思维) (7)
   - 美国(独立思维) (23)
   - 美国(独立思维) (24)
-  - 俄罗斯(独立思维) (9)
   - 美国(独立思维) (25)
-  - 俄罗斯(独立思维) (10)
-  - 俄罗斯(独立思维) (11)
   - 美国(独立思维) (26)
   - 印度(独立思维)
   - 荷兰(独立思维) (2)
   - 美国(独立思维) (29)
   - 美国(独立思维) (30)
   - 美国(独立思维) (31)
-  - 俄罗斯(独立思维) (12)
   - 美国(独立思维) (32)
-  - 俄罗斯(独立思维) (14)
-  - 俄罗斯(独立思维) (15)
   - 美国(独立思维) (33)
   - 美国(独立思维) (34)
   - 美国(独立思维) (35)
   - 美国(独立思维) (36)
   - 美国(独立思维) (37)
-  - 俄罗斯(独立思维) (17)
   - 美国(独立思维) (38)
   - 德国(独立思维) (6)
-  - 俄罗斯(独立思维) (18)
   - 美国(独立思维) (39)
-  - 俄罗斯(独立思维) (19)
   - 美国(独立思维) (40)
   - 美国(独立思维) (41)
   - 美国(独立思维) (42)
@@ -38402,6 +38240,7 @@ proxy-groups:
   - 美国(独立思维) (47)
   - 荷兰(独立思维) (5)
   - 美国(独立思维) (48)
+  - 美国(独立思维) (49)
   - 美国(独立思维) (50)
   - 美国(独立思维) (51)
   - 美国(独立思维) (52)
@@ -38425,21 +38264,19 @@ proxy-groups:
   - YouTube顺丰资源 美国_23
   - YouTube顺丰资源 新西兰_24
   - YouTube顺丰资源 美国_25
-  - YouTube顺丰资源 美国_28
   - YouTube顺丰资源 伊朗_29
   - YouTube顺丰资源 伊朗_31
   - YouTube顺丰资源 巴西_32
   - YouTube顺丰资源 俄罗斯_36
   - YouTube顺丰资源 爱尔兰_37
+  - YouTube顺丰资源 爱尔兰_45
   - YouTube顺丰资源 美国_46
   - YouTube顺丰资源 美国_47
   - YouTube顺丰资源 美国_48
-  - YouTube顺丰资源 俄罗斯_49
   - YouTube顺丰资源 美国_51
   - YouTube顺丰资源 美国_52
   - YouTube顺丰资源 美国_53
   - YouTube顺丰资源 美国_54
-  - YouTube顺丰资源 美国_55
   - YouTube顺丰资源 美国_56
   - YouTube顺丰资源 美国_57
   - YouTube顺丰资源 美国_58
@@ -38481,7 +38318,6 @@ proxy-groups:
   - YouTube顺丰资源 美国_107
   - YouTube顺丰资源 美国_108
   - YouTube顺丰资源 美国_109
-  - YouTube顺丰资源 德国_111
   - YouTube顺丰资源 美国_112
   - YouTube顺丰资源 美国_113
   - YouTube顺丰资源 美国_115
@@ -38494,13 +38330,10 @@ proxy-groups:
   - YouTube顺丰资源 美国_123
   - YouTube顺丰资源 美国_125
   - YouTube顺丰资源 美国_128
-  - YouTube顺丰资源 美国_129
-  - YouTube顺丰资源 俄罗斯_131
   - YouTube顺丰资源 新西兰_132
   - YouTube顺丰资源 新西兰_135
   - YouTube顺丰资源 美国_136
   - YouTube顺丰资源 美国_140
-  - YouTube顺丰资源 美国_145
   - YouTube顺丰资源 巴西_146
   - YouTube顺丰资源 美国_149
   - YouTube顺丰资源 美国_150
@@ -38525,7 +38358,6 @@ proxy-groups:
   - YouTube顺丰资源 美国_170
   - YouTube顺丰资源 美国_171
   - YouTube顺丰资源 美国_172
-  - YouTube顺丰资源 美国_173
   - YouTube顺丰资源 美国_174
   - YouTube顺丰资源 美国_175
   - YouTube顺丰资源 美国_176
@@ -38582,6 +38414,8 @@ proxy-groups:
   - YouTube顺丰资源 新西兰_35
   - YouTube顺丰资源 新西兰_37
   - YouTube顺丰资源 新西兰_39
+  - YouTube顺丰资源 爱尔兰_40
+  - YouTube顺丰资源 爱尔兰_41
   - YouTube顺丰资源 美国_47
   - YouTube顺丰资源 美国_48
   - YouTube顺丰资源 美国_50
@@ -38675,6 +38509,9 @@ proxy-groups:
   - 美国  YouTube@小青科学网_28
   - 美国  YouTube@小青科学网_10
   - 意大利  YouTube@小青科学网_3
+  - 爱尔兰  YouTube@小青科学网_1
+  - 爱尔兰  YouTube@小青科学网_3
+  - 美国  YouTube@小青科学网_62
   - 美国  YouTube@小青科学网_9
   - 美国  YouTube@小青科学网_21
   - 意大利  YouTube@小青科学网_9
@@ -38699,7 +38536,6 @@ proxy-groups:
   - 美国  YouTube@小青科学网_16
   - 印度  YouTube@小青科学网_1
   - 美国  YouTube@小青科学网_19
-  - 香港  YouTube@小青科学网_7
   - YouTube顺丰资源 德国_2
   - YouTube顺丰资源 德国_3
   - YouTube顺丰资源 英国_4
@@ -38905,7 +38741,6 @@ proxy-groups:
   - 美国  YouTube@小青科学网_259
   - 美国  YouTube@小青科学网_109
   - 美国  YouTube@小青科学网_49
-  - 美国  YouTube@小青科学网_17
   - 俄罗斯  YouTube@小青科学网_2
   - 香港  YouTube@小青科学网_1
   - 美国  YouTube@小青科学网_63
@@ -38999,7 +38834,6 @@ proxy-groups:
   - 美国  YouTube@小青科学网_127
   - 美国  YouTube@小青科学网_163
   - 美国  YouTube@小青科学网_42
-  - 美国  YouTube@小青科学网_272
   - 美国  YouTube@小青科学网_429
   - 美国  YouTube@小青科学网_83
   - 美国  YouTube@小青科学网_166
@@ -39599,7 +39433,6 @@ proxy-groups:
   - 美国  YouTube@小青科学网_82
   - 美国  YouTube@小青科学网_11
   - 德国  YouTube@小青科学网_5
-  - 瑞典  YouTube@小青科学网
   - 美国  YouTube@小青科学网_19
   - 美国  YouTube@小青科学网_185
   - 芬兰  YouTube@小青科学网_2
@@ -39775,5 +39608,26 @@ proxy-groups:
   - YouTube顺丰资源 丹麦_164
   - YouTube顺丰资源 美国_165
   - YouTube顺丰资源 西班牙_166
+  - YouTube顺丰资源 美国_167
+  - YouTube顺丰资源 美国_168
+  - YouTube顺丰资源 乌克兰_169
+  - YouTube顺丰资源 美国_170
+  - YouTube顺丰资源 西班牙_171
+  - YouTube顺丰资源 美国_172
+  - YouTube顺丰资源 美国_173
+  - YouTube顺丰资源 西班牙_174
+  - YouTube顺丰资源 新西兰_175
+  - YouTube顺丰资源 西班牙_176
+  - YouTube顺丰资源 西班牙_177
+  - YouTube顺丰资源 西班牙_178
+  - YouTube顺丰资源 英国_179
+  - YouTube顺丰资源 美国_180
+  - YouTube顺丰资源 美国_181
+  - YouTube顺丰资源 丹麦_182
+  - YouTube顺丰资源 西班牙_183
+  - YouTube顺丰资源 丹麦_184
+  - YouTube顺丰资源 西班牙_185
+  - YouTube顺丰资源 美国_186
+  - YouTube顺丰资源 乌克兰_187
 rules:
 - MATCH,Auto
