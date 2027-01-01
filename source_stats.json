@@ -1,9 +1,9 @@
 {
-  "updated_at": "2027-01-01T02:11:06Z",
+  "updated_at": "2027-01-01T13:26:17Z",
   "total_sources": 77,
-  "success_count": 34,
+  "success_count": 35,
   "empty_count": 10,
-  "error_count": 33,
+  "error_count": 32,
   "filtered_count": 0,
   "items": [
     {
@@ -258,8 +258,8 @@
     },
     {
       "url": "https://sfc.twpp.ccwu.cc/YouTube/aB7kL/c.yaml",
-      "status": "error",
-      "count": 0
+      "status": "ok",
+      "count": 141
     },
     {
       "url": "https://drive.google.com/uc?export=download&id=1ZZ0camZ8qImO9wik-xF2Dh1sUnjlae0r",
@@ -334,7 +334,7 @@
     {
       "url": "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml",
       "status": "ok",
-      "count": 554
+      "count": 532
     },
     {
       "url": "https://raw.githubusercontent.com/anaer/Sub/main/clash.yaml",
